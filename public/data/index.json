@@ -1,0 +1,72 @@
+{
+ "dept": "ميكاترونكس",
+ "stages": [
+  {
+   "id": 1,
+   "name": "مرحلة أولى",
+   "courses": [
+    {
+     "id": 1,
+     "name": "كورس أول",
+     "subjects": [
+      "computer",
+      "statics"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "كورس ثاني",
+     "subjects": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "مرحلة ثانية",
+   "courses": [
+    {
+     "id": 1,
+     "name": "كورس أول",
+     "subjects": []
+    },
+    {
+     "id": 2,
+     "name": "كورس ثاني",
+     "subjects": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "مرحلة ثالثة",
+   "courses": [
+    {
+     "id": 1,
+     "name": "كورس أول",
+     "subjects": []
+    },
+    {
+     "id": 2,
+     "name": "كورس ثاني",
+     "subjects": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "مرحلة رابعة",
+   "courses": [
+    {
+     "id": 1,
+     "name": "كورس أول",
+     "subjects": []
+    },
+    {
+     "id": 2,
+     "name": "كورس ثاني",
+     "subjects": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1191 @@
+{
+  "id": "computer",
+  "name": "الحاسوب",
+  "en": "Computer Applications",
+  "also": ["حاسوب","الحاسوب","حاسبات","computer"],
+  "title": "مخططات الحاسوب",
+  "parts": [{"id":"mid","name":"الميد","lectures":["1","2","3","4","5","7","8","9"]}],
+  "note": "كل محاضرة بتفرعاتها. **الأصفر** هو اللي يستاهل الحفظ، والباقي يكفي تفهمه. الإنجليزي للامتحان والسطر العربي للفهم، وتكدر تخفيه من زر «عربي». الاختيار من تقديري حسب تركيز الملزمة، ومن نموذج امتحان سابق، مو من الدكتور.",
+  "lectures": [
+    {
+      "id": "1",
+      "n": "1",
+      "title": "Computer Organization",
+      "ar": "تركيب الحاسوب",
+      "added": "2026-12-26",
+      "updated": null,
+      "skip": "أسماء أجهزة الأجيال (ENIAC, UNIVAC, IBM 1401)، وتفاصيل تركيب المعالج والمروحة، وأنواع الحواسيب السبعة هنا لأن الثانية تشرحها أحسن.",
+      "words": [
+        ["accept","يستقبل"],
+        ["retrieval","استرجاع البيانات"],
+        ["coordinates","ينسق"],
+        ["external environment","المحيط الخارجي"],
+        ["architecture","التصميم، طريقة التركيب"],
+        ["interprets","تفسر"],
+        ["executed","تتنفذ"],
+        ["vacuum tube","صمام مفرغ"],
+        ["integrated circuits","دوائر متكاملة"],
+        ["arithmetic","حسابية"],
+        ["subtraction","طرح"],
+        ["extracts","تستخرج، تجيب"],
+        ["decodes","تفك التعليمة حتى تنفهم"],
+        ["frequently","بكثرة"],
+        ["performance","الأداء"],
+        ["capabilities","القدرات"],
+        ["wearable","ينلبس، مثل الساعة"]
+      ],
+      "branches": [
+        {
+          "h": "Definition",
+          "items": [
+            {"n":"Computer","en":"An electronic machine that accepts input (data), processes it and gives out results (information). It has only two states: 0 and 1","ar":"جهاز إلكتروني يستقبل المدخلات (بيانات)، يعالجها، ويعطي النتائج (معلومات). عنده حالتين بس: 0 و1.","key":1},
+            {"n":"Hardware","en":"The physical equipment: case, keyboard, monitor, cables, storage drives, speakers, printers","ar":"الأجزاء المادية اللي تكدر تلمسها: الصندوق (الكيس)، الكيبورد، الشاشة، الأسلاك، أقراص الخزن، السماعات، والطابعات.","key":1},
+            {"n":"Software","en":"The operating system and programs","ar":"نظام التشغيل والبرامج، يعني الجزء اللي ما ينلمس.","key":1}
+          ]
+        },
+        {
+          "h": "Computer functions",
+          "items": [
+            {"n":"Data processing","en":"The computer's main purpose","ar":"معالجة البيانات: هاي الغاية الأساسية من الحاسوب.","key":1},
+            {"n":"Data storage","en":"Data is stored for later use, future retrieval, or delivery to the outside world","ar":"خزن البيانات: تنخزن حتى نستعملها بعدين، أو نسترجعها بالمستقبل، أو نوصلها للعالم الخارجي.","key":1},
+            {"n":"Data movement","en":"Moves data between the computer and the outside world","ar":"نقل البيانات: يحرك البيانات بين الحاسوب والعالم الخارجي.","key":1},
+            {"n":"Control","en":"Coordinates the other functions together","ar":"السيطرة: تنسق بين الوظائف الثلاثة الباقية (المعالجة، الخزن، والنقل) حتى تشتغل سوا.","key":1}
+          ]
+        },
+        {
+          "h": "Computer structure",
+          "items": [
+            {"n":"CPU","en":"Controls the operation of the computer and performs its data processing functions","ar":"وحدة المعالجة المركزية (المعالج): تسيطر على عمل الحاسوب، وتنفذ وظائف معالجة البيانات.","key":1},
+            {"n":"Main memory","en":"Stores data","ar":"الذاكرة الرئيسية: تخزن البيانات.","key":1},
+            {"n":"I/O","en":"Moves data between the computer and its external environment","ar":"الإدخال والإخراج: ينقل البيانات بين الحاسوب والمحيط الخارجي مالته.","key":1},
+            {"n":"System interconnection","en":"Provides communication among CPU, main memory and I/O, e.g. system bus","ar":"الربط بين أجزاء النظام: يوفر الاتصال بين المعالج والذاكرة الرئيسية والإدخال والإخراج، مثل ناقل النظام (system bus).","key":1}
+          ]
+        },
+        {
+          "h": "Von Neumann architecture",
+          "d": "The program and data are stored in the same memory",
+          "items": [
+            {"n":"Main memory","en":"Stores both data and instructions","ar":"الذاكرة الرئيسية: تخزن البيانات والتعليمات، الاثنين.","key":1},
+            {"n":"ALU","en":"Operates on binary data","ar":"وحدة الحساب والمنطق: تشتغل على البيانات الثنائية (0 و1).","key":1},
+            {"n":"Control unit","en":"Interprets the instructions in memory and causes them to be executed","ar":"وحدة السيطرة: تفسر التعليمات الموجودة بالذاكرة، وتخليها تتنفذ.","key":1},
+            {"n":"I/O equipment","en":"Operated by the control unit","ar":"أجهزة الإدخال والإخراج: تشغلها وتديرها وحدة السيطرة.","key":0}
+          ],
+          "dAr": "معمارية فون نيومان: البرنامج والبيانات ينخزنون سوا بنفس الذاكرة."
+        },
+        {
+          "h": "Computer generations",
+          "items": [
+            {"n":"1st (1940–1956)","en":"Vacuum tube","ar":"الجيل الأول (1940 إلى 1956): الصمامات المفرغة.","key":1},
+            {"n":"2nd (1956–1963)","en":"Transistors","ar":"الجيل الثاني (1956 إلى 1963): الترانزستورات.","key":1},
+            {"n":"3rd (1964–1971)","en":"Integrated circuits","ar":"الجيل الثالث (1964 إلى 1971): الدوائر المتكاملة.","key":1},
+            {"n":"4th (1971–Present)","en":"Microprocessors","ar":"الجيل الرابع (1971 لحد هسه): المعالجات الدقيقة.","key":1},
+            {"n":"5th (Present and beyond)","en":"Artificial intelligence","ar":"الجيل الخامس (الحاضر والمستقبل): الذكاء الاصطناعي.","key":1}
+          ]
+        },
+        {
+          "h": "Computer types",
+          "d": "Classified by size and capabilities",
+          "items": [
+            {"n":"Seven types","en":"Supercomputer, Mainframe, Workstation, Personal computer, Server, Microcontroller, Wearable computer","ar":"سبعة أنواع: الحاسوب العملاق، الحاسوب الكبير (Mainframe)، محطة العمل، الحاسوب الشخصي، الخادم (السيرفر)، المتحكم الدقيق، والحاسوب اللي ينلبس مثل الساعة.","key":0}
+          ],
+          "dAr": "أنواع الحواسيب تنقسم حسب الحجم والقدرات."
+        },
+        {
+          "h": "CPU: execution unit parts",
+          "items": [
+            {"n":"ALU","en":"A digital circuit that performs arithmetic and logical operations (addition, subtraction, comparison)","ar":"وحدة الحساب والمنطق: دائرة رقمية تنفذ العمليات الحسابية والمنطقية، مثل الجمع والطرح والمقارنة.","key":1},
+            {"n":"Registers","en":"Temporary storage areas that hold data or instructions during processing or after it","ar":"المسجلات: أماكن خزن مؤقتة، تحمل البيانات أو التعليمات أثناء المعالجة أو بعدها.","key":1},
+            {"n":"Control unit","en":"Extracts instructions from memory, decodes and executes them, calling on the ALU when necessary","ar":"وحدة السيطرة: تجيب التعليمات من الذاكرة، تفك رموزها وتنفذها، وتستعين بوحدة الحساب والمنطق (ALU) من تحتاجها.","key":1},
+            {"n":"Cache","en":"Temporary storage built within the CPU. It holds frequently used instructions to reduce accessing main memory, which increases performance","ar":"الذاكرة المخبأة: خزن مؤقت مبني جوه المعالج. تحتفظ بالتعليمات اللي تنستعمل بكثرة، حتى يقل الرجوع للذاكرة الرئيسية، وهذا يزيد الأداء.","key":1}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "n": "2",
+      "title": "Computer Basics",
+      "ar": "أساسيات الحاسوب",
+      "added": "2026-12-26",
+      "updated": null,
+      "units": {
+        "chain": ["Bit",8,"Byte",1024,"Kilo",1024,"Mega",1024,"Giga",1024,"Tera"],
+        "lines": ["من الكبير للصغير **اضرب**، ومن الصغير للكبير **اقسم**. مثال: `12 MB = 12 × 1024 = 12,288 KB`","`16 MB = 16 × 1024 × 1024 × 8 = 134,217,728 bits`","`20 × 10⁸ bits ÷ 8 ÷ 1024 ÷ 1024 = 238.42 MB`"]
+      },
+      "skip": "شكل الماوس، شرح أزرار الكيبورد، وأسماء الشركات (Intel, Gigabyte).",
+      "words": [
+        ["portable","محمول"],
+        ["pipelines","أنابيب النفط"],
+        ["intermediary","وسيط بين شيئين"],
+        ["secondary memory","الذاكرة الثانوية، مثل الهارد"],
+        ["prioritize","يرتب حسب الأولوية"],
+        ["accounting","المحاسبة"],
+        ["raw data","بيانات خام قبل المعالجة"],
+        ["plotters","راسمات للمخططات الكبيرة"],
+        ["cathode ray tube","أنبوب الشاشات القديمة"],
+        ["temporarily","مؤقتاً"],
+        ["permanently","بشكل دائم"],
+        ["manufacturer","الشركة المصنعة"],
+        ["modified","يتعدل"],
+        ["capacity","السعة"]
+      ],
+      "branches": [
+        {
+          "h": "Computer",
+          "items": [
+            {"n":"Computer","en":"An electronic device that receives data, processes it, then stores it or displays it to the user in another form","ar":"جهاز إلكتروني يستلم البيانات، يعالجها، وبعدها يخزنها أو يعرضها للمستخدم بشكل ثاني.","key":1},
+            {"n":"Basic operations","en":"1) Receiving data and commands 2) Processing data 3) Storing data and commands 4) Outputting data","ar":"العمليات الأساسية: 1) استلام البيانات والأوامر 2) معالجة البيانات 3) خزن البيانات والأوامر 4) إخراج البيانات.","key":1},
+            {"n":"Data types","en":"Text, images, graphics, sound, video","ar":"أنواع البيانات: نص، صور، رسومات، صوت، وفيديو.","key":1},
+            {"n":"GUI","en":"Graphical User Interface: lets the user interact with the computer using graphic elements","ar":"واجهة المستخدم الرسومية: تخلي المستخدم يتعامل ويا الحاسوب عن طريق عناصر رسومية، مثل الأيقونات، بدل كتابة الأوامر.","key":1}
+          ]
+        },
+        {
+          "h": "Types of computers",
+          "items": [
+            {"n":"Mainframe","en":"Processes a large amount of data. Used in banks and ministries","ar":"الحاسوب الكبير: يعالج كمية كبيرة من البيانات. يستعمل بالبنوك والوزارات.","key":1},
+            {"n":"Personal computer","en":"Used by ordinary users at home or work: office systems (not portable) and notebooks (portable)","ar":"الحاسوب الشخصي: يستعمله الناس العاديين بالبيت أو الشغل. نوعين: مكتبي (ما ينحمل)، ودفتري Notebook (محمول).","key":0},
+            {"n":"Server","en":"The main center of the network, where data is stored and the network is managed","ar":"الخادم (السيرفر): المركز الرئيسي للشبكة، بيه تنخزن البيانات ومنه تندار الشبكة.","key":1},
+            {"n":"Workstation","en":"A personal computer within a computer network. Allows data sharing","ar":"محطة العمل: حاسوب شخصي جوه شبكة حواسيب. تسمح بمشاركة البيانات.","key":0},
+            {"n":"Control computer","en":"Used in factories to control machines and equipment, e.g. oil pipelines","ar":"حاسوب السيطرة: يستعمل بالمصانع حتى يسيطر على المكائن والمعدات، مثل أنابيب النفط.","key":0}
+          ]
+        },
+        {
+          "h": "Operating system",
+          "d": "The intermediary between the user and the computer hardware",
+          "items": [
+            {"n":"Examples","en":"MS-DOS, Windows, Linux, Unix","ar":"أمثلة على أنظمة التشغيل: MS-DOS وWindows وLinux وUnix.","key":0},
+            {"n":"Tasks","en":"1) Prepare the computer to start up 2) Manage the processor 3) Manage main and secondary memory 4) Control input and output units 5) Manage files and run application programs 6) Prioritize commands","ar":"مهام نظام التشغيل: 1) يجهز الحاسوب حتى يشتغل 2) يدير المعالج 3) يدير الذاكرة الرئيسية والثانوية 4) يسيطر على وحدات الإدخال والإخراج 5) يدير الملفات ويشغل البرامج التطبيقية 6) يرتب الأوامر حسب الأولوية.","key":1}
+          ],
+          "dAr": "نظام التشغيل: الوسيط بين المستخدم وأجزاء الحاسوب المادية (hardware)."
+        },
+        {
+          "h": "Application programs",
+          "d": "Programs through which the user performs his work",
+          "items": [
+            {"n":"Examples","en":"Accounting, graphics, games, office programs","ar":"أمثلة: برامج المحاسبة، الرسم، الألعاب، وبرامج المكتب (Office).","key":0}
+          ],
+          "dAr": "البرامج التطبيقية: البرامج اللي ينجز المستخدم شغله عن طريقها."
+        },
+        {
+          "h": "CPU and motherboard",
+          "items": [
+            {"n":"Motherboard","en":"Connects all the parts of the computer and coordinates work between them","ar":"اللوحة الأم: تربط كل أجزاء الحاسوب، وتنسق الشغل بيناتها.","key":1},
+            {"n":"CPU functions","en":"1) Receive data from input units 2) Process data 3) Perform arithmetic and logical operations 4) Send the result to output and storage units 5) Control these operations","ar":"وظائف المعالج: 1) يستلم البيانات من وحدات الإدخال 2) يعالج البيانات 3) ينفذ العمليات الحسابية والمنطقية 4) يرسل النتيجة لوحدات الإخراج والخزن 5) يسيطر على هذي العمليات.","key":1}
+          ]
+        },
+        {
+          "h": "Input units",
+          "d": "Enter raw data and convert it into the form the computer understands",
+          "items": [
+            {"n":"Examples","en":"Keyboard, mouse, scanner, digital camera","ar":"أمثلة: الكيبورد، الماوس، الماسح الضوئي (السكانر)، والكاميرا الرقمية.","key":1},
+            {"n":"Mouse","en":"Click: select an item. Double-click: click twice quickly. Right-click: displays a menu. Drag: move items","ar":"الماوس. نقرة وحدة (Click): تختار عنصر. نقرتين (Double-click): تنقر مرتين بسرعة. كلك يمين (Right-click): يعرض قائمة. السحب (Drag): ينقل العناصر من مكان لمكان.","key":0}
+          ],
+          "dAr": "وحدات الإدخال: تدخل البيانات الخام، وتحولها للشكل اللي يفهمه الحاسوب."
+        },
+        {
+          "h": "Output units",
+          "d": "Convert data into a form that humans can understand",
+          "items": [
+            {"n":"Examples","en":"Printers, screens, plotters, speakers","ar":"أمثلة: الطابعات، الشاشات، الراسمات (Plotters) للمخططات الكبيرة، والسماعات.","key":1},
+            {"n":"Display types","en":"CRT (cathode ray tube) and the newer LCD (liquid crystal display)","ar":"أنواع الشاشات: CRT، شاشة أنبوب الأشعة الكاثودية القديمة. وLCD، شاشة الكريستال السائل الأحدث.","key":1,"pros":["LCD is lighter and thinner"],"prosAr":["شاشة LCD أخف وأنحف"]},
+            {"n":"Inkjet printer","en":"The most common for home use. Prints black and white or full color","ar":"طابعة الحبر النفاث: الأكثر انتشاراً للاستعمال بالبيت. تطبع أسود وأبيض أو ملون بالكامل.","key":0},
+            {"n":"Laser printer","en":"Can handle heavy use","ar":"طابعة الليزر: تتحمل الاستعمال الكثيف.","key":0,"pros":["Faster"],"prosAr":["أسرع"]}
+          ],
+          "dAr": "وحدات الإخراج: تحول البيانات للشكل اللي يفهمه الإنسان."
+        },
+        {
+          "h": "Memory unit",
+          "d": "Used to store data. Some types store temporarily and some permanently",
+          "items": [
+            {"n":"RAM","en":"Random Access Memory: temporary storage of data and programs while working","ar":"ذاكرة الوصول العشوائي: خزن مؤقت للبيانات والبرامج أثناء الشغل.","key":1,"pros":["Faster than ROM","Can be written on"],"cons":["Data is lost when power is off"],"prosAr":["أسرع من ROM","تكدر تكتب عليها"],"consAr":["البيانات تروح من تنقطع الكهرباء"]},
+            {"n":"ROM","en":"Read Only Memory: permanent storage, programmed by its manufacturer. Stores the BIOS","ar":"ذاكرة القراءة فقط: خزن دائم، تبرمجها الشركة المصنعة. ينخزن بيها الـ BIOS، وهو البرنامج اللي يبدي تشغيل الحاسبة.","key":1,"pros":["Data is not lost when power is off"],"cons":["Slower","Cannot be written to or modified"],"prosAr":["البيانات ما تروح من تنقطع الكهرباء"],"consAr":["أبطأ","ما تكدر تكتب عليها ولا تعدلها"]},
+            {"n":"Cache","en":"An intermediary between the processor and RAM. Saves repeated information requested by the processor","ar":"الذاكرة المخبأة: وسيط بين المعالج وRAM. تحفظ المعلومات المتكررة اللي يطلبها المعالج.","key":1,"pros":["Faster than RAM"],"cons":["Less capacity"],"prosAr":["أسرع من RAM"],"consAr":["سعتها أقل"]},
+            {"n":"HDD","en":"Hard Disk Drive: stores data and programs permanently, as magnetic points on round plates","ar":"القرص الصلب: يخزن البيانات والبرامج بشكل دائم، على شكل نقاط ممغنطة فوگ أقراص دائرية.","key":1},
+            {"n":"CD / DVD","en":"CD: up to 700 MB. DVD: 4.5 GB or 7 GB","ar":"الأقراص الليزرية: قرص CD يوصل لحد 700 ميگابايت. وقرص DVD يوصل 4.5 أو 7 گيگابايت.","key":1}
+          ],
+          "dAr": "وحدة الذاكرة: تستعمل لخزن البيانات. بعض أنواعها تخزن بشكل مؤقت، وبعضها بشكل دائم."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "n": "3",
+      "title": "Windows 10",
+      "ar": "ويندوز",
+      "added": "2026-12-26",
+      "updated": null,
+      "skip": "خطوات تغيير الأيقونات والثيم، وخيارات قائمة Start وحدة وحدة.",
+      "words": [
+        ["recovered","ترجع بعد الحذف"],
+        ["specifications","المواصفات"],
+        ["boot","إقلاع الحاسبة"],
+        ["behaves","يتصرف"],
+        ["consists of","يتكون من"],
+        ["determines","يحدد"],
+        ["preferable","مفضل"],
+        ["compression","ضغط الملفات"],
+        ["restore","يرجع لحجمه السابق"]
+      ],
+      "branches": [
+        {
+          "h": "Windows 10",
+          "d": "An operating system by Microsoft that runs several programs at the same time",
+          "items": [
+            {"n":"Desktop","en":"The free space where we place icons and files","ar":"سطح المكتب: المساحة الفارغة اللي نحط عليها الأيقونات والملفات.","key":0},
+            {"n":"Taskbar","en":"Has the Start button on the left, and the time and date on the right","ar":"شريط المهام: بيه زر Start على اليسار، والوقت والتاريخ على اليمين.","key":0},
+            {"n":"Start menu","en":"A menu from which all installed programs can be accessed","ar":"قائمة ابدأ: قائمة توصل منها لكل البرامج المثبتة على الحاسبة.","key":0}
+          ],
+          "dAr": "ويندوز 10: نظام تشغيل من شركة Microsoft، يشغل عدة برامج بنفس الوقت."
+        },
+        {
+          "h": "Desktop icons",
+          "items": [
+            {"n":"This PC","en":"Contains the disks and flashes. Data is stored in it permanently","ar":"هذا الكمبيوتر: بيه الأقراص والفلاشات. البيانات تنخزن بيه بشكل دائم.","key":0},
+            {"n":"Recycle Bin","en":"Contains temporarily deleted files that can be recovered","ar":"سلة المحذوفات: بيها الملفات المحذوفة مؤقتاً، وتكدر ترجعها.","key":1},
+            {"n":"Network","en":"Connects the computer to the network","ar":"الشبكة: تربط الحاسبة بالشبكة.","key":0}
+          ]
+        },
+        {
+          "h": "Programs",
+          "items": [
+            {"n":"Calculator","en":"Performs mathematical operations: regular or scientific","ar":"الحاسبة: تنفذ العمليات الرياضية، ونوعين: عادية أو علمية.","key":0},
+            {"n":"Paint","en":"Draws shapes and modifies images","ar":"الرسام: يرسم الأشكال ويعدل على الصور.","key":0},
+            {"n":"Snipping Tool","en":"Cuts a part of the screen and uses it as an image","ar":"أداة القص: تقص جزء من الشاشة، وتستعمله كصورة.","key":1},
+            {"n":"Run","en":"Launches programs, documents and Internet resources","ar":"تشغيل: يفتح البرامج والملفات ومواقع الإنترنت (من تكتب اسمها).","key":1}
+          ]
+        },
+        {
+          "h": "Run commands",
+          "items": [
+            {"n":"dxdiag","en":"Displays the computer specifications","ar":"يعرض مواصفات الحاسبة.","key":1},
+            {"n":"msconfig","en":"Displays the boot programs","ar":"يعرض برامج الإقلاع، يعني اللي تشتغل ويا تشغيل الحاسبة.","key":1},
+            {"n":"osk","en":"Displays the on-screen keyboard","ar":"يعرض الكيبورد على الشاشة.","key":1}
+          ]
+        },
+        {
+          "h": "Control Panel",
+          "d": "Tools used to change the way Windows works and behaves",
+          "items": [
+            {"n":"Uninstall Program","en":"Removes an installed program","ar":"إلغاء تثبيت برنامج: يحذف برنامج مثبت على الحاسبة.","key":0},
+            {"n":"User Accounts","en":"Adds a user or deletes an existing user","ar":"حسابات المستخدمين: تضيف مستخدم جديد، أو تحذف مستخدم موجود.","key":0},
+            {"n":"Clock, Language, and Region","en":"Changes the time, date and language settings","ar":"الساعة واللغة والمنطقة: تغير إعدادات الوقت والتاريخ واللغة.","key":0}
+          ],
+          "dAr": "لوحة التحكم: أدوات نستعملها حتى نغير طريقة عمل ويندوز وتصرفه."
+        },
+        {
+          "h": "File system",
+          "d": "Controls the order of files, their names, where they are stored, their date and size",
+          "items": [
+            {"n":"Sector","en":"Its size is 512 bytes","ar":"القطاع: حجمه 512 بايت.","key":1},
+            {"n":"Cluster","en":"A unit of data storage that consists of a number of sectors","ar":"العنقود: وحدة لخزن البيانات، تتكون من عدد من القطاعات (sectors).","key":1},
+            {"n":"File extension","en":"The letters after the period in a file name. Determines the program that can open the file","ar":"امتداد الملف: الحروف اللي بعد النقطة باسم الملف. تحدد البرنامج اللي يكدر يفتح الملف.","key":1},
+            {"n":"Types","en":"FAT16, FAT32, NTFS","ar":"أنواع أنظمة الملفات: FAT16 وFAT32 وNTFS.","key":1},
+            {"n":"NTFS","en":"New Technology File System","ar":"نظام ملفات التقنية الجديدة.","key":1,"pros":["Smaller cluster size, saves space","Preferable with large disk storage","Supports file compression","Supports file security"],"cons":["Cannot be used with disks less than 400 MB"],"prosAr":["حجم الـ cluster أصغر، فيوفر مساحة","مفضل ويا الأقراص الكبيرة","يدعم ضغط الملفات","يدعم حماية الملفات"],"consAr":["ما يستعمل ويا الأقراص الأقل من 400 ميگابايت"]}
+          ],
+          "dAr": "نظام الملفات: يسيطر على ترتيب الملفات، أسمائها، مكان خزنها، تاريخها، وحجمها."
+        },
+        {
+          "h": "File handling",
+          "items": [
+            {"n":"File","en":"A collection of data: images, texts, video clips or audio","ar":"الملف: مجموعة من البيانات، مثل صور أو نصوص أو مقاطع فيديو أو صوت.","key":0},
+            {"n":"Delete","en":"Sends the file to the Recycle Bin","ar":"الحذف العادي: يرسل الملف لسلة المحذوفات، وتكدر ترجعه.","key":1},
+            {"n":"Shift + Delete","en":"Permanently deletes the file","ar":"يحذف الملف نهائياً، بدون ما يروح لسلة المحذوفات.","key":1},
+            {"n":"Find the file system type","en":"This PC, right-click the disk, Properties","ar":"حتى تعرف نوع نظام الملفات: افتح This PC، كلك يمين على القرص، وبعدها Properties (الخصائص).","key":0}
+          ]
+        },
+        {
+          "h": "Turn off the computer",
+          "items": [
+            {"n":"Power options","en":"Sleep, Hibernate, Shut down, Restart (Start menu, then Power)","ar":"خيارات الطاقة: السكون (Sleep)، السبات (Hibernate)، الإطفاء (Shut down)، وإعادة التشغيل (Restart). توصلها من قائمة Start وبعدها Power.","key":1},
+            {"n":"Hibernate","en":"Shuts down the computer and keeps all windows without changing","ar":"السبات: يطفي الحاسبة، ويحتفظ بكل النوافذ مفتوحة مثل ما هي بدون تغيير.","key":1},
+            {"n":"Window buttons","en":"Minimize to the taskbar, restore or maximize, close","ar":"أزرار النافذة: تنزيلها لشريط المهام، إرجاع حجمها أو تكبيرها، وإغلاقها.","key":0}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "n": "4",
+      "title": "Internet",
+      "ar": "الإنترنت",
+      "added": "2026-12-26",
+      "updated": null,
+      "skip": "أسماء برامج المحادثة القديمة (Yahoo, MSN)، والشرح الطويل للصحافة والتعليم. الاختصارات بآخر الصفحة، من ضمن هاي الملزمة.",
+      "words": [
+        ["transfers","ينقل"],
+        ["regulate","تنظم"],
+        ["expensive","غالي"],
+        ["peripherals","الأجهزة الملحقة، مثل الطابعة"],
+        ["centralize","يجمعها بمكان واحد"],
+        ["subscription fee","أجور الاشتراك"],
+        ["indirect","غير مباشر"],
+        ["journalism","الصحافة"],
+        ["forwarding","إعادة التوجيه"],
+        ["recipient","المستلم"],
+        ["prohibited","ممنوع"],
+        ["underscore","الشرطة السفلية _"]
+      ],
+      "branches": [
+        {
+          "h": "Network units",
+          "d": "Network: a group of computers and devices connected to exchange information",
+          "items": [
+            {"n":"Sending unit","en":"Sends data and information to other computers","ar":"وحدة الإرسال: ترسل البيانات والمعلومات لحواسيب ثانية.","key":1},
+            {"n":"Receiving unit","en":"Receives data and messages from other computers","ar":"وحدة الاستلام: تستلم البيانات والرسائل من حواسيب ثانية.","key":1},
+            {"n":"Transmission media","en":"A telephone line or cable that transfers data between computers","ar":"وسط النقل: خط تلفون أو كيبل ينقل البيانات بين الحواسيب.","key":1}
+          ],
+          "dAr": "الشبكة: مجموعة حواسيب وأجهزة مربوطة ببعض حتى تتبادل المعلومات."
+        },
+        {
+          "h": "Types of networks",
+          "items": [
+            {"n":"LAN","en":"Local Area Network: covers a small area, a building or several floors","ar":"الشبكة المحلية: تغطي منطقة صغيرة، مثل بناية أو عدة طوابق.","key":1,"pros":["High transmission speed"],"prosAr":["سرعة نقل عالية"]},
+            {"n":"WAN","en":"Wide Area Network: LANs connected to each other, covering a city or a country","ar":"الشبكة الواسعة: شبكات LAN مربوطة ببعض، تغطي مدينة أو دولة.","key":1},
+            {"n":"Internetworks","en":"Link different networks together, e.g. LANs to WANs","ar":"الشبكات البينية: تربط شبكات مختلفة ببعض، مثل ربط شبكات LAN بشبكات WAN.","key":0}
+          ]
+        },
+        {
+          "h": "Benefits of networking",
+          "items": [
+            {"n":"Five benefits","en":"1) Transfer data between users 2) Send and receive emails 3) Transfer files to different locations 4) Share expensive peripherals such as printers 5) Centralize programs","ar":"خمس فوائد: 1) نقل البيانات بين المستخدمين 2) إرسال واستلام الإيميلات 3) نقل الملفات لأماكن مختلفة 4) مشاركة الأجهزة الملحقة الغالية، مثل الطابعات 5) جمع البرامج بمكان مركزي واحد.","key":1}
+          ]
+        },
+        {
+          "h": "Internet and protocols",
+          "d": "Internet: a network of thousands of networks",
+          "items": [
+            {"n":"Protocol","en":"A set of rules that regulate the transfer of information between computers","ar":"البروتوكول: مجموعة قواعد تنظم نقل المعلومات بين الحواسيب.","key":1},
+            {"n":"HTTP","en":"Hypertext Transfer Protocol: transfers the files that make up websites and Internet pages","ar":"بروتوكول نقل النص التشعبي: ينقل الملفات اللي تتكون منها المواقع وصفحات الإنترنت.","key":1},
+            {"n":"FTP","en":"File Transfer Protocol: transfers files over the network (download and upload)","ar":"بروتوكول نقل الملفات: ينقل الملفات عبر الشبكة، تنزيل ورفع.","key":1},
+            {"n":"WWW","en":"World Wide Web: a system of linked text documents, browsed with a web browser","ar":"الشبكة العنكبوتية العالمية: نظام من صفحات نصية مترابطة ببعض، نتصفحها بمتصفح الويب.","key":1}
+          ],
+          "dAr": "الإنترنت: شبكة تتكون من آلاف الشبكات."
+        },
+        {
+          "h": "Connection requirements",
+          "items": [
+            {"n":"Computer","en":"Made by any company","ar":"الحاسوب: من أي شركة مصنعة.","key":1},
+            {"n":"Modem","en":"Translates data from and to computer language","ar":"المودم: يترجم البيانات من لغة الحاسوب وإلى لغة الحاسوب.","key":1},
+            {"n":"ISP","en":"Internet Service Provider: a company that provides Internet service for a subscription fee","ar":"مزود خدمة الإنترنت: شركة توفر خدمة الإنترنت مقابل أجور اشتراك.","key":1},
+            {"n":"Browser","en":"A program to search for information: Edge, Firefox, Chrome","ar":"المتصفح: برنامج نبحث بيه عن المعلومات، مثل Edge وFirefox وChrome.","key":1}
+          ]
+        },
+        {
+          "h": "Internet uses",
+          "items": [
+            {"n":"Five uses","en":"Direct communication (chat), indirect communication (forums), publishing, education, journalism","ar":"خمس استعمالات: التواصل المباشر (المحادثة)، التواصل غير المباشر (المنتديات)، النشر، التعليم، والصحافة.","key":0}
+          ]
+        },
+        {
+          "h": "Email",
+          "d": "Exchanging text messages, based on storage and forwarding",
+          "items": [
+            {"n":"Address","en":"name@location","ar":"شكل العنوان: الاسم، بعده علامة @، وبعدها الموقع.","key":1},
+            {"n":"Name","en":"The recipient's mailbox","ar":"الاسم: صندوق بريد المستلم.","key":0},
+            {"n":"Location","en":"The mail server (host or domain name)","ar":"الموقع: خادم البريد، يعني اسم المضيف (host) أو اسم النطاق (domain).","key":0},
+            {"n":"Rules","en":"Periods are allowed. Spaces are prohibited, so use the underscore ( _ )","ar":"القواعد: النقطة مسموحة. الفراغ ممنوع، فنستعمل بداله الشرطة السفلية ( _ ).","key":1},
+            {"n":"Features","en":"","ar":"مميزات الإيميل:","key":0,"pros":["Send to multiple recipients","Audio, video, text and images","Speed: a few seconds"],"prosAr":["ترسله لأكثر من مستلم","يحمل صوت وفيديو ونص وصور","سريع، يوصل خلال كم ثانية"]}
+          ],
+          "dAr": "البريد الإلكتروني: تبادل رسائل نصية، ويعتمد على خزن الرسالة وبعدها إعادة توجيهها."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "n": "5–6",
+      "title": "Networking",
+      "ar": "الشبكات",
+      "added": "2026-12-26",
+      "updated": null,
+      "drawings": ["Bus","Ring","Star","Tree","Mesh"],
+      "skip": "خطوات Token Ring، إعدادات المودم (IRQ, COM2, UART)، والمقدمة الطويلة.",
+      "words": [
+        ["reliability","الاعتمادية، تشتغل وما توكف"],
+        ["mainframes","حاسبات ضخمة"],
+        ["flexibility","المرونة"],
+        ["vendors","الشركات البائعة أو المصنعة"],
+        ["transmission rate","سرعة النقل"],
+        ["failure","عطل"],
+        ["hybrid","خليط بين نوعين"],
+        ["broadcasts","يدز للكل"],
+        ["bandwidth","كمية البيانات اللي تمر بالثانية"],
+        ["desired destination","الوجهة المطلوبة"],
+        ["simultaneous","بنفس الوقت"],
+        ["primitive","بدائي"],
+        ["vice versa","وبالعكس"],
+        ["manually","يدوياً"],
+        ["prone to errors","معرض للأخطاء"],
+        ["protocols","قواعد تتفاهم بيها الأجهزة"],
+        ["environments","بيئات، وهنا يعني شبكات"],
+        ["topology","شكل ربط الشبكة"],
+        ["backbone","الكيبل الرئيسي"],
+        ["expandability","قابلية التوسيع"],
+        ["eliminates","يلغي"],
+        ["interference","تشويش"],
+        ["infrared","الأشعة تحت الحمراء"],
+        ["campus","حرم الجامعة"]
+      ],
+      "branches": [
+        {
+          "h": "Importance of networking",
+          "items": [
+            {"n":"Four reasons","en":"1) Cost reduction by sharing resources 2) High reliability 3) Cost reduction by using microcomputers instead of mainframes 4) Greater flexibility to connect devices from various vendors","ar":"أربع أسباب: 1) تقليل الكلفة عن طريق مشاركة الموارد 2) اعتمادية عالية (تبقى تشتغل وما توگف) 3) تقليل الكلفة باستعمال حواسيب صغيرة بدل الحواسيب الكبيرة (Mainframes) 4) مرونة أكبر بربط أجهزة من شركات مختلفة.","key":1},
+            {"n":"Server","en":"Provides resources to other computers on the network","ar":"الخادم (السيرفر): يوفر الموارد لباقي الحواسيب الموجودة بالشبكة.","key":1},
+            {"n":"Node / Workstation","en":"A computer that accesses shared network resources","ar":"العقدة أو محطة العمل: حاسوب يستعمل موارد الشبكة المشتركة.","key":0}
+          ]
+        },
+        {
+          "h": "Types by area",
+          "items": [
+            {"n":"LAN","en":"Local Area Network: a room, a building or one site","ar":"الشبكة المحلية: تغطي غرفة أو بناية أو موقع واحد.","key":1,"pros":["High data transmission rate","Failure of one computer does not affect the others","Easy to add a new computer","Peripheral devices can be shared"],"cons":["If the communication line fails, the entire network breaks down"],"prosAr":["سرعة نقل بيانات عالية","عطل حاسوب واحد ما يأثر على الباقيات","سهل تضيف حاسوب جديد","تكدر تشارك الأجهزة الملحقة، مثل الطابعة"],"consAr":["إذا تعطل خط الاتصال، توگف الشبكة كلها"]},
+            {"n":"MAN","en":"Metropolitan Area Network: a hybrid between a LAN and a WAN","ar":"شبكة المدينة: خليط بين LAN وWAN.","key":1},
+            {"n":"WAN","en":"Wide Area Network: connects LANs separated by a large distance","ar":"الشبكة الواسعة: تربط شبكات LAN تفصل بيناتها مسافة كبيرة.","key":1}
+          ]
+        },
+        {
+          "h": "Network components",
+          "items": [
+            {"n":"Hub","en":"Broadcasts data to all the other ports. Physical layer","ar":"الموزع (Hub): يرسل البيانات لكل المنافذ الباقية. يشتغل بالطبقة الفيزيائية (Physical layer).","key":1,"cons":["Non-intelligent device","Lack of security","Divides bandwidth"],"consAr":["جهاز غير ذكي","ما بيه أمان","يقسم سعة النقل (bandwidth) على الأجهزة"]},
+            {"n":"Switch","en":"Sends data only to the desired destination, using MAC addresses. Data link layer","ar":"المبدل (Switch): يرسل البيانات للجهاز المطلوب بس، ويعرفه من عنوان MAC. يشتغل بطبقة ربط البيانات (Data link layer).","key":1,"pros":["Intelligent and secure","Simultaneous data transfer"],"prosAr":["ذكي وآمن","ينقل بيانات أكثر من جهاز بنفس الوقت"]},
+            {"n":"Bridge","en":"Connects 2 LANs using MAC addresses. Data link layer","ar":"الجسر (Bridge): يربط شبكتين LAN باستعمال عناوين MAC. يشتغل بطبقة ربط البيانات (Data link layer).","key":1,"cons":["More primitive than a switch","No knowledge of IP addresses"],"consAr":["بدائي أكثر من الـ Switch","ما يعرف عناوين IP"]},
+            {"n":"Router","en":"Connects multiple devices to the Internet using the same IP. Network layer","ar":"الموجه (Router): يربط عدة أجهزة بالإنترنت باستعمال نفس عنوان الـ IP. يشتغل بطبقة الشبكة (Network layer).","key":1},
+            {"n":"Gateway","en":"A translator between 2 networks with different technologies. Transport layer and above","ar":"البوابة (Gateway): مترجم بين شبكتين تقنياتهم مختلفة. يشتغل بطبقة النقل وفوگها (Transport layer and above).","key":1},
+            {"n":"Modem","en":"Modulator-demodulator: converts digital signals into analog signals to travel via phone lines, and vice versa","ar":"المودم (مُضمِّن ومزيل تضمين): يحول الإشارة الرقمية (Digital) لإشارة تماثلية (Analog) حتى تمشي بخطوط التلفون، وبالعكس.","key":1}
+          ]
+        },
+        {
+          "h": "Routing",
+          "items": [
+            {"n":"Static routing","en":"Routing information is entered manually. For one or two routers","ar":"التوجيه الثابت: معلومات التوجيه ندخلها بإيدنا. يستعمل لراوتر واحد أو اثنين.","key":1,"cons":["Takes time","Prone to errors"],"consAr":["ياخذ وقت","معرض للأخطاء"]},
+            {"n":"Dynamic routing","en":"Routers transfer information to each other using routing protocols. For larger environments","ar":"التوجيه الديناميكي: الراوترات تنقل المعلومات وحدة للثانية باستعمال بروتوكولات التوجيه. يستعمل للشبكات الأكبر.","key":1}
+          ]
+        },
+        {
+          "h": "Network topology",
+          "d": "The way in which the network of computers is connected",
+          "items": [
+            {"n":"Bus","en":"A single cable (backbone) connects all devices","ar":"الناقل (Bus): كيبل واحد رئيسي (backbone) يربط كل الأجهزة.","key":1,"cons":["If the backbone cable fails, the entire network fails","Performance problems with many computers"],"consAr":["إذا تعطل الكيبل الرئيسي، تتعطل الشبكة كلها","الأداء يضعف إذا صارت الحواسيب هواي"]},
+            {"n":"Ring","en":"Every device has exactly two neighbors. Messages travel in the same direction","ar":"الحلقة (Ring): كل جهاز إله جارين اثنين بالضبط. الرسائل تمشي كلها بنفس الاتجاه.","key":1,"cons":["A failure in any cable or device can take down the entire network"],"consAr":["عطل بأي كيبل أو جهاز ممكن يوگف الشبكة كلها"]},
+            {"n":"Star","en":"All devices connect to a central point (hub, switch or router)","ar":"النجمة (Star): كل الأجهزة مربوطة بنقطة مركزية، وهي Hub أو Switch أو Router.","key":1,"pros":["A cable failure takes down only one computer"],"cons":["Requires more cable","If the hub fails, the entire network fails"],"prosAr":["عطل الكيبل يوگف حاسوب واحد بس"],"consAr":["يحتاج كيبلات أكثر","إذا تعطل الـ Hub، تتعطل الشبكة كلها"]},
+            {"n":"Tree","en":"Multiple star topologies together onto a bus","ar":"الشجرة (Tree): عدة شبكات نجمة (Star) مربوطة سوا على ناقل (Bus).","key":1,"pros":["Supports future expandability"],"prosAr":["يدعم التوسع بالمستقبل"]},
+            {"n":"Mesh","en":"Messages can take several possible paths, e.g. the Internet. Full mesh: every computer is connected to all the others. Partial mesh: some computers are not connected directly","ar":"المتشابكة (Mesh): الرسالة تكدر تمشي بأكثر من طريق، مثل الإنترنت. النوع الكامل (Full mesh): كل حاسوب مربوط بكل الباقيات. النوع الجزئي (Partial mesh): بعض الحواسيب مو مربوطة ببعض مباشرة.","key":1}
+          ],
+          "dAr": "شكل الشبكة (Topology): الطريقة اللي تنربط بيها حواسيب الشبكة."
+        },
+        {
+          "h": "Wireless networking",
+          "items": [
+            {"n":"Pros and cons","en":"","ar":"الشبكات اللاسلكية، فوائدها وعيوبها:","key":1,"pros":["No physical cabling","Useful for laptop users","Eliminates cable faults"],"cons":["Signal interference","Security issue"],"prosAr":["ما تحتاج مد كيبلات","مفيدة لمستخدمين اللابتوب","تلغي أعطال الكيبلات"],"consAr":["تشويش بالإشارة","مشكلة بالأمان"]},
+            {"n":"WPAN","en":"Wireless Personal Area Network: Infrared and Bluetooth, about 30 feet","ar":"الشبكة الشخصية اللاسلكية: الأشعة تحت الحمراء (Infrared) والبلوتوث، لمسافة حوالي 30 قدم.","key":1},
+            {"n":"WLAN","en":"Wireless Local Area Network: a campus or library","ar":"الشبكة المحلية اللاسلكية: مثل حرم جامعة أو مكتبة.","key":1},
+            {"n":"WMAN","en":"Wireless Metropolitan Area Network: different buildings in a city","ar":"شبكة المدينة اللاسلكية: تربط بنايات مختلفة جوه المدينة.","key":1},
+            {"n":"WWAN","en":"Wireless Wide Area Network: cities or countries, via satellites or antenna sites","ar":"الشبكة الواسعة اللاسلكية: تغطي مدن أو دول، عن طريق الأقمار الصناعية أو أبراج الهوائيات.","key":1}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "n": "7",
+      "title": "Microsoft Word",
+      "ar": "وورد",
+      "added": "2026-12-26",
+      "updated": null,
+      "skip": "خطوات الضغط زر زر. احفظ بس الأمر بيا قائمة موجود، وجربها بإيدك.",
+      "words": [
+        ["word processor","برنامج كتابة نصوص"],
+        ["alignment","محاذاة النص"],
+        ["margins","الهوامش"],
+        ["orientation","اتجاه الصفحة، طولي أو عرضي"],
+        ["cite","يذكر المصدر"],
+        ["envelopes","ظروف الرسائل"],
+        ["relocating","تغيير المكان"],
+        ["specify","يحدد"]
+      ],
+      "branches": [
+        {
+          "h": "Microsoft Word",
+          "items": [
+            {"n":"Definition","en":"A word processor created by Microsoft, included in the Microsoft Office suite","ar":"التعريف: برنامج معالجة نصوص سوته شركة Microsoft، وهو جزء من حزمة Microsoft Office.","key":1},
+            {"n":"Ribbon","en":"Selectable menus that do not disappear when you move the mouse","ar":"الشريط (Ribbon): قوائم تكدر تختار منها، وما تختفي من تحرك الماوس.","key":0}
+          ]
+        },
+        {
+          "h": "Ribbon menus",
+          "items": [
+            {"n":"File","en":"Options related to the file itself: New, Open, Save, Print, Close","ar":"قائمة ملف: خيارات تخص الملف نفسه: جديد، فتح، حفظ، طباعة، إغلاق.","key":1},
+            {"n":"Home","en":"Font size, alignment, copy/paste, bullets","ar":"قائمة الصفحة الرئيسية: حجم الخط، محاذاة النص، النسخ واللصق، والتعداد النقطي (bullets).","key":1},
+            {"n":"Insert","en":"Tables, pictures, links, headers and footers, page numbers","ar":"قائمة إدراج: الجداول، الصور، الروابط، رأس الصفحة وتذييلها (Header وFooter)، وأرقام الصفحات.","key":1},
+            {"n":"Page Layout","en":"Margins, orientation, size, columns, borders, spacing","ar":"قائمة تخطيط الصفحة: الهوامش، اتجاه الصفحة (طولي أو عرضي)، الحجم، الأعمدة، الحدود، والمسافات.","key":1},
+            {"n":"References","en":"Cite and reference sources","ar":"قائمة المراجع: ذكر المصادر والإشارة إلها.","key":1},
+            {"n":"Mailings","en":"Envelopes, labels and letters sent by mail","ar":"قائمة المراسلات: الظروف، الملصقات، والرسائل اللي تنرسل بالبريد.","key":1},
+            {"n":"Review","en":"Spelling and grammar, comments, track changes, compare documents","ar":"قائمة مراجعة: تدقيق الإملاء والقواعد، التعليقات، تتبع التغييرات، ومقارنة المستندات.","key":1},
+            {"n":"View","en":"Changes how the document is viewed. Zoom","ar":"قائمة عرض: تغير طريقة عرض المستند على الشاشة، والتكبير والتصغير (Zoom).","key":1}
+          ]
+        },
+        {
+          "h": "Key differences",
+          "items": [
+            {"n":"Save","en":"Saves without renaming or relocating the document","ar":"حفظ: يحفظ المستند بدون ما يغير اسمه أو مكانه.","key":1},
+            {"n":"Save As","en":"For the first time: specify a file name and location","ar":"حفظ باسم: لأول مرة تحفظ بيها، تحدد اسم الملف ومكانه.","key":1},
+            {"n":"Cut","en":"Removes the selected content to use it elsewhere","ar":"قص: يشيل المحتوى المحدد من مكانه، حتى تستعمله بمكان ثاني.","key":0},
+            {"n":"Copy","en":"Copies the content without removing it","ar":"نسخ: ينسخ المحتوى بدون ما يشيله من مكانه.","key":0},
+            {"n":"Close","en":"Closes the document without closing Word","ar":"إغلاق: يسد المستند بدون ما يسد برنامج Word.","key":0}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "n": "8",
+      "title": "E-Commerce",
+      "ar": "التجارة الإلكترونية",
+      "added": "2026-12-26",
+      "updated": null,
+      "skip": "التاريخ (Sabre, Travicom) يكفي تعرف إن بطاقات الائتمان وATM كانت بداياتها بالثمانينات، ومخططات نمو B2B وB2C.",
+      "words": [
+        ["perform","ينفذ"],
+        ["structured","منظم بترتيب ثابت"],
+        ["transmission","نقل، إرسال"],
+        ["procedure","إجراء، خطوات"],
+        ["operational costs","تكاليف التشغيل"],
+        ["guarantee","ضمان"],
+        ["prone to attack","معرض للهجوم"],
+        ["manufacturers","المصانع"],
+        ["distributors","الموزعين"],
+        ["bid","يقدم عرض سعر"],
+        ["agencies","دوائر حكومية"],
+        ["retail","البيع بالمفرد"]
+      ],
+      "branches": [
+        {
+          "h": "Definitions",
+          "items": [
+            {"n":"E-commerce","en":"The buying and selling of products or services over electronic systems such as the Internet","ar":"التجارة الإلكترونية: بيع وشراء المنتجات أو الخدمات عن طريق أنظمة إلكترونية، مثل الإنترنت.","key":1},
+            {"n":"E-business","en":"The use of information and communication technologies to perform business functions","ar":"الأعمال الإلكترونية: استعمال تقنيات المعلومات والاتصالات حتى ننفذ وظائف العمل.","key":1},
+            {"n":"EDI","en":"Electronic Data Interchange: structured transmission of data between organizations by electronic means","ar":"تبادل البيانات الإلكتروني: نقل بيانات منظمة بترتيب ثابت بين المؤسسات بوسائل إلكترونية.","key":1},
+            {"n":"EFT","en":"Electronic Funds Transfer: electronic transfer of money from one account to another","ar":"تحويل الأموال الإلكتروني: نقل الفلوس إلكترونياً من حساب لحساب ثاني.","key":1}
+          ]
+        },
+        {
+          "h": "Advantages and disadvantages",
+          "items": [
+            {"n":"E-commerce","en":"","ar":"فوائد التجارة الإلكترونية وعيوبها:","key":1,"pros":["Faster buying/selling procedure","Buying/selling 24/7","Low operational costs and better quality of services","Easy to start and manage a business","No need of physical company set-ups","Customers select products without moving around"],"cons":["No guarantee of product quality","Hackers: sites and payment gateways are prone to attack"],"prosAr":["البيع والشراء أسرع","تبيع وتشتري 24 ساعة بكل أيام الأسبوع","تكاليف تشغيل قليلة وجودة خدمات أحسن","سهل تبدي مشروع وتديره","ما تحتاج محل أو مقر فعلي للشركة","الزبون يختار المنتجات بدون ما يتنقل"],"consAr":["ماكو ضمان لجودة المنتج","الهاكرز: المواقع وبوابات الدفع معرضة للهجوم"]}
+          ]
+        },
+        {
+          "h": "Types of e-commerce",
+          "d": "The first letter sells, the second letter buys",
+          "items": [
+            {"n":"B2B","en":"Business-to-Business: manufacturers selling to distributors","ar":"من شركة إلى شركة: المصانع تبيع للموزعين.","key":1},
+            {"n":"B2C","en":"Business-to-Consumer: selling to the general public online","ar":"من شركة إلى مستهلك: البيع لعامة الناس عن طريق الإنترنت.","key":1},
+            {"n":"C2B","en":"Consumer-to-Business: a consumer posts his project and companies bid on it","ar":"من مستهلك إلى شركة: المستهلك ينشر مشروعه، والشركات تقدم عروض أسعارها عليه.","key":1},
+            {"n":"C2C","en":"Consumer-to-Consumer: between two people through a platform such as eBay","ar":"من مستهلك إلى مستهلك: بين شخصين، عن طريق منصة مثل eBay.","key":1},
+            {"n":"B2G","en":"Business-to-Government: businesses sell to government agencies","ar":"من شركة إلى حكومة: الشركات تبيع للدوائر الحكومية.","key":1},
+            {"n":"G2B","en":"Government-to-Business: government agencies sell to businesses","ar":"من حكومة إلى شركة: الدوائر الحكومية تبيع للشركات.","key":1},
+            {"n":"G2C","en":"Government-to-Consumer: government agencies serve consumers directly","ar":"من حكومة إلى مستهلك: الدوائر الحكومية تخدم المواطنين مباشرة.","key":1}
+          ],
+          "dAr": "أنواع التجارة الإلكترونية: الحرف الأول هو اللي يبيع، والحرف الثاني هو اللي يشتري."
+        },
+        {
+          "h": "History",
+          "items": [
+            {"n":"1980s","en":"Credit cards, ATM and telephone banking were forms of e-commerce","ar":"بالثمانينات: بطاقات الائتمان، والصراف الآلي (ATM)، والخدمات البنكية بالتلفون كانت من أشكال التجارة الإلكترونية.","key":0},
+            {"n":"By the end of 2000","en":"European and American companies offered services through the World Wide Web","ar":"بنهاية سنة 2000: الشركات الأوربية والأمريكية قدمت خدماتها عن طريق الويب (World Wide Web).","key":0}
+          ]
+        },
+        {
+          "h": "Uses",
+          "items": [
+            {"n":"Examples","en":"Online retail, digital products, online marketplaces, booking, food delivery, online advertising","ar":"أمثلة: البيع بالمفرد أونلاين، المنتجات الرقمية، الأسواق الإلكترونية، الحجوزات، توصيل الأكل، والإعلانات أونلاين.","key":0}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "n": "9",
+      "title": "Microsoft Excel",
+      "ar": "إكسل",
+      "added": "2026-12-26",
+      "updated": null,
+      "skip": "خطوات كل أمر بالتفصيل، والقوائم القديمة (Edit, Format, Window). جرب Sort وFilter وAutoSum بإيدك مرة، أثبت من القراية.",
+      "words": [
+        ["spreadsheet","جدول إلكتروني"],
+        ["horizontal","أفقي"],
+        ["vertical","عمودي"],
+        ["intersect","يتقاطع"],
+        ["indicates","يأشر على"],
+        ["subtraction","طرح"],
+        ["criteria","شروط"],
+        ["hidden","مخفي"],
+        ["appearance","الشكل"],
+        ["numerical value","القيمة الرقمية"],
+        ["scatter","مخطط نقاط"],
+        ["highlighted","المظلل"]
+      ],
+      "branches": [
+        {
+          "h": "Excel basics",
+          "d": "A spreadsheet program used to organize data, create charts and perform calculations",
+          "items": [
+            {"n":"Workbook","en":"An Excel file. It contains worksheets","ar":"المصنف: ملف إكسل كله. يحتوي على أوراق عمل (worksheets).","key":1},
+            {"n":"Worksheet","en":"Contains columns and rows","ar":"ورقة العمل: تحتوي على أعمدة وصفوف.","key":1},
+            {"n":"Row","en":"A horizontal group of cells","ar":"الصف: مجموعة خلايا أفقية (تمشي بالعرض)، ويتسمى برقم.","key":0},
+            {"n":"Column","en":"A vertical group of cells","ar":"العمود: مجموعة خلايا عمودية (تنزل لجوه)، ويتسمى بحرف.","key":0},
+            {"n":"Cell","en":"Where a column and a row intersect, e.g. B6","ar":"الخلية: المكان اللي يتقاطع بيه العمود ويا الصف، مثل B6 (العمود B والصف 6).","key":1}
+          ],
+          "dAr": "إكسل: برنامج جداول إلكترونية، نستعمله حتى نرتب البيانات، نسوي مخططات بيانية، وننفذ الحسابات."
+        },
+        {
+          "h": "Excel screen",
+          "items": [
+            {"n":"Title bar","en":"Displays the name of the workbook","ar":"شريط العنوان: يعرض اسم الملف (المصنف).","key":0},
+            {"n":"Name Box","en":"Indicates the active cell","ar":"مربع الاسم: يبين اسم الخلية الفعالة، يعني اللي إنت واگف عليها.","key":1},
+            {"n":"Formula Bar","en":"Shows the contents or the formula of the selected cell","ar":"شريط المعادلة: يعرض محتوى الخلية المحددة، أو المعادلة اللي بيها.","key":1},
+            {"n":"Status bar","en":"Shows if the worksheet is ready to enter data","ar":"شريط الحالة: يبين إذا ورقة العمل جاهزة لإدخال البيانات.","key":0}
+          ]
+        },
+        {
+          "h": "Formulas",
+          "d": "Start each formula with an equal sign (=)",
+          "items": [
+            {"n":"+  −  *  /","en":"Addition, subtraction, multiplication, division","ar":"الجمع، الطرح، الضرب، والقسمة.","key":1},
+            {"n":":","en":"A range of cells, e.g. A1:A5","ar":"مدى من الخلايا. مثلاً A1:A5 يعني من الخلية A1 لحد الخلية A5.","key":1}
+          ],
+          "dAr": "المعادلات: لازم كل معادلة تبدي بعلامة يساوي (=)."
+        },
+        {
+          "h": "Functions (AutoSum)",
+          "items": [
+            {"n":"Sum","en":"Adds the numbers","ar":"يجمع الأرقام.","key":1},
+            {"n":"Average","en":"Finds the average","ar":"يطلع المعدل (المتوسط).","key":1},
+            {"n":"Count Numbers","en":"Counts the numbers","ar":"يعد الأرقام، يعني كم رقم موجود، مو مجموعهن.","key":1},
+            {"n":"Max / Min","en":"The largest and smallest value","ar":"يطلع أكبر قيمة (Max) وأصغر قيمة (Min).","key":1}
+          ]
+        },
+        {
+          "h": "Sort and Filter",
+          "items": [
+            {"n":"Sort","en":"Orders the data. A-Z: lowest to highest. Z-A: highest to lowest","ar":"الفرز: يرتب البيانات. A-Z من الأصغر للأكبر، وZ-A من الأكبر للأصغر.","key":1},
+            {"n":"Expand the selection","en":"Sorts the entire data sheet, not just the selected column","ar":"توسيع التحديد: يرتب جدول البيانات كله، مو بس العمود المحدد.","key":0},
+            {"n":"Multi-level sorting","en":"Sorts by multiple criteria using Add Level","ar":"الفرز بأكثر من مستوى: يرتب حسب أكثر من شرط، باستعمال Add Level (إضافة مستوى).","key":0},
+            {"n":"Filter","en":"Displays only the data that meets the criteria. The rest is hidden","ar":"التصفية: تعرض البيانات اللي ينطبق عليها الشرط بس، والباقي ينخفي وما ينحذف.","key":1}
+          ]
+        },
+        {
+          "h": "Conditional formatting",
+          "d": "Changes the appearance of a cell based on criteria",
+          "items": [
+            {"n":"Highlight Cells Rules","en":"e.g. Greater Than","ar":"قواعد تمييز الخلايا: مثل شرط \"أكبر من\" (Greater Than).","key":1},
+            {"n":"Top/Bottom Rules","en":"The top or bottom ten items or ten percent","ar":"قواعد الأعلى والأدنى: أعلى أو أدنى عشر عناصر، أو أعلى أو أدنى عشرة بالمية.","key":0},
+            {"n":"Data Bars","en":"Converts numeric data into a bar graph inside the cells","ar":"أشرطة البيانات: تحول الأرقام لشريط بياني جوه الخلايا.","key":0},
+            {"n":"Color Scales","en":"Colors the cells based on their numerical value","ar":"مقاييس الألوان: تلون الخلايا حسب قيمتها الرقمية.","key":0}
+          ],
+          "dAr": "التنسيق الشرطي: يغير شكل الخلية حسب شروط معينة."
+        },
+        {
+          "h": "Other tools",
+          "items": [
+            {"n":"Format Cells","en":"Changes the appearance of the value without changing the value","ar":"تنسيق الخلايا: يغير شكل القيمة اللي يبين، بدون ما يغير القيمة نفسها.","key":1},
+            {"n":"Freeze Panes","en":"Keeps a column visible while you scroll","ar":"تجميد الأجزاء: يخلي عمود ثابت ومبين، وإنت تتحرك بباقي الجدول.","key":1},
+            {"n":"Charts","en":"Column, line, pie, bar, area, scatter (Insert tab)","ar":"المخططات البيانية: عمودي، خطي، دائري، شريطي، مساحي، ونقاط مبعثرة. تلگاها بقائمة Insert.","key":0},
+            {"n":"Print Area","en":"Prints only the highlighted area","ar":"منطقة الطباعة: يطبع الجزء المظلل (المحدد) بس.","key":0}
+          ]
+        }
+      ]
+    }
+  ],
+  "compare": {
+    "note": "سؤال المقارنة جاي بالنموذج السابق. اكتبها جدول، كل صف نقطة.",
+    "tables": [
+      {
+        "a": "RAM",
+        "b": "Cache memory",
+        "rows": [
+          ["Function","Temporary storage of data and programs while working","Saves repeated information requested by the processor","الوظيفة","خزن مؤقت للبيانات والبرامج أثناء الشغل","تحفظ المعلومات المتكررة اللي يطلبها المعالج"],
+          ["Speed","Slower than cache","Faster","السرعة","أبطأ من الـ Cache","أسرع"],
+          ["Capacity","Larger (4 to 32 GB)","Less","السعة","أكبر (من 4 إلى 32 گيگابايت)","أقل"],
+          ["Position","On the motherboard, connected to the CPU","Intermediary between the processor and RAM","المكان","على اللوحة الأم، مربوطة بالمعالج","وسيط بين المعالج وRAM"]
+        ]
+      },
+      {
+        "a": "Bus topology",
+        "b": "Star topology",
+        "rows": [
+          ["Connection","One backbone cable for all devices","A central hub, switch or router","الربط","كيبل رئيسي واحد لكل الأجهزة","جهاز بالمركز: Hub أو Switch أو Router"],
+          ["Cable","Less cable","More cable","الكيبل","كيبلات أقل","كيبلات أكثر"],
+          ["If a cable fails","The entire network fails (backbone)","Only one computer is down","إذا تعطل كيبل","تتعطل الشبكة كلها (إذا الكيبل الرئيسي)","حاسوب واحد بس يوگف"],
+          ["Weak point","The backbone cable","The hub","نقطة الضعف","الكيبل الرئيسي","الـ Hub"],
+          ["Limit","Works best with a limited number of devices","Number of hub connection points","الحد","يشتغل أحسن ويا عدد محدود من الأجهزة","حسب عدد نقاط التوصيل بالـ Hub"]
+        ]
+      },
+      {
+        "a": "RAM",
+        "b": "ROM",
+        "rows": [
+          ["Meaning","Random Access Memory","Read Only Memory","المعنى","ذاكرة الوصول العشوائي","ذاكرة القراءة فقط"],
+          ["Use","Stores the data the processor handles","Stores the BIOS permanently","الاستعمال","تخزن البيانات اللي يشتغل عليها المعالج","تخزن الـ BIOS بشكل دائم"],
+          ["Writing","Can be written on","Cannot be written or modified","الكتابة","تكدر تكتب عليها","ما تكدر تكتب عليها ولا تعدلها"],
+          ["Speed","Faster","Slower","السرعة","أسرع","أبطأ"],
+          ["Power off","Data is lost","Data is not lost","من تنقطع الكهرباء","البيانات تروح","البيانات ما تروح"]
+        ]
+      },
+      {
+        "a": "LAN",
+        "b": "WAN",
+        "rows": [
+          ["Area","A room, a building or one site","A city or a country","المساحة","غرفة أو بناية أو موقع واحد","مدينة أو دولة"],
+          ["Connects","Computers and devices","LANs together","شنو تربط","حواسيب وأجهزة","شبكات LAN ببعض"],
+          ["Distance","Close","Large","المسافة","قريبة","كبيرة"]
+        ]
+      },
+      {
+        "a": "Hub",
+        "b": "Switch",
+        "rows": [
+          ["Type","Non-intelligent","Intelligent","النوع","غير ذكي","ذكي"],
+          ["Sends data to","All the other ports","The desired destination only","لمن يرسل البيانات","لكل المنافذ الباقية","للجهاز المطلوب بس"],
+          ["OSI layer","Physical layer","Data link layer","طبقة الـ OSI","الطبقة الفيزيائية","طبقة ربط البيانات"],
+          ["Security","Lack of security","Secure","الأمان","ما بيه أمان","آمن"],
+          ["Bandwidth","Divided","Not divided","سعة النقل","تنقسم","ما تنقسم"]
+        ]
+      },
+      {
+        "a": "Static routing",
+        "b": "Dynamic routing",
+        "rows": [
+          ["Routing table","Entered manually","Built by routing protocols","جدول التوجيه","ندخله بإيدنا","تبنيه بروتوكولات التوجيه"],
+          ["Used for","One or two routers","Larger environments","يستعمل لـ","راوتر واحد أو اثنين","الشبكات الأكبر"],
+          ["Notes","Takes time, prone to errors","The practical solution","ملاحظات","ياخذ وقت ومعرض للأخطاء","الحل العملي"]
+        ]
+      }
+    ]
+  },
+  "draw": {
+    "note": "رسوم للأشياء اللي ما تنفهم من التعريف وحده. أشكال الـ `Topology` وسلم الوحدات موجودة جوه محاضراتها.",
+    "figures": [
+      {
+        "id": "von",
+        "title": "Von Neumann architecture",
+        "lecture": "1",
+        "height": 210,
+        "ar": "البرنامج والبيانات سوا بنفس الذاكرة. وحدة السيطرة تفسر التعليمات، والـ ALU يحسب.",
+        "on": ["*Von Neumann architecture"],
+        "shapes": [
+          ["box",60,105,70,40,"I/O"],
+          ["box",200,105,110,60,"Main memory"],
+          ["box",335,55,90,40,"ALU"],
+          ["box",335,155,100,40,"Control unit"],
+          ["both","M98 105H141"],
+          ["both","M258 92L287 68"],
+          ["both","M258 118L283 142"],
+          ["note",200,155,"Program + data"]
+        ]
+      },
+      {
+        "id": "mem",
+        "title": "CPU, Cache, RAM, Hard disk",
+        "lecture": "2",
+        "height": 150,
+        "ar": "المعالج يدور بالـ Cache أول، لأنه أسرع. إذا ما لكى، يروح للـ RAM. والهارد يخزن بشكل دائم.",
+        "on": ["Cache","Cache memory"],
+        "shapes": [
+          ["box",44,60,70,40,"CPU"],
+          ["box",148,60,76,40,"Cache"],
+          ["box",252,60,76,40,"RAM"],
+          ["box",356,60,76,40,"HDD"],
+          ["both","M82 60H107"],
+          ["both","M189 60H211"],
+          ["both","M293 60H315"],
+          ["note",148,102,"Fastest"],
+          ["note",148,120,"Smallest"],
+          ["note",252,102,"Temporary"],
+          ["note",356,102,"Permanent"]
+        ]
+      },
+      {
+        "id": "clu",
+        "title": "Sector and Cluster",
+        "lecture": "3",
+        "height": 150,
+        "ar": "الـ Sector أصغر قطعة بالقرص، والـ Cluster مجموعة منها.",
+        "on": ["Cluster"],
+        "shapes": [
+          ["box",77,65,76,40,"Sector"],
+          ["box",159,65,76,40,"Sector"],
+          ["box",241,65,76,40,"Sector"],
+          ["box",323,65,76,40,"Sector"],
+          ["frame",30,34,340,62],
+          ["note",200,24,"Cluster"],
+          ["note",200,120,"e.g. 4 sectors × 512 = 2048 bytes"]
+        ]
+      },
+      {
+        "id": "isp",
+        "title": "How you connect to the Internet",
+        "lecture": "4",
+        "height": 130,
+        "ar": "الحاسبة وبيها متصفح، والمودم يترجم، وشركة الإنترنت توصلك.",
+        "on": ["ISP"],
+        "shapes": [
+          ["box",52,55,84,40,"Computer"],
+          ["box",158,55,72,40,"Modem"],
+          ["box",252,55,60,40,"ISP"],
+          ["box",348,55,80,40,"Internet"],
+          ["both","M96 55H118"],
+          ["both","M196 55H218"],
+          ["both","M284 55H304"],
+          ["note",52,97,"+ Browser"],
+          ["note",158,97,"Translates"],
+          ["note",252,97,"Provides"]
+        ]
+      },
+      {
+        "id": "srv",
+        "title": "Server and Workstation",
+        "lecture": "5",
+        "height": 190,
+        "ar": "السيرفر يجهز الموارد، مثل الملفات والطابعة، والباقين يستعملوها.",
+        "on": ["Server"],
+        "shapes": [
+          ["box",200,45,100,40,"Server"],
+          ["box",70,150,104,40,"Workstation"],
+          ["both","M165 68L88 127"],
+          ["box",200,150,104,40,"Workstation"],
+          ["both","M200 68V127"],
+          ["box",330,150,104,40,"Workstation"],
+          ["both","M235 68L312 127"]
+        ]
+      },
+      {
+        "id": "hub",
+        "title": "Hub and Switch: A sends to C",
+        "lecture": "5",
+        "height": 230,
+        "ar": "الـ Hub يدز للكل، والـ Switch يدز للجهاز المطلوب بس لأنه يعرف عنوانه.",
+        "on": ["Hub","Switch"],
+        "shapes": [
+          ["arrow","M128 86L156 53"],
+          ["arrow","M128 114L156 147"],
+          ["arrow","M34 100H56"],
+          ["arrow","M134 100H154"],
+          ["box",18,100,30,30,"A"],
+          ["box",95,100,72,40,"Hub"],
+          ["box",175,40,30,30,"B"],
+          ["box",175,100,30,30,"C"],
+          ["box",175,160,30,30,"D"],
+          ["line","M328 86L358 50M328 114L358 150"],
+          ["arrow","M234 100H256"],
+          ["arrow","M334 100H354"],
+          ["box",218,100,30,30,"A"],
+          ["box",295,100,72,40,"Switch"],
+          ["box",375,40,30,30,"B"],
+          ["box",375,100,30,30,"C"],
+          ["box",375,160,30,30,"D"],
+          ["note",95,210,"Sends to all"],
+          ["note",295,210,"Sends to C only"]
+        ]
+      },
+      {
+        "id": "brg",
+        "title": "Bridge, Router, Gateway",
+        "lecture": "5",
+        "height": 250,
+        "ar": "الـ Bridge يربط شبكتين محليتين، والـ Router للإنترنت، والـ Gateway مترجم بين تقنيتين مختلفات.",
+        "on": ["Bridge","Router","Gateway"],
+        "shapes": [
+          ["box",55,30,92,40,"LAN 1"],
+          ["box",200,30,84,40,"Bridge"],
+          ["box",345,30,92,40,"LAN 2"],
+          ["both","M103 30H154"],
+          ["both","M244 30H295"],
+          ["note",200,68,"Joins 2 LANs"],
+          ["box",55,110,92,40,"LAN"],
+          ["box",200,110,84,40,"Router"],
+          ["box",345,110,92,40,"Internet"],
+          ["both","M103 110H154"],
+          ["both","M244 110H295"],
+          ["note",200,148,"Many devices, same IP"],
+          ["box",55,190,92,40,"Network A"],
+          ["box",200,190,84,40,"Gateway"],
+          ["box",345,190,92,40,"Network B"],
+          ["both","M103 190H154"],
+          ["both","M244 190H295"],
+          ["note",200,228,"Translates between technologies"]
+        ]
+      },
+      {
+        "id": "mod",
+        "title": "Modem",
+        "lecture": "5",
+        "height": 160,
+        "ar": "الحاسبة تحچي 0 و1، وخط التلفون ينقل موجة. المودم يترجم بيناتهم.",
+        "on": ["Modem"],
+        "shapes": [
+          ["box",44,60,80,40,"Computer"],
+          ["box",152,60,64,40,"Modem"],
+          ["box",258,60,64,40,"Modem"],
+          ["box",360,60,76,40,"Computer"],
+          ["line","M86 60H118M292 60H320"],
+          ["curve","M173 18q8-28 16 0t16 0t16 0t16 0"],
+          ["line","M80 30h7v-18h9v18h9v-18h9v18h7"],
+          ["line","M290 30h7v-18h9v18h9v-18h9v18h7"],
+          ["line","M186 60H224"],
+          ["note",100,104,"Digital"],
+          ["note",205,104,"Analog"],
+          ["note",310,104,"Digital"],
+          ["note",152,136,"Modulator"],
+          ["note",258,136,"Demodulator"]
+        ]
+      },
+      {
+        "id": "rou",
+        "title": "Static and Dynamic routing",
+        "lecture": "5",
+        "height": 210,
+        "ar": "بالـ Static إنت تكتب الجداول بإيدك. بالـ Dynamic الراوترات تتفاهم وحدها.",
+        "on": ["Static routing","Dynamic routing"],
+        "shapes": [
+          ["text",95,20,"Static"],
+          ["text",300,20,"Dynamic"],
+          ["box",95,60,74,40,"Person"],
+          ["box",48,150,68,40,"Router"],
+          ["box",142,150,68,40,"Router"],
+          ["arrow","M84 82L58 126"],
+          ["arrow","M106 82L132 126"],
+          ["box",300,60,68,40,"Router"],
+          ["box",248,150,68,40,"Router"],
+          ["box",352,150,68,40,"Router"],
+          ["both","M288 84L260 126"],
+          ["both","M312 84L340 126"],
+          ["both","M286 150H314"],
+          ["note",95,195,"Typed manually"],
+          ["note",300,195,"Share by protocols"]
+        ]
+      },
+      {
+        "id": "ec",
+        "title": "Types of e-commerce",
+        "lecture": "8",
+        "height": 220,
+        "ar": "السهم يطلع من البايع ويروح للمشتري. B2B وC2C يعني الاثنين من نفس النوع.",
+        "on": ["*Types of e-commerce"],
+        "shapes": [
+          ["box",70,60,86,40,"Business"],
+          ["box",330,60,90,40,"Consumer"],
+          ["box",200,180,104,40,"Government"],
+          ["arrow","M117 50H281"],
+          ["arrow","M283 72H119"],
+          ["arrow","M75 84L146 162"],
+          ["arrow","M168 156L98 84"],
+          ["arrow","M254 164L320 84"],
+          ["note",200,42,"B2C"],
+          ["note",200,92,"C2B"],
+          ["note",82,132,"B2G"],
+          ["note",154,120,"G2B"],
+          ["note",312,132,"G2C"],
+          ["note",70,28,"B2B"],
+          ["note",330,28,"C2C"]
+        ]
+      },
+      {
+        "id": "cel",
+        "title": "Row, Column, Cell, Range",
+        "lecture": "9",
+        "height": 230,
+        "ar": "العمود بحرف، والصف برقم، والخلية تقاطعهم. والـ Range مجموعة خلايا.",
+        "on": ["Cell","Range"],
+        "shapes": [
+          ["note",105,24,"A"],
+          ["note",175,24,"B"],
+          ["note",245,24,"C"],
+          ["note",315,24,"D"],
+          ["note",52,54,"1"],
+          ["cell",70,34,70,32],
+          ["cell",140,34,70,32],
+          ["cell",210,34,70,32],
+          ["cell",280,34,70,32],
+          ["note",52,86,"2"],
+          ["cell",70,66,70,32],
+          ["cell",140,66,70,32],
+          ["cell",210,66,70,32],
+          ["cell",280,66,70,32],
+          ["note",52,118,"3"],
+          ["cell",70,98,70,32],
+          ["cell",140,98,70,32],
+          ["cell",210,98,70,32],
+          ["cell",280,98,70,32],
+          ["note",52,150,"4"],
+          ["cell",70,130,70,32],
+          ["cell",140,130,70,32],
+          ["cell",210,130,70,32],
+          ["cell",280,130,70,32],
+          ["note",52,182,"5"],
+          ["cell",70,162,70,32],
+          ["cell",140,162,70,32],
+          ["cell",210,162,70,32],
+          ["cell",280,162,70,32],
+          ["mark",70,34,70,160],
+          ["box",245,114,70,32,"C3"],
+          ["note",105,218,"Range A1:A5"],
+          ["note",265,218,"Cell C3 = column C + row 3"]
+        ]
+      }
+    ]
+  },
+  "words": {"note":"الكلمة اللي تحتها خط منقط بالمخطط، دوس عليها ويطلع معناها. وهنا كلهن سوا."},
+  "shortcuts": [
+    {
+      "h": "Windows 10",
+      "rows": [
+        {"k":"Windows","en":"Show the Start menu","ar":"قائمة Start"},
+        {"k":"Windows + D","en":"Show Windows desktop","ar":"سطح المكتب"},
+        {"k":"Windows + E","en":"Open Windows Explorer","ar":"مستكشف الملفات"},
+        {"k":"Windows + L","en":"Lock your device","ar":"قفل الجهاز"},
+        {"k":"Windows + I","en":"Open Windows 10 settings","ar":"الإعدادات"},
+        {"k":"Windows + R","en":"Run a command","ar":"نافذة Run"},
+        {"k":"Windows + S","en":"Search with Cortana (keyboard input)","ar":"بحث بالكتابة"},
+        {"k":"Windows + C","en":"Search with Cortana (speech)","ar":"بحث بالصوت (Cortana)"},
+        {"k":"Windows + A","en":"Open Action Center","ar":"Action Center، الإشعارات"},
+        {"k":"Windows + P","en":"Project a screen","ar":"عرض على شاشة ثانية"},
+        {"k":"Windows + K","en":"Connect to wireless displays and audio devices","ar":"ربط شاشة أو صوت لاسلكي"},
+        {"k":"Windows + X","en":"Open Start button context menu","ar":"قائمة زر Start (كلك يمين)"},
+        {"k":"Windows + H","en":"Share content","ar":"مشاركة المحتوى"},
+        {"k":"Windows + G","en":"Open the Game Bar","ar":"Game Bar"},
+        {"k":"Windows + Space","en":"Switch keyboard input language","ar":"تبديل لغة الكيبورد"}
+      ]
+    },
+    {
+      "h": "Windows 10 (2)",
+      "rows": [
+        {"k":"Windows + Tab","en":"Launch Task View","ar":"Task View"},
+        {"k":"Windows + Ctrl + D","en":"Create new virtual desktop","ar":"سطح مكتب افتراضي جديد"},
+        {"k":"Windows + Ctrl + F4","en":"Close current virtual desktop","ar":"سد سطح المكتب الافتراضي"},
+        {"k":"Windows + Ctrl + ← →","en":"Switch between virtual desktops","ar":"التنقل بين أسطح المكتب"},
+        {"k":"Windows + Arrows","en":"Position windows on your screen","ar":"ترتيب مكان النافذة"},
+        {"k":"Windows + Shift + ← →","en":"Move current window to another monitor","ar":"نقل النافذة لشاشة ثانية"},
+        {"k":"Windows + 1, 2, 3","en":"Open programs pinned to the taskbar","ar":"فتح برنامج مثبت على الـ Taskbar"},
+        {"k":"Alt + Tab","en":"Switch to previous window","ar":"النافذة السابقة"},
+        {
+          "k": "Alt + Space",
+          "en": "Restore, move, size, minimize, maximize or close window",
+          "ar": "قائمة النافذة: تصغير، تكبير، نقل"
+        },
+        {
+          "k": "Alt + F4",
+          "en": "Close current window. On the desktop: open Power dialogue",
+          "ar": "سد النافذة، أو قائمة الإطفاء من سطح المكتب"
+        },
+        {"k":"Delete","en":"Send to the Recycle Bin","ar":"حذف لسلة المحذوفات"},
+        {"k":"Shift + Delete","en":"Delete permanently","ar":"حذف نهائي"}
+      ]
+    },
+    {
+      "h": "Word",
+      "rows": [
+        {"k":"Ctrl + N","en":"New document","ar":"ملف جديد"},
+        {"k":"Ctrl + O","en":"Open document","ar":"فتح ملف"},
+        {"k":"Ctrl + S","en":"Save","ar":"حفظ"},
+        {"k":"Ctrl + C","en":"Copy","ar":"نسخ"},
+        {"k":"Ctrl + X","en":"Cut","ar":"قص"},
+        {"k":"Ctrl + V","en":"Paste","ar":"لصق"},
+        {"k":"F7","en":"Spelling and grammar check","ar":"تدقيق إملائي"},
+        {"k":"Alt + F4","en":"Close the program","ar":"سد البرنامج"}
+      ]
+    },
+    {
+      "h": "Excel",
+      "rows": [
+        {"k":"Ctrl + A","en":"Select all","ar":"تحديد الكل"},
+        {"k":"Ctrl + Z","en":"Undo","ar":"تراجع"},
+        {"k":"Ctrl + C / X / V","en":"Copy, cut, paste","ar":"نسخ، قص، لصق"},
+        {"k":"Shift + Arrows","en":"Highlight cells","ar":"تحديد خلايا"},
+        {"k":"Enter","en":"Move down","ar":"خلية لجوه"},
+        {"k":"Shift + Enter","en":"Move up","ar":"خلية لفوك"},
+        {"k":"Home","en":"Move to the beginning of the worksheet","ar":"بداية الورقة (هيج مكتوبة بالملزمة)"}
+      ]
+    }
+  ],
+  "abbr": {
+    "note": "علامة * تعني إن الملزمة ذكرت الاختصار بدون ما تفتحه، والكلمة الكاملة ضفتها أنا.",
+    "groups": [
+      {
+        "h": "Computer",
+        "rows": [
+          ["CPU","Central Processing Unit"],
+          ["CU","Control Unit"],
+          ["ALU","Arithmetic Logic Unit"],
+          ["EU","Execution Unit"],
+          ["BIU","Bus Interface Unit*"],
+          ["I/O","Input / Output"],
+          ["RAM","Random Access Memory"],
+          ["ROM","Read Only Memory"],
+          ["BIOS","Basic Input/Output System*"],
+          ["HDD","Hard Disk Drive"],
+          ["CD","Compact Disc*"],
+          ["DVD","Digital Versatile Disc*"],
+          ["CRT","Cathode Ray Tube"],
+          ["LCD","Liquid Crystal Display"],
+          ["PC","Personal Computer"],
+          ["PDA","Personal Digital Assistant"],
+          ["AI","Artificial Intelligence"]
+        ]
+      },
+      {
+        "h": "Windows and software",
+        "rows": [
+          ["GUI","Graphical User Interface"],
+          ["MS-DOS","Microsoft Disk Operating System*"],
+          ["FAT","File Allocation Table"],
+          ["NTFS","New Technology File System"],
+          ["VBA","Visual Basic for Applications"]
+        ]
+      },
+      {
+        "h": "Internet",
+        "rows": [
+          ["WWW","World Wide Web"],
+          ["HTTP","Hypertext Transfer Protocol"],
+          ["FTP","File Transfer Protocol"],
+          ["ISP","Internet Service Provider"],
+          ["IP","Internet Protocol*"],
+          ["ADSL","Asymmetric Digital Subscriber Line*"]
+        ]
+      },
+      {
+        "h": "Networks",
+        "rows": [
+          ["LAN","Local Area Network"],
+          ["MAN","Metropolitan Area Network"],
+          ["WAN","Wide Area Network"],
+          ["WLAN","Wireless Local Area Network"],
+          ["WPAN","Wireless Personal Area Network"],
+          ["WMAN","Wireless Metropolitan Area Network"],
+          ["WWAN","Wireless Wide Area Network"],
+          ["IR","InfraRed"],
+          ["MAC","Media Access Control*"],
+          ["OSI","Open Systems Interconnection*"],
+          ["UTP","Unshielded Twisted Pair"],
+          ["Modem","Modulator-Demodulator"],
+          ["ISDN","Integrated Services Digital Network*"]
+        ]
+      },
+      {
+        "h": "E-commerce",
+        "rows": [
+          ["EDI","Electronic Data Interchange"],
+          ["EFT","Electronic Funds Transfer"],
+          ["ATM","Automated Teller Machine"],
+          ["B2B","Business-to-Business"],
+          ["B2C","Business-to-Consumer"],
+          ["C2B","Consumer-to-Business"],
+          ["C2C","Consumer-to-Consumer"],
+          ["B2G","Business-to-Government"],
+          ["G2B","Government-to-Business"],
+          ["G2C","Government-to-Consumer"]
+        ]
+      }
+    ]
+  }
+}

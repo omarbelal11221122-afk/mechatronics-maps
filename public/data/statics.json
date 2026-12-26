@@ -1,0 +1,7079 @@
+{
+ "id": "statics",
+ "name": "الستاتك",
+ "en": "Engineering Mechanics: Statics",
+ "also": [
+  "ستاتك",
+  "ستاتيك",
+  "الستاتيك",
+  "statics",
+  "ميكانيك هندسي"
+ ],
+ "title": "مخططات الستاتك",
+ "neat": true,
+ "note": "من ملازم د. عدنان، المحاضرات 1 إلى 4. **الأصفر** هو القوانين، والرسم يم كل موضوع. حل المثال بنفسك أول، وبعدها طلع الخطوات وحدة وحدة. الاختيار من تقديري، مو من الدكتور.",
+ "parts": [
+  {
+   "id": "a",
+   "lectures": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "id": "1",
+   "n": "1",
+   "title": "Units and Newton’s laws",
+   "ar": "الوحدات وقوانين نيوتن",
+   "added": "2026-12-26",
+   "updated": null,
+   "skip": "أفرع الميكانيك غير الـ Statics، وقصة الكتاب والـ Classroom. ثابت الجذب G ينعطى بالسؤال عادة، فافهم القانون بس.",
+   "words": [
+    [
+     "rigid bodies",
+     "أجسام صلبة، ما يتغير شكلها"
+    ],
+    [
+     "deformable bodies",
+     "أجسام يتغير شكلها"
+    ],
+    [
+     "at rest",
+     "ساكن"
+    ],
+    [
+     "unless",
+     "إلا إذا"
+    ],
+    [
+     "exert",
+     "يأثر بقوة على"
+    ],
+    [
+     "magnitude",
+     "المقدار"
+    ],
+    [
+     "opposite",
+     "معاكس"
+    ],
+    [
+     "derived",
+     "مشتق، ينحسب من غيره"
+    ],
+    [
+     "conversion factor",
+     "معامل التحويل"
+    ],
+    [
+     "cancel",
+     "ينشطب ويختصر"
+    ],
+    [
+     "prefix",
+     "البادئة اللي قبل الوحدة، مثل kilo"
+    ],
+    [
+     "plural",
+     "صيغة الجمع"
+    ],
+    [
+     "weight",
+     "الوزن، وهو قوة"
+    ],
+    [
+     "mass",
+     "الكتلة"
+    ]
+   ],
+   "branches": [
+    {
+     "h": "Where statics fits",
+     "items": [
+      {
+       "n": "Statics",
+       "en": "Rigid bodies: forces on things that do not change shape",
+       "ar": "الستاتك: يدرس القوى على أجسام صلبة، يعني ما يتغير شكلها. الميكانيك كله يدرس شنو يصير للجسم من تأثر عليه قوى.",
+       "key": 0,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Newton’s laws",
+     "items": [
+      {
+       "n": "First law",
+       "en": "A body stays at rest, or moves at constant speed in a straight line, unless acted upon by a force",
+       "ar": "القانون الأول: الجسم يبقى ساكن، أو يتحرك بسرعة ثابتة وبخط مستقيم، إلا إذا أثرت عليه قوة. هذا أساس الاتزان بالمحاضرة الرابعة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Second law",
+       "en": "\\(\\ou{\\mathbf{F}}=\\gv{m}\\,\\gv{\\mathbf{a}}\\)",
+       "ar": "القانون الثاني: القوة تساوي الكتلة مضروبة بالتعجيل.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Third law",
+       "en": "Two bodies exert forces on each other with the same magnitude but opposite directions",
+       "ar": "القانون الثالث: إذا جسمين أثروا واحد على الثاني، فالقوتين متساويات بالمقدار ومتعاكسات بالاتجاه.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Weight",
+     "items": [
+      {
+       "n": "Weight from mass",
+       "en": "\\(\\ou{W}=\\gv{m}\\,\\gv{g}\\)",
+       "ar": "الوزن: الكتلة مضروبة بتعجيل الجاذبية. الوزن قوة، فوحدته نيوتن أو باوند.",
+       "key": 1,
+       "ex": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Which g to use",
+       "en": "SI: \\(g=9.81\\ \\text{m/s}^2\\), FPS: \\(g=32.2\\ \\text{ft/s}^2\\)",
+       "ar": "إذا الكتلة بالـ kg استعمل 9.81، وإذا بالـ slug استعمل 32.2.",
+       "key": 1,
+       "kind": "when"
+      },
+      {
+       "n": "Mass from weight",
+       "en": "\\(\\ou{m}\\,(\\text{slug})=\\dfrac{\\gv{W}\\,(\\text{lb})}{\\gv{g}\\,(\\text{ft/s}^2)}\\)",
+       "ar": "إذا انطاك الوزن بالباوند وتريد الكتلة، قسمه على 32.2 وتطلع بالـ slug.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Gravitational attraction",
+       "en": "\\(\\ou{F}=G\\dfrac{\\gv{m_1}\\gv{m_2}}{\\gv{r}^2}\\)",
+       "ar": "قانون الجذب: قوة الجذب بين جسمين. m1 وm2 الكتل، وr المسافة بينهن.",
+       "key": 0,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Converting units",
+     "d": "Units are multiplied and cancelled like algebra",
+     "dAr": "الوحدات تنضرب وتنشطب مثل الجبر بالضبط.",
+     "items": [
+      {
+       "n": "When to convert",
+       "en": "Use it when the given units and the required units are different",
+       "ar": "شوكت أحول: من تكون وحدات السؤال غير الوحدات المطلوبة، أو من تتخلط وحدات النظامين.",
+       "key": 0,
+       "kind": "when"
+      },
+      {
+       "n": "Steps to convert",
+       "en": "1) Write the number with its units 2) Multiply by a conversion factor written as a fraction, with the unit you want to remove on the opposite side 3) Cancel the units 4) If the unit has a power, raise the whole factor to that power 5) Choose an appropriate prefix",
+       "ar": "1) اكتب الرقم ويا وحداته 2) اضربه بمعامل التحويل ككسر، وخلي الوحدة اللي تريد تشيلها بالجهة المعاكسة 3) اشطب الوحدات المتشابهة 4) إذا الوحدة عليها أس، ارفع المعامل كله لنفس الأس 5) اختار بادئة مناسبة مثل kilo أو Mega",
+       "key": 1,
+       "ex": 4,
+       "kind": "steps"
+      },
+      {
+       "n": "Factors to know",
+       "en": "\\(1\\,\\text{lb}=4.448\\,\\text{N}\\), \\(1\\,\\text{slug}=14.59\\,\\text{kg}\\), \\(1\\,\\text{ft}=0.3048\\,\\text{m}\\)",
+       "ar": "أهم ثلاث معاملات: للقوة وللكتلة وللطول.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Inside FPS",
+       "en": "\\(1\\,\\text{ft}=12\\,\\text{in}\\), \\(1\\,\\text{mi}=5280\\,\\text{ft}\\), \\(1\\,\\text{kip}=1000\\,\\text{lb}\\), \\(1\\,\\text{ton}=2000\\,\\text{lb}\\)",
+       "ar": "تحويلات جوه النظام الأمريكي نفسه.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Prefixes",
+     "items": [
+      {
+       "n": "Large",
+       "en": "giga G \\(=10^{9}\\), mega M \\(=10^{6}\\), kilo k \\(=10^{3}\\)",
+       "ar": "بادئات الأرقام الكبيرة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Small",
+       "en": "milli m \\(=10^{-3}\\), micro µ \\(=10^{-6}\\), nano n \\(=10^{-9}\\)",
+       "ar": "بادئات الأرقام الصغيرة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Steps with prefixes",
+       "en": "1) Change every number to base units 2) Do the calculation 3) Choose an appropriate prefix for the answer",
+       "ar": "1) حول كل رقم للوحدة الأساسية بدون بادئة 2) سوي العملية 3) اختار بادئة مناسبة للناتج",
+       "key": 1,
+       "ex": 5,
+       "kind": "steps"
+      },
+      {
+       "n": "Power of a prefix",
+       "en": "\\(\\text{kN}^2=(\\text{kN})^2=10^{6}\\ \\text{N}^2\\)",
+       "ar": "انتبه: التربيع يشمل البادئة هم، مو بس النيوتن.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Writing SI units",
+     "items": [
+      {
+       "n": "Rules",
+       "en": "1) No plural: 5 kg, not kgs 2) Separate units with a dot: \\(\\text{m}\\cdot\\text{s}\\) 3) Most symbols are lowercase, except N, Pa, M and G",
+       "ar": "1) ما تكتب الوحدة بالجمع 2) افصل بين الوحدات بنقطة 3) أغلب الرموز حروف صغيرة، عدا N وPa وM وG",
+       "key": 0,
+       "kind": "steps"
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Newton’s second law",
+     "ar": "قانون نيوتن الثاني",
+     "t": "\\ou{\\mathbf{F}}=\\gv{m}\\,\\gv{\\mathbf{a}}",
+     "w": "Relates force, mass and acceleration",
+     "wAr": "يربط القوة والكتلة والتعجيل.",
+     "fig": "n2",
+     "ex": 1
+    },
+    {
+     "n": "Weight",
+     "ar": "الوزن",
+     "t": "\\ou{W}=\\gv{m}\\,\\gv{g}",
+     "w": "When the mass is given and you need a force",
+     "wAr": "من ينطيك كتلة وتحتاج قوة. لا تنسى تضرب بالـ g.",
+     "fig": "wgt",
+     "ex": 1,
+     "also": [
+      "\\gv{g}=9.81\\ \\text{m/s}^2",
+      "\\gv{g}=32.2\\ \\text{ft/s}^2"
+     ]
+    },
+    {
+     "n": "Gravitational attraction",
+     "ar": "قانون الجذب",
+     "t": "\\ou{F}=G\\,\\frac{\\gv{m_1}\\gv{m_2}}{\\gv{r}^2}",
+     "w": "Force between two particles a distance r apart",
+     "wAr": "قوة الجذب بين جسمين بينهن مسافة r.",
+     "fig": "grv",
+     "also": [
+      "G=66.73(10^{-12})\\ \\frac{\\text{m}^3}{\\text{kg}\\cdot\\text{s}^2}"
+     ]
+    },
+    {
+     "n": "Conversion factors",
+     "ar": "معاملات التحويل",
+     "t": "\\begin{aligned}1\\ \\text{lb}&=4.448\\ \\text{N}\\\\1\\ \\text{slug}&=14.59\\ \\text{kg}\\\\1\\ \\text{ft}&=0.3048\\ \\text{m}\\end{aligned}",
+     "w": "Between FPS and SI",
+     "wAr": "للتحويل بين النظام الأمريكي والدولي.",
+     "fig": "cnv",
+     "ex": 4
+    }
+   ],
+   "problems": [
+    {
+     "q": "Example 1. Determine the weight in newtons of a car whose mass is \\(1400\\ \\text{kg}\\). Convert the mass to slugs, then find its weight in pounds.",
+     "ar": "سيارة كتلتها 1400 كغم. جد وزنها بالنيوتن، حول الكتلة إلى slug، وبعدها جد الوزن بالباوند.",
+     "steps": [
+      {
+       "t": "\\(W=mg=1400(9.81)=13\\,730\\ \\text{N}\\)",
+       "ar": "الكتلة بالـ kg، فنستعمل 9.81."
+      },
+      {
+       "t": "\\(\\displaystyle m=1400\\ \\text{kg}\\left(\\frac{1\\ \\text{slug}}{14.594\\ \\text{kg}}\\right)=95.9\\ \\text{slug}\\)",
+       "ar": "خلينا kg جوه حتى تنشطب."
+      },
+      {
+       "t": "\\(W=mg=95.9(32.2)=3090\\ \\text{lb}\\)",
+       "ar": "هسه الكتلة بالـ slug، فنستعمل 32.2."
+      }
+     ],
+     "answer": "\\(W=13\\,730\\ \\text{N}\\), \\(m=95.9\\ \\text{slug}\\), \\(W=3090\\ \\text{lb}\\)",
+     "use": "الوزن"
+    },
+    {
+     "q": "Example 1.1. Convert \\(2\\ \\text{km/h}\\) to \\(\\text{m/s}\\). How many \\(\\text{ft/s}\\) is this?",
+     "ar": "حول 2 كم/ساعة إلى متر/ثانية، وبعدها إلى قدم/ثانية.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle 2\\ \\text{km/h}=\\frac{2\\ \\text{km}}{\\text{h}}\\left(\\frac{1000\\ \\text{m}}{1\\ \\text{km}}\\right)\\left(\\frac{1\\ \\text{h}}{3600\\ \\text{s}}\\right)\\)",
+       "ar": "كل وحدة نريد نشيلها، نخليها بالجهة المعاكسة."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{2000\\ \\text{m}}{3600\\ \\text{s}}=0.556\\ \\text{m/s}\\)",
+       "ar": "انشطبت km وh وبقى m/s."
+      },
+      {
+       "t": "\\(\\displaystyle 0.556\\ \\text{m/s}\\left(\\frac{1\\ \\text{ft}}{0.3048\\ \\text{m}}\\right)=1.82\\ \\text{ft/s}\\)",
+       "ar": "نقسم على 0.3048 لأن m لازم تكون جوه."
+      }
+     ],
+     "answer": "\\(0.556\\ \\text{m/s}=1.82\\ \\text{ft/s}\\)",
+     "use": "تحويل السرعة"
+    },
+    {
+     "q": "Convert a torque of \\(47\\ \\text{in}\\cdot\\text{lb}\\) into SI units.",
+     "ar": "حول عزم مقداره 47 in·lb إلى وحدات SI.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle 47\\ \\text{in}\\cdot\\text{lb}\\left(\\frac{0.3048\\ \\text{m}}{12\\ \\text{in}}\\right)\\left(\\frac{4.4482\\ \\text{N}}{1\\ \\text{lb}}\\right)\\)",
+       "ar": "القدم 12 إنج ويساوي 0.3048 متر، فنستعملهن سوا بمعامل واحد."
+      },
+      {
+       "t": "\\(=5.31\\ \\text{N}\\cdot\\text{m}\\)",
+       "ar": "الملزمة كاتبته 5.31026116 ويمه علامة استفهام، لأن هواي أرقام. ثلاث مراتب تكفي."
+      }
+     ],
+     "answer": "\\(5.31\\ \\text{N}\\cdot\\text{m}\\)",
+     "use": "تحويل العزم"
+    },
+    {
+     "q": "Example 1.2. Convert \\(300\\ \\text{lb}\\cdot\\text{s}\\) and \\(52\\ \\text{slug/ft}^3\\) to appropriate SI units.",
+     "ar": "حول الكميتين إلى وحدات SI مناسبة. انتبه على التكعيب بالثانية.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle 300\\ \\text{lb}\\cdot\\text{s}\\left(\\frac{4.448\\ \\text{N}}{1\\ \\text{lb}}\\right)=1334.5\\ \\text{N}\\cdot\\text{s}\\)",
+       "ar": "نشيل lb ونحط N، والثانية تبقى. الملزمة كاتبة 1334.5 وبالحاسبة تطلع 1334.4، والجواب بعد التقريب نفسه."
+      },
+      {
+       "t": "\\(=1.33\\ \\text{kN}\\cdot\\text{s}\\)",
+       "ar": "نختار kilo حتى يصير الرقم مرتب."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{52\\ \\text{slug}}{\\text{ft}^3}\\left(\\frac{14.59\\ \\text{kg}}{1\\ \\text{slug}}\\right)\\) \\(\\displaystyle \\left(\\frac{1\\ \\text{ft}}{0.3048\\ \\text{m}}\\right)^{3}\\)",
+       "ar": "القدم مكعب، فالمعامل كله يتكعب. هاي أكثر غلطة تصير."
+      },
+      {
+       "t": "\\(=26.8(10^3)\\ \\text{kg/m}^3=26.8\\ \\text{Mg/m}^3\\)",
+       "ar": "ألف كيلوغرام يساوي Mg."
+      }
+     ],
+     "answer": "\\(1.33\\ \\text{kN}\\cdot\\text{s}\\) and \\(26.8\\ \\text{Mg/m}^3\\)",
+     "use": "تحويل ويا أس"
+    },
+    {
+     "q": "Example 1.3. Evaluate, with an appropriate prefix: (a) \\((50\\ \\text{mN})(6\\ \\text{GN})\\), (b) \\((400\\ \\text{mm})(0.6\\ \\text{MN})^2\\), (c) \\(45\\ \\text{MN}^3/900\\ \\text{Gg}\\).",
+     "ar": "احسب كل وحدة واكتب الناتج ببادئة مناسبة. أول شي نرجع كل رقم لوحدته الأساسية.",
+     "steps": [
+      {
+       "t": "(a) \\([50(10^{-3})\\ \\text{N}][6(10^{9})\\ \\text{N}]=300(10^{6})\\ \\text{N}^2\\)",
+       "ar": "milli يعني 10 أس ناقص 3، وgiga يعني 10 أس 9."
+      },
+      {
+       "t": "\\(=300\\ \\text{kN}^2\\)",
+       "ar": "لأن kN² تساوي 10 أس 6 بالـ N²."
+      },
+      {
+       "t": "(b) \\([400(10^{-3})\\ \\text{m}][0.6(10^{6})\\ \\text{N}]^2=144(10^{9})\\ \\text{m}\\cdot\\text{N}^2\\)",
+       "ar": "التربيع يشمل الرقم والبادئة سوا: 0.36 في 10 أس 12."
+      },
+      {
+       "t": "\\(=144\\ \\text{Gm}\\cdot\\text{N}^2=0.144\\ \\text{m}\\cdot\\text{MN}^2\\)",
+       "ar": "الشكلين صح. الثاني حطينا البادئة على النيوتن."
+      },
+      {
+       "t": "(c) \\(\\displaystyle \\frac{45(10^{6}\\ \\text{N})^3}{900(10^{6})\\ \\text{kg}}=50(10^{9})\\ \\text{N}^3/\\text{kg}\\)",
+       "ar": "Gg يعني 10 أس 9 غرام، وهو 10 أس 6 كيلوغرام."
+      },
+      {
+       "t": "\\(=50\\ \\text{kN}^3/\\text{kg}\\)",
+       "ar": "لأن kN³ تساوي 10 أس 9 بالـ N³."
+      }
+     ],
+     "answer": "(a) \\(300\\ \\text{kN}^2\\), (b) \\(144\\ \\text{Gm}\\cdot\\text{N}^2\\), (c) \\(50\\ \\text{kN}^3/\\text{kg}\\)",
+     "use": "البادئات"
+    }
+   ],
+   "hw": [
+    {
+     "t": "H.W. 1",
+     "q": "1–4. Convert: (a) \\(200\\ \\text{lb}\\cdot\\text{ft}\\) to \\(\\text{N}\\cdot\\text{m}\\), (b) \\(350\\ \\text{lb/ft}^3\\) to \\(\\text{kN/m}^3\\), (c) \\(8\\ \\text{ft/h}\\) to \\(\\text{mm/s}\\). Express the result to three significant figures. Use an appropriate prefix.",
+     "ar": "حول الكميات الثلاث، واكتب الناتج بثلاث مراتب معنوية وببادئة مناسبة."
+    },
+    {
+     "t": "H.W. 1",
+     "q": "1–13. The density (mass/volume) of aluminum is \\(5.26\\ \\text{slug/ft}^3\\). Determine its density in SI units.",
+     "ar": "كثافة الألمنيوم معطاة بالنظام الأمريكي، حولها إلى وحدات SI."
+    },
+    {
+     "t": "H.W. 1",
+     "q": "1–17. Water has a density of \\(1.94\\ \\text{slug/ft}^3\\). What is the density expressed in SI units?",
+     "ar": "كثافة المي معطاة بالنظام الأمريكي، حولها إلى وحدات SI."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "title": "Force vectors: sine and cosine laws",
+   "ar": "متجهات القوى: قانون الجيب وجيب التمام",
+   "added": "2026-12-26",
+   "updated": null,
+   "skip": "صور السلاسل والأسلاك بداية المحاضرة. طريقة كتابة رمز المتجه (خط غامق أو سهم) يكفي تعرفها.",
+   "words": [
+    [
+     "scalar",
+     "كمية قياسية، بس مقدار"
+    ],
+    [
+     "vector",
+     "متجه، مقدار واتجاه"
+    ],
+    [
+     "magnitude",
+     "المقدار"
+    ],
+    [
+     "direction",
+     "الاتجاه"
+    ],
+    [
+     "sense",
+     "جهة السهم، سحب لو دفع"
+    ],
+    [
+     "line of action",
+     "خط عمل القوة"
+    ],
+    [
+     "resultant",
+     "المحصلة، قوة وحدة بدل الكل"
+    ],
+    [
+     "component",
+     "المركبة، جزء من القوة"
+    ],
+    [
+     "resolve",
+     "يحلل القوة لمركبات"
+    ],
+    [
+     "parallelogram",
+     "متوازي الأضلاع"
+    ],
+    [
+     "parallel",
+     "موازي"
+    ],
+    [
+     "alternate angles",
+     "زوايا متبادلة، متساويات"
+    ],
+    [
+     "opposite",
+     "مقابل"
+    ],
+    [
+     "included angle",
+     "الزاوية المحصورة بين ضلعين"
+    ],
+    [
+     "tail",
+     "بداية السهم"
+    ],
+    [
+     "tip",
+     "راس السهم"
+    ],
+    [
+     "counterclockwise",
+     "عكس عقرب الساعة"
+    ],
+    [
+     "screw eye",
+     "حلقة برغي"
+    ]
+   ],
+   "branches": [
+    {
+     "h": "Scalars and vectors",
+     "items": [
+      {
+       "n": "Difference",
+       "en": "A scalar has only a magnitude (mass, length, time). A vector has a magnitude and a direction (force, position, moment)",
+       "ar": "السكالر بس رقم مثل الكتلة. المتجه رقم واتجاه مثل القوة. السكالر ينجمع عادي، والمتجه ينجمع بمتوازي الأضلاع.",
+       "key": 0,
+       "kind": ""
+      },
+      {
+       "n": "Force as an arrow",
+       "en": "Length = magnitude, angle = direction, head = sense, tail = point of application",
+       "ar": "طول السهم هو المقدار، وزاويته الاتجاه، وراسه يبين جهة القوة، وبدايته نقطة التأثير.",
+       "key": 0,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Adding two forces",
+     "items": [
+      {
+       "n": "Parallelogram law",
+       "en": "\\(\\mathbf{R}=\\mathbf{A}+\\mathbf{B}\\): draw both forces from the same tail, complete the parallelogram, and the diagonal is \\(\\mathbf{R}\\)",
+       "ar": "قانون متوازي الأضلاع: ارسم القوتين من نفس البداية، كمل متوازي الأضلاع، والقطر هو المحصلة.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Triangle rule",
+       "en": "Put the tail of \\(\\mathbf{B}\\) at the tip of \\(\\mathbf{A}\\). \\(\\mathbf{R}\\) goes from the first tail to the last tip",
+       "ar": "قاعدة المثلث: خلي بداية الثانية على راس الأولى، والمحصلة من أول بداية لآخر راس. هذا المثلث هو اللي نحل بيه.",
+       "key": 1,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Angles of the triangle",
+     "d": "Most mistakes happen here, so find the angles first",
+     "dAr": "أغلب الأغلاط هنا، فطلع زوايا المثلث قبل ما تعوض بأي قانون.",
+     "items": [
+      {
+       "n": "Alternate angles",
+       "en": "When you move a force parallel to itself, the angle it makes with the horizontal or vertical stays the same",
+       "ar": "الزوايا المتبادلة: من تنقل القوة موازية لنفسها، زاويتها ويا الأفق أو العمود تبقى نفسها. لهذا الـ 45° اللي عند البداية تطلع نفسها عند راس السهم.",
+       "key": 1,
+       "ex": 1,
+       "kind": ""
+      },
+      {
+       "n": "Angle opposite the resultant",
+       "en": "\\(c=180^\\circ-(\\text{angle between the two forces})\\)",
+       "ar": "الزاوية المقابلة للمحصلة بالمثلث: 180 ناقص الزاوية بين القوتين من يطلعن من نفس النقطة.",
+       "key": 1,
+       "ex": 2,
+       "kind": "law"
+      },
+      {
+       "n": "Check",
+       "en": "The angles of the triangle add up to \\(180^\\circ\\)",
+       "ar": "زوايا المثلث مجموعهن 180، فإذا عرفت ثنتين طلعت الثالثة.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Cosine law",
+     "items": [
+      {
+       "n": "The cosine law",
+       "en": "\\[\\ou{R}^2=\\gv{A}^2+\\gv{B}^2-2\\gv{A}\\gv{B}\\cos \\an{c}\\]",
+       "ar": "قانون جيب التمام: c هي الزاوية المقابلة للضلع R، يعني المحصورة بين A وB بالمثلث.",
+       "key": 1,
+       "ex": 2,
+       "kind": "law"
+      },
+      {
+       "n": "When to use the cosine law",
+       "en": "You know two sides and the included angle, and you want the third side",
+       "ar": "شوكت: تعرف ضلعين والزاوية اللي بينهن، وتريد الضلع الثالث. يعني عندك القوتين وتريد مقدار المحصلة.",
+       "key": 1,
+       "kind": "when"
+      }
+     ]
+    },
+    {
+     "h": "Sine law",
+     "items": [
+      {
+       "n": "The sine law",
+       "en": "\\[\\frac{\\gv{A}}{\\sin \\an{a}}=\\frac{\\gv{B}}{\\sin \\an{b}}=\\frac{\\ou{R}}{\\sin \\an{c}}\\]",
+       "ar": "قانون الجيب: كل ضلع على جيب الزاوية المقابلة إله. مقابلة يعني ما تلمس الضلع.",
+       "key": 1,
+       "ex": 3,
+       "kind": "law"
+      },
+      {
+       "n": "When to use the sine law",
+       "en": "You know one side with its opposite angle, plus one more side or angle",
+       "ar": "شوكت: تعرف ضلع ويا الزاوية المقابلة إله، وفوگاهن زاوية أو ضلع ثاني. نستعمله لاتجاه المحصلة، ولتحليل القوة على محورين مو متعامدين.",
+       "key": 1,
+       "kind": "when"
+      },
+      {
+       "n": "Careful with sine",
+       "en": "\\(\\sin\\alpha\\) gives two angles: \\(\\alpha\\) and \\(180^\\circ-\\alpha\\). Look at the drawing to choose",
+       "ar": "انتبه: الحاسبة تنطيك الزاوية الحادة بس. إذا الرسمة تبين الزاوية أكبر من 90، اطرحها من 180.",
+       "key": 1,
+       "ex": 5,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Solving steps",
+     "items": [
+      {
+       "n": "Resultant of two forces",
+       "en": "1) Draw the parallelogram 2) Draw the triangle, tip to tail 3) Find its angles 4) Cosine law gives the magnitude 5) Sine law gives the angle 6) Add or subtract the given angle to measure from the x axis",
+       "ar": "1) ارسم متوازي الأضلاع 2) ارسم المثلث، راس على بداية 3) طلع الزوايا 4) قانون جيب التمام للمقدار 5) قانون الجيب للزاوية 6) اجمع أو اطرح الزاوية المعطاة حتى يصير القياس من محور x",
+       "key": 1,
+       "ex": 2,
+       "kind": "steps"
+      },
+      {
+       "n": "Components along two axes",
+       "en": "1) From the tip of the force draw lines parallel to the two axes 2) Draw the triangle: the force is the resultant 3) Find the angles 4) Use the sine law twice",
+       "ar": "1) من راس القوة ارسم خطين موازيات للمحورين 2) ارسم المثلث، والقوة المعطاة هي المحصلة 3) طلع الزوايا 4) استعمل قانون الجيب مرتين، مرة لكل مركبة",
+       "key": 1,
+       "ex": 3,
+       "kind": "steps"
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Cosine law",
+     "ar": "قانون جيب التمام",
+     "t": "\\ou{R}=\\sqrt{\\gv{A}^2+\\gv{B}^2-2\\gv{A}\\gv{B}\\cos \\an{c}}",
+     "w": "Two sides and the included angle are known",
+     "wAr": "تعرف ضلعين والزاوية المحصورة بينهن، وتريد الضلع الثالث.",
+     "fig": "kc",
+     "ex": 2
+    },
+    {
+     "n": "Sine law",
+     "ar": "قانون الجيب",
+     "t": "\\frac{\\gv{A}}{\\sin \\an{a}}=\\frac{\\gv{B}}{\\sin \\an{b}}=\\frac{\\ou{R}}{\\sin \\an{c}}",
+     "w": "A side and its opposite angle are known",
+     "wAr": "تعرف ضلع والزاوية المقابلة إله.",
+     "fig": "laws",
+     "ex": 3
+    },
+    {
+     "n": "Angle in the triangle",
+     "ar": "الزاوية داخل المثلث",
+     "t": "\\an{c}=180^\\circ-\\an{\\beta}",
+     "w": "\\(\\beta\\) is the angle between the two forces at their common tail",
+     "wAr": "β هي الزاوية بين القوتين من يبدن من نفس النقطة.",
+     "fig": "alt",
+     "ex": 1
+    }
+   ],
+   "problems": [
+    {
+     "q": "For \\(V_1=4\\) units at \\(45^\\circ\\) above the x axis and \\(V_2=3\\) units at \\(30^\\circ\\) below it, find (a) the magnitude \\(S\\) of their sum, (b) the angle \\(\\alpha\\) between \\(\\mathbf{S}\\) and the positive x axis.",
+     "ar": "متجهين من نفس النقطة: واحد 45° فوگ المحور x والثاني 30° جوه. جد مقدار مجموعهن وزاويته ويا x.",
+     "fig": {
+      "title": "V1 = 4 and V2 = 3",
+      "height": 250,
+      "shapes": [
+       [
+        "line",
+        "M32.5 120h287.5M90 177.5V24"
+       ],
+       [
+        "note",
+        330,
+        125,
+        "x"
+       ],
+       [
+        "note",
+        90,
+        16,
+        "y"
+       ],
+       [
+        "pull",
+        90,
+        120,
+        45,
+        120,
+        ""
+       ],
+       [
+        "text",
+        203.3,
+        31.6,
+        "V₁ = 4"
+       ],
+       [
+        "pull",
+        90,
+        120,
+        -30,
+        90,
+        ""
+       ],
+       [
+        "text",
+        196.3,
+        176,
+        "V₂ = 3"
+       ],
+       [
+        "dash",
+        "M174.9,35.1L252.8,80.1L167.9,165"
+       ],
+       [
+        "sum",
+        90,
+        120,
+        252.8,
+        80.1
+       ],
+       [
+        "text",
+        269.3,
+        89.6,
+        "S"
+       ],
+       [
+        "angle",
+        90,
+        120,
+        34,
+        0,
+        45,
+        "45°"
+       ],
+       [
+        "angle",
+        90,
+        120,
+        44,
+        -30,
+        0,
+        "30°"
+       ],
+       [
+        "note",
+        174.9,
+        77.1,
+        "105°"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(c=45^\\circ+60^\\circ=105^\\circ\\)",
+       "ar": "عند راس V1: الـ 45° متبادلة ويا الـ 45° اللي عند البداية، والـ 60° هي 90 ناقص 30. وهي نفسها 180 ناقص 75."
+      },
+      {
+       "t": "\\(\\displaystyle S^2=3^2+4^2-2(3)(4)\\cos105^\\circ\\)",
+       "ar": "عندنا ضلعين والزاوية بينهن، فنستعمل قانون جيب التمام."
+      },
+      {
+       "t": "\\(S=5.59\\ \\text{units}\\)",
+       "ar": "cos 105° سالب، فالحد الأخير يصير جمع."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{\\sin105^\\circ}{5.59}=\\frac{\\sin(\\alpha+30^\\circ)}{4}\\)",
+       "ar": "بالمثلث الجوه، الزاوية المقابلة للضلع 4 هي α + 30."
+      },
+      {
+       "t": "\\(\\sin(\\alpha+30^\\circ)=0.692,\\quad \\alpha+30^\\circ=43.8^\\circ\\)",
+       "ar": "ناخذ sin العكسي."
+      },
+      {
+       "t": "\\(\\alpha=13.76^\\circ\\)",
+       "ar": "نطرح 30 حتى يصير القياس من محور x."
+      }
+     ],
+     "answer": "\\(S=5.59\\ \\text{units},\\quad \\alpha=13.76^\\circ\\)",
+     "use": "جيب التمام ثم الجيب"
+    },
+    {
+     "q": "Example 2.1. The screw eye is subjected to \\(F_1=100\\ \\text{N}\\) at \\(15^\\circ\\) above the horizontal and \\(F_2=150\\ \\text{N}\\) at \\(10^\\circ\\) from the vertical. Determine the magnitude and direction of the resultant force.",
+     "ar": "قوتين على حلقة: 100 نيوتن بزاوية 15° فوگ الأفق، و150 نيوتن بزاوية 10° عن العمود. جد مقدار المحصلة واتجاهها.",
+     "fig": {
+      "title": "Forces and the triangle",
+      "height": 270,
+      "shapes": [
+       [
+        "axes",
+        60,
+        220,
+        140
+       ],
+       [
+        "pull",
+        60,
+        220,
+        15,
+        90,
+        ""
+       ],
+       [
+        "text",
+        171.9,
+        198.6,
+        "100 N"
+       ],
+       [
+        "pull",
+        60,
+        220,
+        80,
+        135,
+        "150 N"
+       ],
+       [
+        "angle",
+        60,
+        220,
+        60,
+        0,
+        15,
+        "15°"
+       ],
+       [
+        "angle",
+        60,
+        220,
+        98,
+        80,
+        90,
+        ""
+       ],
+       [
+        "note",
+        42,
+        128,
+        "10°"
+       ],
+       [
+        "arrow",
+        "M235,220L321.9,196.7"
+       ],
+       [
+        "text",
+        290.5,
+        226.4,
+        "100 N"
+       ],
+       [
+        "arrow",
+        "M321.9,196.7L345.3,63.8"
+       ],
+       [
+        "text",
+        367.6,
+        134.3,
+        "150 N"
+       ],
+       [
+        "sum",
+        235,
+        220,
+        345.3,
+        63.8
+       ],
+       [
+        "text",
+        264.2,
+        139.9,
+        "F_R"
+       ],
+       [
+        "note",
+        305.9,
+        180.7,
+        "115°"
+       ],
+       [
+        "note",
+        276,
+        186,
+        "θ"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(90^\\circ-10^\\circ-15^\\circ=65^\\circ\\)",
+       "ar": "هاي الزاوية بين القوتين من نفس النقطة."
+      },
+      {
+       "t": "\\(c=180^\\circ-65^\\circ=115^\\circ\\)",
+       "ar": "الزاوية داخل المثلث، مقابلة للمحصلة."
+      },
+      {
+       "t": "\\(\\displaystyle F_R^2=100^2+150^2-2(100)(150)\\cos115^\\circ\\)",
+       "ar": "ضلعين والزاوية بينهن، فقانون جيب التمام."
+      },
+      {
+       "t": "\\(F_R=212.6\\ \\text{N}=213\\ \\text{N}\\)",
+       "ar": "احتفظ بـ 212.6 للخطوة الجاية، والتقريب بس للجواب."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{150}{\\sin\\theta}=\\frac{212.6}{\\sin115^\\circ},\\) \\(\\displaystyle \\theta=39.8^\\circ\\)",
+       "ar": "قانون الجيب. θ هي الزاوية بين المحصلة والـ 100 نيوتن."
+      },
+      {
+       "t": "\\(\\phi=39.8^\\circ+15^\\circ=54.8^\\circ\\)",
+       "ar": "نجمع الـ 15 حتى يصير القياس من الأفق."
+      }
+     ],
+     "answer": "\\(F_R=213\\ \\text{N},\\quad \\phi=54.8^\\circ\\) above the horizontal",
+     "use": "جيب التمام ثم الجيب"
+    },
+    {
+     "q": "Example 2.2. Resolve the horizontal \\(600\\ \\text{lb}\\) force into components along the \\(u\\) and \\(v\\) axes, and find their magnitudes. The \\(u\\) axis is \\(30^\\circ\\) above the force, and the \\(v\\) axis is \\(30^\\circ\\) further.",
+     "ar": "حلل القوة الأفقية 600 باوند على المحورين u وv. المحور u فوگ القوة بـ 30°، والعضو اللي على خط v فوگ u بـ 30° ثانية. المركبة على v تطلع للجهة الجوه.",
+     "fig": {
+      "title": "600 lb along u and v",
+      "height": 260,
+      "shapes": [
+       [
+        "line",
+        "M35.4,120L199.9,25"
+       ],
+       [
+        "text",
+        211.2,
+        18.5,
+        "u"
+       ],
+       [
+        "line",
+        "M105,39.4L17.5,190.9"
+       ],
+       [
+        "text",
+        11.5,
+        201.3,
+        "v"
+       ],
+       [
+        "pull",
+        70,
+        100,
+        0,
+        95,
+        ""
+       ],
+       [
+        "text",
+        193.4,
+        105,
+        "600 lb"
+       ],
+       [
+        "angle",
+        70,
+        100,
+        44,
+        0,
+        30,
+        "30°"
+       ],
+       [
+        "angle",
+        70,
+        100,
+        30,
+        30,
+        60,
+        ""
+       ],
+       [
+        "note",
+        113,
+        58,
+        "30°"
+       ],
+       [
+        "arrow",
+        "M205,150L340.1,72"
+       ],
+       [
+        "text",
+        266.6,
+        99,
+        "F_u"
+       ],
+       [
+        "arrow",
+        "M340.1,72L295.1,149.9"
+       ],
+       [
+        "text",
+        341.6,
+        121,
+        "F_v"
+       ],
+       [
+        "sum",
+        205,
+        150,
+        295.1,
+        149.9
+       ],
+       [
+        "text",
+        250.1,
+        170,
+        "600 lb"
+       ],
+       [
+        "note",
+        245,
+        144,
+        "30°"
+       ],
+       [
+        "note",
+        277,
+        140,
+        "120°"
+       ],
+       [
+        "note",
+        318,
+        100,
+        "30°"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(30^\\circ,\\ 120^\\circ,\\ 30^\\circ\\)",
+       "ar": "زوايا المثلث: 30 بين القوة وu، و30 بين u وv (متبادلة عند الراس الفوگ)، والباقي 180 ناقص 60 يساوي 120."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{F_u}{\\sin120^\\circ}=\\frac{600}{\\sin30^\\circ}\\)",
+       "ar": "المركبة Fu مقابلها 120، والـ 600 مقابلها 30."
+      },
+      {
+       "t": "\\(F_u=1039\\ \\text{lb}\\)",
+       "ar": "طلعت أكبر من القوة نفسها. طبيعي، لأن المحورين مو متعامدين."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{F_v}{\\sin30^\\circ}=\\frac{600}{\\sin30^\\circ},\\) \\(\\displaystyle F_v=600\\ \\text{lb}\\)",
+       "ar": "الزاويتين متساويات، فالضلعين متساويات."
+      }
+     ],
+     "answer": "\\(F_u=1039\\ \\text{lb},\\quad F_v=600\\ \\text{lb}\\)",
+     "use": "قانون الجيب"
+    },
+    {
+     "q": "Example 2.3. The resultant \\(\\mathbf{F}_R\\) of \\(\\mathbf{F}\\) and the \\(200\\ \\text{lb}\\) force is directed along the positive y axis. \\(\\mathbf{F}\\) is \\(45^\\circ\\) to the left of y, and the \\(200\\ \\text{lb}\\) force is \\(30^\\circ\\) above the horizontal. Find \\(F\\) and \\(F_R\\).",
+     "ar": "المحصلة على محور y الموجب. القوة F على يسار y بـ 45°، والقوة 200 باوند فوگ الأفق بـ 30°. جد F ومقدار المحصلة.",
+     "fig": {
+      "title": "F, 200 lb and the triangle",
+      "height": 240,
+      "shapes": [
+       [
+        "axes",
+        130,
+        185,
+        90
+       ],
+       [
+        "pull",
+        130,
+        185,
+        30,
+        80,
+        ""
+       ],
+       [
+        "text",
+        227.7,
+        144,
+        "200 lb"
+       ],
+       [
+        "pull",
+        130,
+        185,
+        135,
+        98,
+        "F"
+       ],
+       [
+        "angle",
+        130,
+        185,
+        40,
+        0,
+        30,
+        "30°"
+       ],
+       [
+        "angle",
+        130,
+        185,
+        54,
+        90,
+        135,
+        "45°"
+       ],
+       [
+        "arrow",
+        "M285,215L354.3,175"
+       ],
+       [
+        "text",
+        341.7,
+        211,
+        "200 lb"
+       ],
+       [
+        "arrow",
+        "M354.3,175L285,105.7"
+       ],
+       [
+        "text",
+        339.7,
+        136.4,
+        "F"
+       ],
+       [
+        "sum",
+        285,
+        215,
+        285,
+        105.7
+       ],
+       [
+        "text",
+        267,
+        160.4,
+        "F_R"
+       ],
+       [
+        "note",
+        298,
+        193,
+        "60°"
+       ],
+       [
+        "note",
+        334,
+        180,
+        "75°"
+       ],
+       [
+        "note",
+        297,
+        140,
+        "45°"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(90^\\circ-30^\\circ=60^\\circ\\)",
+       "ar": "الزاوية بين الـ 200 والمحصلة، لأن المحصلة على y."
+      },
+      {
+       "t": "\\(180^\\circ-60^\\circ-45^\\circ=75^\\circ\\)",
+       "ar": "الـ 45 عند الراس الفوگ متبادلة ويا الـ 45 بين F وy، والباقي 75."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{F}{\\sin60^\\circ}=\\frac{200}{\\sin45^\\circ},\\) \\(\\displaystyle F=245\\ \\text{lb}\\)",
+       "ar": "الـ 200 مقابلها 45، فعدنا ضلع وزاويته المقابلة."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{F_R}{\\sin75^\\circ}=\\frac{200}{\\sin45^\\circ},\\) \\(\\displaystyle F_R=273\\ \\text{lb}\\)",
+       "ar": "المحصلة مقابلها 75."
+      }
+     ],
+     "answer": "\\(F=245\\ \\text{lb},\\quad F_R=273\\ \\text{lb}\\)",
+     "use": "قانون الجيب"
+    },
+    {
+     "q": "If \\(\\theta=60^\\circ\\) and \\(F=450\\ \\text{N}\\), determine the magnitude of the resultant force and its direction, measured counterclockwise from the positive x axis. The \\(700\\ \\text{N}\\) force points down and to the left, \\(15^\\circ\\) below the negative x axis.",
+     "ar": "قوة 450 نيوتن بزاوية 60° فوگ x، وقوة 700 نيوتن لليسار وجوه بـ 15° عن محور x السالب. جد المحصلة وزاويتها من x الموجب عكس عقرب الساعة.",
+     "fig": {
+      "title": "450 N and 700 N",
+      "height": 230,
+      "shapes": [
+       [
+        "line",
+        "M157.5 140h162.5M190 172.5V24"
+       ],
+       [
+        "note",
+        330,
+        145,
+        "x"
+       ],
+       [
+        "note",
+        190,
+        16,
+        "y"
+       ],
+       [
+        "line",
+        "M40 140H190"
+       ],
+       [
+        "pull",
+        190,
+        140,
+        60,
+        90,
+        ""
+       ],
+       [
+        "text",
+        260,
+        56.7,
+        "450 N"
+       ],
+       [
+        "pull",
+        190,
+        140,
+        195,
+        140,
+        ""
+       ],
+       [
+        "text",
+        29.8,
+        184.3,
+        "700 N"
+       ],
+       [
+        "sum",
+        190,
+        140,
+        99.8,
+        98.3
+       ],
+       [
+        "text",
+        88.2,
+        95.4,
+        "F_R"
+       ],
+       [
+        "dash",
+        "M235,62.1L99.8,98.3L54.8,176.2"
+       ],
+       [
+        "angle",
+        190,
+        140,
+        40,
+        0,
+        60,
+        "60°"
+       ],
+       [
+        "note",
+        122,
+        152,
+        "15°"
+       ],
+       [
+        "angle",
+        190,
+        140,
+        26,
+        60,
+        155,
+        "α"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(60^\\circ-15^\\circ=45^\\circ\\)",
+       "ar": "الزاوية داخل المثلث بين الـ 450 والـ 700، من الزوايا المتبادلة."
+      },
+      {
+       "t": "\\(\\displaystyle F_R^2=700^2+450^2-2(700)(450)\\cos45^\\circ\\)",
+       "ar": "قانون جيب التمام."
+      },
+      {
+       "t": "\\(F_R=497.01\\ \\text{N}=497\\ \\text{N}\\)",
+       "ar": ""
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{\\sin\\alpha}{700}=\\frac{\\sin45^\\circ}{497.01},\\) \\(\\displaystyle \\alpha=95.19^\\circ\\)",
+       "ar": "الحاسبة تطلع 84.81، بس الضلع 700 هو الأكبر والزاوية مقابله أكبر من 90 بالرسمة، فناخذ 180 ناقص 84.81."
+      },
+      {
+       "t": "\\(\\phi=\\alpha+60^\\circ=95.19^\\circ+60^\\circ=155^\\circ\\)",
+       "ar": "نجمع الـ 60 حتى يصير القياس من x الموجب."
+      }
+     ],
+     "answer": "\\(F_R=497\\ \\text{N},\\quad \\phi=155^\\circ\\)",
+     "use": "جيب التمام ثم الجيب"
+    },
+    {
+     "q": "Find the components of the \\(500\\ \\text{lb}\\) force in the direction of \\(AB\\) and \\(AC\\) for \\(\\theta=30^\\circ\\). Member \\(AB\\) makes \\(60^\\circ\\) with the horizontal and member \\(AC\\) makes \\(45^\\circ\\).",
+     "ar": "حلل القوة 500 باوند على اتجاه العضوين AB وAC. القوة فوگ الأفق بـ 30°، والعضو AB يصنع 60° ويا الأفق، والعضو AC يصنع 45°.",
+     "fig": {
+      "title": "500 lb along AB and AC",
+      "height": 250,
+      "shapes": [
+       [
+        "dash",
+        "M60 130H175"
+       ],
+       [
+        "pull",
+        60,
+        130,
+        60,
+        112,
+        "F_v"
+       ],
+       [
+        "pull",
+        60,
+        130,
+        -45,
+        58,
+        "F_u"
+       ],
+       [
+        "sum",
+        60,
+        130,
+        157,
+        74
+       ],
+       [
+        "text",
+        177.8,
+        62,
+        "500"
+       ],
+       [
+        "angle",
+        60,
+        130,
+        42,
+        0,
+        30,
+        "30°"
+       ],
+       [
+        "angle",
+        60,
+        130,
+        28,
+        -45,
+        0,
+        "45°"
+       ],
+       [
+        "arrow",
+        "M235,140L276,181"
+       ],
+       [
+        "text",
+        241.5,
+        172.5,
+        "AC"
+       ],
+       [
+        "arrow",
+        "M276,181L332,84"
+       ],
+       [
+        "text",
+        326,
+        142.5,
+        "AB"
+       ],
+       [
+        "sum",
+        235,
+        140,
+        332,
+        84
+       ],
+       [
+        "text",
+        275.5,
+        102,
+        "500"
+       ],
+       [
+        "note",
+        256,
+        142,
+        "75°"
+       ],
+       [
+        "note",
+        277,
+        164,
+        "75°"
+       ],
+       [
+        "note",
+        312,
+        112,
+        "30°"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(30^\\circ+45^\\circ=75^\\circ\\)",
+       "ar": "الزاوية بين القوة واتجاه AC."
+      },
+      {
+       "t": "\\(60^\\circ-30^\\circ=30^\\circ\\)",
+       "ar": "الزاوية بين القوة واتجاه AB، وتطلع نفسها عند الراس لأنها متبادلة."
+      },
+      {
+       "t": "\\(180^\\circ-75^\\circ-30^\\circ=75^\\circ\\)",
+       "ar": "الزاوية الثالثة، مقابلة للـ 500."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{500}{\\sin75^\\circ}=\\frac{AB}{\\sin75^\\circ}=\\frac{AC}{\\sin30^\\circ}\\)",
+       "ar": "قانون الجيب. الملزمة وگفت هنا وكتبت هم إنه يصير بقانون جيب التمام."
+      },
+      {
+       "t": "\\(AB=500\\ \\text{lb},\\quad AC=258.8\\ \\text{lb}\\)",
+       "ar": "هاي النواتج حسبتها من القانون، لأن الملزمة ما كاتبتها."
+      }
+     ],
+     "answer": "\\(AB=500\\ \\text{lb},\\quad AC=258.8\\ \\text{lb}\\)",
+     "use": "قانون الجيب"
+    }
+   ],
+   "hw": [
+    {
+     "t": "H.W. 2",
+     "q": "If the magnitude of the resultant force is to be \\(500\\ \\text{N}\\), directed along the positive y axis, determine the magnitude of force \\(\\mathbf{F}\\) and its direction \\(\\theta\\).",
+     "ar": "المحصلة لازم تكون 500 نيوتن وعلى محور y الموجب. جد مقدار القوة F وزاويتها θ.",
+     "fig": {
+      "title": "H.W. 2",
+      "height": 210,
+      "shapes": [
+       [
+        "line",
+        "M172.5 130h137.5M200 157.5V24"
+       ],
+       [
+        "note",
+        320,
+        135,
+        "x"
+       ],
+       [
+        "note",
+        200,
+        16,
+        "y"
+       ],
+       [
+        "line",
+        "M60 130H200"
+       ],
+       [
+        "pull",
+        200,
+        130,
+        50,
+        95,
+        "F"
+       ],
+       [
+        "pull",
+        200,
+        130,
+        195,
+        125,
+        ""
+       ],
+       [
+        "text",
+        54.3,
+        170.5,
+        "700 N"
+       ],
+       [
+        "angle",
+        200,
+        130,
+        38,
+        0,
+        50,
+        "θ"
+       ],
+       [
+        "note",
+        130,
+        143,
+        "15°"
+       ],
+       [
+        "dot",
+        200,
+        130,
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "title": "Rectangular components and resultant",
+   "ar": "المركبات المتعامدة والمحصلة",
+   "added": "2026-12-26",
+   "updated": null,
+   "skip": "الشكل اللي بيه المحاور مايلة، يكفي تعرف إنه x وy دائماً متعامدات وممكن يميلن سوا.",
+   "words": [
+    [
+     "rectangular components",
+     "مركبات متعامدة على x وy"
+    ],
+    [
+     "unit vectors",
+     "متجهات الوحدة i وj، تبين الاتجاه بس"
+    ],
+    [
+     "adjacent",
+     "مجاور، يلمس الزاوية"
+    ],
+    [
+     "opposite",
+     "مقابل، ما يلمس الزاوية"
+    ],
+    [
+     "resolve",
+     "يحلل القوة لمركبات"
+    ],
+    [
+     "concurrent",
+     "تلتقي كلها بنقطة وحدة"
+    ],
+    [
+     "bracket",
+     "حمالة أو مسند"
+    ],
+    [
+     "resultant",
+     "المحصلة"
+    ],
+    [
+     "magnitude",
+     "المقدار"
+    ],
+    [
+     "slope",
+     "الميل"
+    ],
+    [
+     "boom",
+     "ذراع"
+    ],
+    [
+     "equivalent",
+     "مكافئ"
+    ]
+   ],
+   "branches": [
+    {
+     "h": "Sine or cosine?",
+     "d": "Look at which axis the angle touches",
+     "dAr": "السر كله: شوف الزاوية لازگة بأي محور.",
+     "items": [
+      {
+       "n": "Angle from the x axis",
+       "en": "\\(\\ou{F_x}=\\gv{F}\\cos\\an{\\theta}\\) \\(\\ou{F_y}=\\gv{F}\\sin\\an{\\theta}\\)",
+       "ar": "إذا الزاوية بين القوة ومحور x: المركبة على x تاخذ cos، والمركبة على y تاخذ sin.",
+       "key": 1,
+       "ex": 5,
+       "kind": "law"
+      },
+      {
+       "n": "Angle from the y axis",
+       "en": "\\(\\ou{F_x}=\\gv{F}\\sin\\an{\\theta}\\) \\(\\ou{F_y}=\\gv{F}\\cos\\an{\\theta}\\)",
+       "ar": "إذا الزاوية بين القوة ومحور y: ينعكسن. المركبة على y تاخذ cos، وعلى x تاخذ sin.",
+       "key": 1,
+       "ex": 2,
+       "kind": "law"
+      },
+      {
+       "n": "One rule for both",
+       "en": "The component adjacent to the angle takes cos, the opposite one takes sin",
+       "ar": "قاعدة وحدة تكفيك: المركبة اللي تلمس الزاوية cos، واللي مقابلها sin.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Slope triangle",
+       "en": "\\(\\ou{F_x}=\\gv{F}\\,\\dfrac{\\text{horizontal side}}{\\text{slope side}}\\) \\(\\ou{F_y}=\\gv{F}\\,\\dfrac{\\text{vertical side}}{\\text{slope side}}\\)",
+       "ar": "إذا انطاك مثلث ميل مثل 3-4-5 أو 5-12-13 بدل الزاوية: اضرب القوة بالضلع الأفقي على الوتر للـ x، وبالعمودي على الوتر للـ y.",
+       "key": 1,
+       "ex": 2,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Signs",
+     "items": [
+      {
+       "n": "Sign of each component",
+       "en": "Right and up are \\(+\\), left and down are \\(-\\)",
+       "ar": "يمين وفوگ موجب، يسار وجوه سالب. حدد الإشارة من الرسمة، مو من الحاسبة.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Cartesian vector",
+     "items": [
+      {
+       "n": "Writing with i and j",
+       "en": "\\(\\gv{\\mathbf{F}}=\\ou{F_x}\\,\\mathbf{i}+\\ou{F_y}\\,\\mathbf{j}\\)",
+       "ar": "i يعني على اتجاه x وj يعني على اتجاه y. إذا المركبة لليسار أو جوه، نحط قبلها ناقص.",
+       "key": 1,
+       "ex": 4,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Resultant of several forces",
+     "items": [
+      {
+       "n": "Sum of components",
+       "en": "\\(\\ou{F_{Rx}}=\\sum \\gv{F_x}\\) \\(\\ou{F_{Ry}}=\\sum \\gv{F_y}\\)",
+       "ar": "مركبات المحصلة: اجمع كل مركبات x سوا، وكل مركبات y سوا، ويا إشاراتهن.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Magnitude of the resultant",
+       "en": "\\[\\ou{F_R}=\\sqrt{\\gv{F_{Rx}^2}+\\gv{F_{Ry}^2}}\\]",
+       "ar": "مقدار المحصلة: فيثاغورس على المركبتين.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Angle of the resultant",
+       "en": "\\[\\an{\\theta}=\\tan^{-1}\\left|\\frac{\\gv{F_{Ry}}}{\\gv{F_{Rx}}}\\right|\\]",
+       "ar": "زاوية المحصلة: ناخذ القيمة المطلقة، فتطلع زاوية حادة ويا محور x.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Angle from positive x",
+       "en": "Look at the signs of \\(F_{Rx}\\) and \\(F_{Ry}\\) to see where \\(\\mathbf{F}_R\\) lies. If both are negative, add \\(180^\\circ\\)",
+       "ar": "شوف إشارات المركبتين حتى تعرف المحصلة بأي ربع. إذا ثنينهن سالبات فهي يسار وجوه، فنجمع 180.",
+       "key": 1,
+       "ex": 3,
+       "kind": "tip"
+      },
+      {
+       "n": "Steps for the resultant",
+       "en": "1) Resolve each force into x and y components 2) Add all the x components, then all the y components 3) Find the magnitude and the angle",
+       "ar": "1) حلل كل قوة إلى x وy ويا الإشارة 2) اجمع كل الـ x وبعدها كل الـ y 3) جد المقدار والزاوية",
+       "key": 1,
+       "ex": 2,
+       "kind": "steps"
+      }
+     ]
+    },
+    {
+     "h": "Which method?",
+     "items": [
+      {
+       "n": "Two forces or more",
+       "en": "Two forces: sine and cosine laws, or components. Three or more: components",
+       "ar": "إذا قوتين تكدر تحل بالمثلث أو بالمركبات والجواب نفسه. إذا ثلاثة أو أكثر، المركبات أسهل.",
+       "key": 0,
+       "ex": 1,
+       "kind": "when"
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Rectangular components",
+     "ar": "المركبات المتعامدة",
+     "t": "\\begin{aligned}\\ou{F_x}&=\\gv{F}\\cos\\an{\\theta}\\\\\\ou{F_y}&=\\gv{F}\\sin\\an{\\theta}\\end{aligned}",
+     "w": "\\(\\theta\\) is measured from the x axis. If it is measured from y, swap sin and cos",
+     "wAr": "الزاوية مقاسة من x. إذا من y، بدل بين sin وcos.",
+     "fig": "xy",
+     "ex": 5
+    },
+    {
+     "n": "Slope triangle 3-4-5",
+     "ar": "مثلث الميل",
+     "t": "\\begin{aligned}\\ou{F_x}&=\\gv{F}\\left(\\tfrac45\\right)\\\\\\ou{F_y}&=\\gv{F}\\left(\\tfrac35\\right)\\end{aligned}",
+     "w": "A slope triangle is given: here horizontal 4, vertical 3, slope side 5",
+     "wAr": "ينطيك مثلث ميل بدل الزاوية. هنا الأفقي 4 والعمودي 3 والوتر 5.",
+     "fig": "slp",
+     "ex": 3
+    },
+    {
+     "n": "Magnitude of the resultant",
+     "ar": "مقدار المحصلة",
+     "t": "\\ou{F_R}=\\sqrt{\\gv{F_{Rx}^2}+\\gv{F_{Ry}^2}}",
+     "w": "After adding the components",
+     "wAr": "بعد ما تجمع المركبات.",
+     "fig": "res",
+     "ex": 2
+    },
+    {
+     "n": "Direction of the resultant",
+     "ar": "اتجاه المحصلة",
+     "t": "\\an{\\theta}=\\tan^{-1}\\left|\\frac{\\gv{F_{Ry}}}{\\gv{F_{Rx}}}\\right|",
+     "w": "Acute angle with the x axis, then use the signs",
+     "wAr": "زاوية حادة ويا x، وبعدها حدد الربع من الإشارات.",
+     "fig": "q3",
+     "ex": 3
+    }
+   ],
+   "problems": [
+    {
+     "q": "Combine the two forces \\(P=800\\ \\text{N}\\) and \\(T=600\\ \\text{N}\\), which act on the fixed structure at \\(B\\), into a single equivalent force \\(\\mathbf{R}\\). \\(BC=6\\ \\text{m}\\) at \\(60^\\circ\\), and \\(AC=3\\ \\text{m}\\).",
+     "ar": "قوتين عند B: P أفقية لليمين 800 نيوتن، وT على الحبل BA وتسحب لليسار وجوه 600 نيوتن. جد قوة وحدة مكافئة. حلها بالطريقتين.",
+     "fig": {
+      "title": "Structure at B",
+      "height": 272,
+      "shapes": [
+       [
+        "line",
+        "M30 220H330"
+       ],
+       [
+        "poly",
+        "M150 220L225 90H255V220Z"
+       ],
+       [
+        "line",
+        "M60 220L225 90"
+       ],
+       [
+        "pull",
+        225,
+        90,
+        218.2,
+        88,
+        ""
+       ],
+       [
+        "text",
+        120,
+        124,
+        "T = 600 N"
+       ],
+       [
+        "arrow",
+        "M120 78H222"
+       ],
+       [
+        "text",
+        160,
+        66,
+        "P = 800 N"
+       ],
+       [
+        "text",
+        240,
+        76,
+        "B"
+       ],
+       [
+        "text",
+        52,
+        238,
+        "A"
+       ],
+       [
+        "text",
+        150,
+        238,
+        "C"
+       ],
+       [
+        "dash",
+        "M225 90V220"
+       ],
+       [
+        "text",
+        225,
+        238,
+        "D"
+       ],
+       [
+        "note",
+        180,
+        214,
+        "60°"
+       ],
+       [
+        "note",
+        92,
+        214,
+        "α"
+       ],
+       [
+        "note",
+        164,
+        166,
+        "6 m"
+       ],
+       [
+        "dim",
+        60,
+        246,
+        90,
+        ""
+       ],
+       [
+        "note",
+        105,
+        258,
+        "3 m"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\tan\\alpha=\\frac{BD}{AD}=\\frac{6\\sin60^\\circ}{3+6\\cos60^\\circ}=0.866,\\) \\(\\displaystyle \\alpha=40.9^\\circ\\)",
+       "ar": "أول شي نطلع ميل الحبل. BD الارتفاع وAD المسافة الأفقية."
+      },
+      {
+       "t": "Geometric: \\(\\displaystyle R^2=600^2+800^2-2(600)(800)\\cos40.9^\\circ=274\\,300\\)",
+       "ar": "الطريقة الأولى بالمثلث: الزاوية بين 800 و600 داخل المثلث هي α نفسها، لأنها متبادلة."
+      },
+      {
+       "t": "\\(R=524\\ \\text{N}\\)",
+       "ar": "الجذر."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{600}{\\sin\\theta}=\\frac{524}{\\sin40.9^\\circ},\\) \\(\\displaystyle \\theta=48.6^\\circ\\)",
+       "ar": "قانون الجيب للاتجاه. الزاوية جوه محور x."
+      },
+      {
+       "t": "Algebraic: \\(R_x=800-600\\cos40.9^\\circ=346\\ \\text{N}\\)",
+       "ar": "الطريقة الثانية بالمركبات: P لليمين موجب، ومركبة T لليسار سالب."
+      },
+      {
+       "t": "\\(R_y=-600\\sin40.9^\\circ=-393\\ \\text{N}\\)",
+       "ar": "P أفقية فما إلها y، وT تسحب جوه."
+      },
+      {
+       "t": "\\(\\displaystyle R=\\sqrt{346^2+(-393)^2}=524\\ \\text{N},\\) \\(\\displaystyle \\theta=\\tan^{-1}\\frac{393}{346}=48.6^\\circ\\)",
+       "ar": "نفس الجواب بالطريقتين."
+      }
+     ],
+     "answer": "\\(\\mathbf{R}=346\\,\\mathbf{i}-393\\,\\mathbf{j}\\ \\text{N}\\), \\(R=524\\ \\text{N}\\), \\(48.6^\\circ\\) below the x axis",
+     "use": "المثلث والمركبات"
+    },
+    {
+     "q": "Three concurrent forces act on a bracket: \\(F_1=15\\ \\text{kN}\\) at \\(40^\\circ\\) from the y axis, \\(F_2=26\\ \\text{kN}\\) up and to the left with slope 5-12-13, and \\(F_3=36\\ \\text{kN}\\) at \\(30^\\circ\\) below the x axis. Find the magnitude and angle of the resultant force.",
+     "ar": "ثلاث قوى على حمالة. هذا المثال يجمع الحالات الثلاثة: زاوية من y، ومثلث ميل، وزاوية من x.",
+     "fig": {
+      "title": "Three forces on a bracket",
+      "height": 270,
+      "shapes": [
+       [
+        "line",
+        "M167.5 140h162.5M200 172.5V24"
+       ],
+       [
+        "note",
+        340,
+        145,
+        "x"
+       ],
+       [
+        "note",
+        200,
+        16,
+        "y"
+       ],
+       [
+        "line",
+        "M50 140H200"
+       ],
+       [
+        "pull",
+        200,
+        140,
+        50,
+        85,
+        ""
+       ],
+       [
+        "text",
+        279.6,
+        70.7,
+        "15 kN"
+       ],
+       [
+        "pull",
+        200,
+        140,
+        157.4,
+        125,
+        ""
+       ],
+       [
+        "text",
+        59.6,
+        92.4,
+        "26 kN"
+       ],
+       [
+        "pull",
+        200,
+        140,
+        -30,
+        140,
+        ""
+       ],
+       [
+        "text",
+        346.2,
+        221,
+        "36 kN"
+       ],
+       [
+        "angle",
+        200,
+        140,
+        56,
+        50,
+        90,
+        "40°"
+       ],
+       [
+        "angle",
+        200,
+        140,
+        48,
+        -30,
+        0,
+        "30°"
+       ],
+       [
+        "line",
+        "M140 115h-30v-12.500z"
+       ],
+       [
+        "note",
+        125,
+        129,
+        "12"
+       ],
+       [
+        "note",
+        101,
+        113,
+        "5"
+       ],
+       [
+        "note",
+        130,
+        99,
+        "13"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\mathbf{F}_1=\\{15\\sin40^\\circ\\,\\mathbf{i}+15\\cos40^\\circ\\,\\mathbf{j}\\}=\\{9.642\\,\\mathbf{i}+11.49\\,\\mathbf{j}\\}\\ \\text{kN}\\)",
+       "ar": "الزاوية من y، فالـ x تاخذ sin والـ y تاخذ cos."
+      },
+      {
+       "t": "\\(\\displaystyle \\mathbf{F}_2=\\{-\\tfrac{12}{13}(26)\\,\\mathbf{i}+\\tfrac{5}{13}(26)\\,\\mathbf{j}\\}=\\{-24\\,\\mathbf{i}+10\\,\\mathbf{j}\\}\\ \\text{kN}\\)",
+       "ar": "مثلث ميل: الأفقي 12 والعمودي 5 والوتر 13. القوة لليسار، فالـ x سالب."
+      },
+      {
+       "t": "\\(\\mathbf{F}_3=\\{36\\cos30^\\circ\\,\\mathbf{i}-36\\sin30^\\circ\\,\\mathbf{j}\\}=\\{31.18\\,\\mathbf{i}-18\\,\\mathbf{j}\\}\\ \\text{kN}\\)",
+       "ar": "الزاوية من x، فالـ x تاخذ cos. القوة تنزل، فالـ y سالب."
+      },
+      {
+       "t": "\\(F_{Rx}=9.642-24+31.18=16.82\\ \\text{kN}\\)",
+       "ar": "نجمع كل الـ x."
+      },
+      {
+       "t": "\\(F_{Ry}=11.49+10-18=3.49\\ \\text{kN}\\)",
+       "ar": "نجمع كل الـ y."
+      },
+      {
+       "t": "\\(\\displaystyle F_R=\\sqrt{16.82^2+3.49^2}=17.2\\ \\text{kN}\\)",
+       "ar": ""
+      },
+      {
+       "t": "\\(\\displaystyle \\phi=\\tan^{-1}\\frac{3.49}{16.82}=11.7^\\circ\\)",
+       "ar": "المركبتين موجبات، فالمحصلة يمين وفوگ والزاوية من x مباشرة."
+      }
+     ],
+     "answer": "\\(F_R=17.2\\ \\text{kN},\\quad\\phi=11.7^\\circ\\) above the x axis",
+     "use": "المركبات"
+    },
+    {
+     "q": "Three concurrent forces act on a bracket: \\(F_1=850\\ \\text{N}\\) down and to the right with slope 3-4-5, \\(F_2=625\\ \\text{N}\\) down and to the left at \\(30^\\circ\\) from the y axis, and \\(F_3=750\\ \\text{N}\\) up and to the left at \\(45^\\circ\\) from the y axis. Find the magnitude and angle of the resultant force.",
+     "ar": "ثلاث قوى، والمحصلة تطلع بالربع اليسار الجوه. انتبه على آخر خطوة.",
+     "fig": {
+      "title": "Resultant down and to the left",
+      "height": 290,
+      "shapes": [
+       [
+        "line",
+        "M170 140h150M200 170V24"
+       ],
+       [
+        "note",
+        330,
+        145,
+        "x"
+       ],
+       [
+        "note",
+        200,
+        16,
+        "y"
+       ],
+       [
+        "line",
+        "M60 140H200M200 140V260"
+       ],
+       [
+        "pull",
+        200,
+        140,
+        -36.87,
+        130,
+        ""
+       ],
+       [
+        "text",
+        329,
+        230.2,
+        "850 N"
+       ],
+       [
+        "pull",
+        200,
+        140,
+        240,
+        96,
+        ""
+       ],
+       [
+        "text",
+        127,
+        238.5,
+        "625 N"
+       ],
+       [
+        "pull",
+        200,
+        140,
+        135,
+        115,
+        ""
+       ],
+       [
+        "text",
+        93.7,
+        55.2,
+        "750 N"
+       ],
+       [
+        "angle",
+        200,
+        140,
+        60,
+        240,
+        270,
+        "30°"
+       ],
+       [
+        "angle",
+        200,
+        140,
+        48,
+        90,
+        135,
+        "45°"
+       ],
+       [
+        "line",
+        "M240 170h28v21z"
+       ],
+       [
+        "note",
+        254,
+        165,
+        "4"
+       ],
+       [
+        "note",
+        278,
+        185,
+        "3"
+       ],
+       [
+        "note",
+        246,
+        190,
+        "5"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\mathbf{F}_1=\\{\\tfrac45(850)\\,\\mathbf{i}-\\tfrac35(850)\\,\\mathbf{j}\\}=\\{680\\,\\mathbf{i}-510\\,\\mathbf{j}\\}\\ \\text{N}\\)",
+       "ar": "يمين موجب، وجوه سالب."
+      },
+      {
+       "t": "\\(\\mathbf{F}_2=\\{-625\\sin30^\\circ\\,\\mathbf{i}-625\\cos30^\\circ\\,\\mathbf{j}\\}=\\{-312.5\\,\\mathbf{i}-541.3\\,\\mathbf{j}\\}\\ \\text{N}\\)",
+       "ar": "الزاوية من y، فالـ x تاخذ sin. يسار وجوه، فثنينهن سالبات."
+      },
+      {
+       "t": "\\(\\mathbf{F}_3=\\{-750\\sin45^\\circ\\,\\mathbf{i}+750\\cos45^\\circ\\,\\mathbf{j}\\}=\\{-530.3\\,\\mathbf{i}+530.3\\,\\mathbf{j}\\}\\ \\text{N}\\)",
+       "ar": "يسار سالب، وفوگ موجب."
+      },
+      {
+       "t": "\\(F_{Rx}=680-312.5-530.3=-162.8\\ \\text{N}\\)",
+       "ar": ""
+      },
+      {
+       "t": "\\(F_{Ry}=-510-541.3+530.3=-521\\ \\text{N}\\)",
+       "ar": ""
+      },
+      {
+       "t": "\\(\\displaystyle F_R=\\sqrt{162.8^2+521^2}=546\\ \\text{N}\\)",
+       "ar": ""
+      },
+      {
+       "t": "\\(\\displaystyle \\phi=\\tan^{-1}\\frac{521}{162.8}=72.64^\\circ\\)",
+       "ar": "هاي الزاوية الحادة ويا محور x السالب."
+      },
+      {
+       "t": "\\(\\theta=180^\\circ+72.64^\\circ=253^\\circ\\)",
+       "ar": "المركبتين سالبات، يعني يسار وجوه، فنجمع 180 حتى يصير القياس من x الموجب."
+      }
+     ],
+     "answer": "\\(F_R=546\\ \\text{N},\\quad\\theta=253^\\circ\\) from the positive x axis",
+     "use": "المركبات والربع"
+    },
+    {
+     "q": "Determine the x and y components of \\(F_1=200\\ \\text{N}\\) (up and to the left, \\(30^\\circ\\) from the y axis) and \\(F_2=260\\ \\text{N}\\) (down and to the right, slope 5-12-13) acting on the boom. Express each force as a Cartesian vector.",
+     "ar": "حلل القوتين واكتب كل وحدة بصيغة i وj. هذا المثال موجود بنهاية ملزمة المحاضرة 4، وموضوعه من هنا.",
+     "fig": {
+      "title": "Forces on the boom",
+      "height": 250,
+      "shapes": [
+       [
+        "line",
+        "M137.5 130h162.5M170 162.5V24"
+       ],
+       [
+        "note",
+        310,
+        135,
+        "x"
+       ],
+       [
+        "note",
+        170,
+        16,
+        "y"
+       ],
+       [
+        "line",
+        "M60 130H170M170 130V220"
+       ],
+       [
+        "pull",
+        170,
+        130,
+        120,
+        90,
+        ""
+       ],
+       [
+        "text",
+        100,
+        46.7,
+        "200 N"
+       ],
+       [
+        "pull",
+        170,
+        130,
+        -22.62,
+        130,
+        ""
+       ],
+       [
+        "text",
+        315,
+        189.6,
+        "260 N"
+       ],
+       [
+        "angle",
+        170,
+        130,
+        52,
+        90,
+        120,
+        "30°"
+       ],
+       [
+        "line",
+        "M215 148.700h36v15z"
+       ],
+       [
+        "note",
+        233,
+        144,
+        "12"
+       ],
+       [
+        "note",
+        262,
+        161,
+        "5"
+       ],
+       [
+        "note",
+        228,
+        172,
+        "13"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(F_{1x}=-200\\sin30^\\circ=-100\\ \\text{N}\\)",
+       "ar": "الزاوية من y، فالـ x تاخذ sin. القوة لليسار، فسالب."
+      },
+      {
+       "t": "\\(F_{1y}=200\\cos30^\\circ=173\\ \\text{N}\\)",
+       "ar": "لفوگ، فموجب."
+      },
+      {
+       "t": "\\(\\displaystyle F_{2x}=260\\left(\\tfrac{12}{13}\\right)=240\\ \\text{N}\\)",
+       "ar": "الضلع الأفقي 12 على الوتر 13."
+      },
+      {
+       "t": "\\(\\displaystyle F_{2y}=-260\\left(\\tfrac{5}{13}\\right)=-100\\ \\text{N}\\)",
+       "ar": "العمودي 5 على الوتر، والقوة تنزل فسالب."
+      }
+     ],
+     "answer": "\\(\\mathbf{F}_1=\\{-100\\,\\mathbf{i}+173\\,\\mathbf{j}\\}\\ \\text{N}\\), \\(\\mathbf{F}_2=\\{240\\,\\mathbf{i}-100\\,\\mathbf{j}\\}\\ \\text{N}\\)",
+     "use": "المركبات"
+    },
+    {
+     "q": "The link is subjected to \\(F_1=600\\ \\text{N}\\) at \\(30^\\circ\\) above the x axis and \\(F_2=400\\ \\text{N}\\) up and to the left at \\(45^\\circ\\) from the y axis. Determine the magnitude and direction of the resultant force.",
+     "ar": "قوتين على وصلة، نحلها بالمركبات. هم من نهاية ملزمة المحاضرة 4.",
+     "fig": {
+      "title": "Two forces on a link",
+      "height": 230,
+      "shapes": [
+       [
+        "axes",
+        190,
+        180,
+        130
+       ],
+       [
+        "line",
+        "M60 180H190"
+       ],
+       [
+        "pull",
+        190,
+        180,
+        30,
+        140,
+        ""
+       ],
+       [
+        "text",
+        336.2,
+        109,
+        "600 N"
+       ],
+       [
+        "pull",
+        190,
+        180,
+        135,
+        94,
+        ""
+       ],
+       [
+        "text",
+        98.5,
+        110,
+        "400 N"
+       ],
+       [
+        "angle",
+        190,
+        180,
+        48,
+        0,
+        30,
+        "30°"
+       ],
+       [
+        "angle",
+        190,
+        180,
+        46,
+        90,
+        135,
+        "45°"
+       ],
+       [
+        "dot",
+        190,
+        180,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(F_{Rx}=600\\cos30^\\circ-400\\sin45^\\circ=236.8\\ \\text{N}\\)",
+       "ar": "الأولى زاويتها من x فـ cos، والثانية من y فـ sin وسالبة لأنها لليسار."
+      },
+      {
+       "t": "\\(F_{Ry}=600\\sin30^\\circ+400\\cos45^\\circ=582.8\\ \\text{N}\\)",
+       "ar": "ثنينهن لفوگ، فموجبات."
+      },
+      {
+       "t": "\\(\\displaystyle F_R=\\sqrt{236.8^2+582.8^2}=629\\ \\text{N}\\)",
+       "ar": ""
+      },
+      {
+       "t": "\\(\\displaystyle \\theta=\\tan^{-1}\\frac{582.8}{236.8}=67.9^\\circ\\)",
+       "ar": "المركبتين موجبات، فالزاوية من x الموجب مباشرة."
+      }
+     ],
+     "answer": "\\(F_R=629\\ \\text{N},\\quad\\theta=67.9^\\circ\\), \\(\\mathbf{F}_R=\\{236.8\\,\\mathbf{i}+582.8\\,\\mathbf{j}\\}\\ \\text{N}\\)",
+     "use": "المركبات"
+    }
+   ],
+   "hw": [
+    {
+     "t": "H.W. 3",
+     "q": "1. Determine the magnitude of the resultant \\((\\mathbf{F}_1+\\mathbf{F}_2)\\) force in N when \\(\\mathbf{F}_1=\\{10\\,\\mathbf{i}+20\\,\\mathbf{j}\\}\\ \\text{N}\\) and \\(\\mathbf{F}_2=\\{20\\,\\mathbf{i}+20\\,\\mathbf{j}\\}\\ \\text{N}\\).",
+     "ar": "القوتين معطيات بصيغة i وj. جد مقدار محصلتهن."
+    },
+    {
+     "t": "H.W. 3",
+     "q": "2. Determine the magnitude of the resultant force and its direction, measured counterclockwise from the positive x axis.",
+     "ar": "جد مقدار المحصلة واتجاهها من محور x الموجب، عكس عقرب الساعة.",
+     "fig": {
+      "title": "H.W. 3, question 2",
+      "height": 240,
+      "shapes": [
+       [
+        "line",
+        "M92.5 130h187.5M130 167.5V24"
+       ],
+       [
+        "note",
+        290,
+        135,
+        "x"
+       ],
+       [
+        "note",
+        130,
+        16,
+        "y"
+       ],
+       [
+        "pull",
+        130,
+        130,
+        50,
+        115,
+        ""
+       ],
+       [
+        "text",
+        232.3,
+        37.7,
+        "800 lb"
+       ],
+       [
+        "pull",
+        130,
+        130,
+        -35,
+        120,
+        ""
+       ],
+       [
+        "text",
+        256.7,
+        210.7,
+        "500 lb"
+       ],
+       [
+        "angle",
+        130,
+        130,
+        62,
+        50,
+        90,
+        "40°"
+       ],
+       [
+        "angle",
+        130,
+        130,
+        52,
+        -35,
+        0,
+        "35°"
+       ],
+       [
+        "dot",
+        130,
+        130,
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "title": "Equilibrium and the free-body diagram",
+   "ar": "الاتزان ومخطط الجسم الحر",
+   "added": "2026-12-26",
+   "updated": null,
+   "skip": "أهداف الفصل بأول المحاضرة. الصور الحقيقية (الرافعة والقرص) بس حتى تتخيل الموقف.",
+   "words": [
+    [
+     "particle",
+     "جسيم، نعتبره نقطة"
+    ],
+    [
+     "equilibrium",
+     "اتزان، المحصلة صفر"
+    ],
+    [
+     "free-body diagram",
+     "مخطط الجسم الحر: الجسم وحده وكل القوى عليه"
+    ],
+    [
+     "isolated",
+     "معزول عن كل شي حوله"
+    ],
+    [
+     "supports",
+     "المساند اللي شايلة الجسم"
+    ],
+    [
+     "surroundings",
+     "المحيط"
+    ],
+    [
+     "tension",
+     "الشد، قوة سحب"
+    ],
+    [
+     "pulley",
+     "بكرة"
+    ],
+    [
+     "cable",
+     "حبل أو سلك"
+    ],
+    [
+     "cord",
+     "حبل"
+    ],
+    [
+     "smooth surface",
+     "سطح أملس، بدون احتكاك"
+    ],
+    [
+     "normal",
+     "عمودي على السطح"
+    ],
+    [
+     "spring",
+     "نابض"
+    ],
+    [
+     "stiffness",
+     "صلابة النابض k"
+    ],
+    [
+     "undeformed length",
+     "طول النابض قبل ما ينسحب"
+    ],
+    [
+     "stretch",
+     "مقدار الاستطالة"
+    ],
+    [
+     "coplanar",
+     "كلهن بنفس المستوي"
+    ],
+    [
+     "knot",
+     "عقدة"
+    ],
+    [
+     "crate",
+     "صندوق"
+    ],
+    [
+     "withstand",
+     "يتحمل"
+    ],
+    [
+     "gusset plate",
+     "صفيحة تربط الأعضاء"
+    ],
+    [
+     "truss",
+     "جملون، هيكل من أعضاء"
+    ]
+   ],
+   "branches": [
+    {
+     "h": "Condition of equilibrium",
+     "items": [
+      {
+       "n": "Equilibrium",
+       "en": "\\(\\sum\\mathbf{F}=\\mathbf{0}\\): the particle is at rest or moves with constant velocity",
+       "ar": "الاتزان: مجموع كل القوى على الجسيم يساوي صفر، يعني ساكن أو سرعته ثابتة.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Two equations",
+       "en": "\\[\\sum \\gv{F_x}=0\\qquad\\sum \\gv{F_y}=0\\]",
+       "ar": "بالمستوي عندنا معادلتين بس: مجموع قوى x صفر، ومجموع قوى y صفر.",
+       "key": 1,
+       "ex": 2,
+       "kind": "law"
+      },
+      {
+       "n": "When to use equilibrium",
+       "en": "The body is at rest and you want an unknown tension, force or angle. Two equations solve two unknowns",
+       "ar": "شوكت: الجسم ساكن ومطلوب شد أو قوة أو زاوية. معادلتين يعني تكدر تطلع مجهولين.",
+       "key": 1,
+       "kind": "when"
+      }
+     ]
+    },
+    {
+     "h": "Free-body diagram (FBD)",
+     "d": "Always the first step of any equilibrium problem",
+     "dAr": "أول خطوة دائماً بأي سؤال اتزان. إذا غلطت بيها كل الحل يغلط.",
+     "items": [
+      {
+       "n": "Steps to draw it",
+       "en": "1) Draw the particle alone, with all the supports removed 2) Show all the forces that act on it: active forces and reactive forces 3) Label the known forces with their values and angles, and the unknown ones with letters",
+       "ar": "1) ارسم الجسم وحده وشيل كل المساند 2) ارسم كل القوى اللي عليه: اللي تحاول تحركه، وردود الأفعال اللي تمنعه 3) اكتب قيم وزوايا القوى المعلومة، وحط حروف للمجهولة",
+       "key": 1,
+       "ex": 1,
+       "kind": "steps"
+      },
+      {
+       "n": "Which point to choose",
+       "en": "Choose the ring or knot where the cables meet",
+       "ar": "اختار الحلقة أو العقدة اللي تلتقي بيها الحبال، لأن المجهولات كلها يمها.",
+       "key": 1,
+       "kind": "when"
+      }
+     ]
+    },
+    {
+     "h": "Forces you will meet",
+     "items": [
+      {
+       "n": "Weight of a body",
+       "en": "\\(W=mg\\), always straight down",
+       "ar": "الوزن: دائماً لجوه. إذا انطاك كتلة بالـ kg، اضرب بـ 9.81.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Tension in a cable",
+       "en": "A cable can only pull, along its own direction, away from the particle",
+       "ar": "شد الحبل: الحبل يسحب بس وما يدفع. ارسم السهم على خط الحبل وطالع من الجسيم.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Pulley",
+       "en": "The same cable over a pulley has the same tension on both sides",
+       "ar": "البكرة: نفس الحبل على البكرة، شده نفسه بالجهتين.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Smooth contact",
+       "en": "One force \\(N\\), normal to the surface at the contact point",
+       "ar": "السطح الأملس ينطي قوة وحدة، عمودية على السطح. إذا السطح مايل 30° عن الأفق، القوة تميل 30° عن العمود.",
+       "key": 1,
+       "ex": 1,
+       "kind": ""
+      },
+      {
+       "n": "Spring",
+       "en": "\\(\\ou{F}=\\gv{k}\\,\\gv{s}\\) \\(\\gv{s}=\\gv{l}-\\gv{l_0}\\)",
+       "ar": "النابض: القوة تساوي الصلابة في الاستطالة. s هي الطول الحالي ناقص الطول الأصلي.",
+       "key": 1,
+       "ex": 5,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Solving steps",
+     "items": [
+      {
+       "n": "Steps of equilibrium",
+       "en": "1) Draw the FBD of the ring or knot 2) Set the x and y axes 3) Resolve each force into components 4) Write \\(\\sum F_x=0\\) and \\(\\sum F_y=0\\) 5) Solve the two equations 6) A negative answer means the force acts opposite to the way you drew it",
+       "ar": "1) ارسم الـ FBD للحلقة أو العقدة 2) حدد المحاور x وy 3) حلل كل قوة لمركبات، نفس قاعدة sin وcos 4) اكتب المعادلتين 5) حلهن سوا 6) إذا طلع الجواب سالب، فالقوة عكس الاتجاه اللي رسمته",
+       "key": 1,
+       "ex": 2,
+       "kind": "steps"
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Equations of equilibrium",
+     "ar": "معادلات الاتزان",
+     "t": "\\begin{aligned}\\sum \\gv{F_x}&=0\\\\\\sum \\gv{F_y}&=0\\end{aligned}",
+     "w": "The particle is at rest",
+     "wAr": "الجسيم ساكن. معادلتين لمجهولين.",
+     "fig": "bal",
+     "ex": 2
+    },
+    {
+     "n": "Weight",
+     "ar": "الوزن",
+     "t": "\\ou{W}=\\gv{m}\\,\\gv{g}",
+     "w": "A mass is hanging or resting",
+     "wAr": "من يكون بالسؤال كتلة معلقة أو موضوعة.",
+     "fig": "wt4",
+     "ex": 2
+    },
+    {
+     "n": "Spring force",
+     "ar": "قوة النابض",
+     "t": "\\ou{F}=\\gv{k}\\,\\gv{s}",
+     "w": "The problem has a spring",
+     "wAr": "من يكون بالسؤال نابض. s الاستطالة، مو الطول.",
+     "fig": "spr",
+     "ex": 5,
+     "also": [
+      "\\gv{s}=\\gv{l}-\\gv{l_0}"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "q": "The sphere has a mass of \\(6\\ \\text{kg}\\) and rests between two smooth planes at \\(30^\\circ\\), held by cord \\(CE\\). Draw a free-body diagram of the sphere, the cord \\(CE\\), and the knot at \\(C\\).",
+     "ar": "كرة كتلتها 6 كغم بين سطحين أملسين مايلات 30°، ومعلقة بالحبل CE. ارسم FBD للكرة وللحبل وللعقدة C. العقدة C يمسكها حبل بزاوية 60° ونابض أفقي.",
+     "fig": {
+      "title": "The three free-body diagrams",
+      "height": 290,
+      "shapes": [
+       [
+        "circle",
+        80,
+        130,
+        24
+       ],
+       [
+        "pull",
+        80,
+        106,
+        90,
+        56,
+        "F_CE"
+       ],
+       [
+        "pull",
+        80,
+        130,
+        -90,
+        84,
+        "58.9 N"
+       ],
+       [
+        "arrow",
+        "M34,209.7L66.5,153.4"
+       ],
+       [
+        "arrow",
+        "M126,209.7L93.5,153.4"
+       ],
+       [
+        "text",
+        24,
+        222,
+        "N_A"
+       ],
+       [
+        "text",
+        138,
+        222,
+        "N_B"
+       ],
+       [
+        "note",
+        64,
+        196,
+        "30°"
+       ],
+       [
+        "note",
+        97,
+        196,
+        "30°"
+       ],
+       [
+        "note",
+        80,
+        268,
+        "Sphere"
+       ],
+       [
+        "line",
+        "M205 100V160"
+       ],
+       [
+        "pull",
+        205,
+        100,
+        90,
+        42,
+        "F_EC"
+       ],
+       [
+        "pull",
+        205,
+        160,
+        -90,
+        42,
+        "F_CE"
+       ],
+       [
+        "note",
+        205,
+        268,
+        "Cord CE"
+       ],
+       [
+        "pull",
+        310,
+        130,
+        120,
+        72,
+        ""
+       ],
+       [
+        "text",
+        249,
+        62.2,
+        "F_CBA"
+       ],
+       [
+        "pull",
+        310,
+        130,
+        0,
+        58,
+        ""
+       ],
+       [
+        "text",
+        366,
+        118,
+        "F_CD"
+       ],
+       [
+        "pull",
+        310,
+        130,
+        -90,
+        72,
+        "F_CE"
+       ],
+       [
+        "dash",
+        "M262 130H310"
+       ],
+       [
+        "angle",
+        310,
+        130,
+        24,
+        120,
+        180,
+        ""
+       ],
+       [
+        "note",
+        276,
+        122,
+        "60°"
+       ],
+       [
+        "note",
+        310,
+        268,
+        "Knot C"
+       ],
+       [
+        "dot",
+        310,
+        130,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Sphere: \\(W=6(9.81)=58.9\\ \\text{N}\\) down",
+       "ar": "أول قوة هي الوزن."
+      },
+      {
+       "t": "Sphere: \\(N_A\\) and \\(N_B\\), each \\(30^\\circ\\) from the vertical, and \\(F_{CE}\\) up",
+       "ar": "السطحين أملسين فكل واحد ينطي قوة عمودية عليه، والحبل يسحب لفوگ."
+      },
+      {
+       "t": "Cord \\(CE\\): \\(F_{EC}\\) up from the knot, \\(F_{CE}\\) down from the sphere",
+       "ar": "على الحبل قوتين بس، متساويات ومتعاكسات."
+      },
+      {
+       "t": "Knot \\(C\\): \\(F_{CBA}\\) at \\(60^\\circ\\), \\(F_{CD}\\) of the spring to the right, \\(F_{CE}\\) down",
+       "ar": "العقدة يمها ثلاث قوى: الحبل الطويل، والنابض، والحبل CE. الوزن ما ينرسم هنا، لأنه على الكرة مو على العقدة."
+      }
+     ],
+     "answer": "Four forces on the sphere, two on the cord, three on the knot",
+     "use": "رسم الـ FBD"
+    },
+    {
+     "q": "Example 1. Determine the tension in cables \\(BA\\) and \\(BC\\) necessary to support the \\(60\\ \\text{kg}\\) cylinder. \\(BA\\) has slope 3-4-5 and \\(BC\\) is at \\(45^\\circ\\).",
+     "ar": "أسطوانة 60 كغم معلقة بحبلين يلتقون عند الحلقة B. جد الشد بكل حبل.",
+     "fig": {
+      "title": "FBD of ring B",
+      "height": 250,
+      "shapes": [
+       [
+        "axes",
+        190,
+        140,
+        110
+       ],
+       [
+        "line",
+        "M70 140H190"
+       ],
+       [
+        "pull",
+        190,
+        140,
+        143.13,
+        110,
+        "T_A"
+       ],
+       [
+        "pull",
+        190,
+        140,
+        45,
+        100,
+        "T_C"
+       ],
+       [
+        "pull",
+        190,
+        140,
+        -90,
+        72,
+        "60(9.81) N"
+       ],
+       [
+        "angle",
+        190,
+        140,
+        34,
+        0,
+        45,
+        "45°"
+       ],
+       [
+        "line",
+        "M150 110h-36v-27z"
+       ],
+       [
+        "note",
+        132,
+        124,
+        "4"
+       ],
+       [
+        "note",
+        104,
+        102,
+        "3"
+       ],
+       [
+        "note",
+        138,
+        90,
+        "5"
+       ],
+       [
+        "dot",
+        190,
+        140,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(T_{BD}=60(9.81)=588.6\\ \\text{N}\\)",
+       "ar": "الحبل الجوه شايل الوزن كله."
+      },
+      {
+       "t": "\\(\\displaystyle \\sum F_x=0:\\) \\(\\displaystyle T_C\\cos45^\\circ-\\tfrac45T_A=0\\)",
+       "ar": "TC لليمين موجب، وTA لليسار سالب."
+      },
+      {
+       "t": "\\(\\displaystyle \\sum F_y=0:\\) \\(\\displaystyle T_C\\sin45^\\circ+\\tfrac35T_A-588.6=0\\)",
+       "ar": "الحبلين يسحبون لفوگ، والوزن لجوه."
+      },
+      {
+       "t": "\\(T_A=0.8839\\,T_C\\)",
+       "ar": "من المعادلة الأولى نطلع TA بدلالة TC."
+      },
+      {
+       "t": "\\(\\displaystyle T_C\\sin45^\\circ+\\tfrac35(0.8839\\,T_C)=588.6,\\) \\(\\displaystyle T_C=475.66\\ \\text{N}=476\\ \\text{N}\\)",
+       "ar": "نعوض بالثانية، فيبقى مجهول واحد."
+      },
+      {
+       "t": "\\(T_A=0.8839(475.66)=420\\ \\text{N}\\)",
+       "ar": "نرجع نعوض."
+      }
+     ],
+     "answer": "\\(T_C=476\\ \\text{N},\\quad T_A=420\\ \\text{N}\\)",
+     "use": "الاتزان"
+    },
+    {
+     "q": "Example 2. The members of a truss are pin connected at joint \\(O\\). Determine the magnitudes of \\(\\mathbf{F}_1\\) and \\(\\mathbf{F}_2\\) for equilibrium. Set \\(\\theta=60^\\circ\\).",
+     "ar": "أربع أعضاء تلتقي عند O. القوتين 5 و7 كيلونيوتن معلومات. جد F1 وF2 حتى تتزن النقطة.",
+     "fig": {
+      "title": "Forces at joint O",
+      "height": 270,
+      "shapes": [
+       [
+        "line",
+        "M167.5 130h162.5M200 162.5V24"
+       ],
+       [
+        "note",
+        340,
+        135,
+        "x"
+       ],
+       [
+        "note",
+        200,
+        16,
+        "y"
+       ],
+       [
+        "line",
+        "M55 130H200M200 130V245"
+       ],
+       [
+        "pull",
+        200,
+        130,
+        150,
+        115,
+        ""
+       ],
+       [
+        "text",
+        78.8,
+        71.5,
+        "5 kN"
+       ],
+       [
+        "pull",
+        200,
+        130,
+        20,
+        125,
+        "F₂"
+       ],
+       [
+        "pull",
+        200,
+        130,
+        216.87,
+        120,
+        ""
+       ],
+       [
+        "text",
+        82.4,
+        214.2,
+        "7 kN"
+       ],
+       [
+        "pull",
+        200,
+        130,
+        -60,
+        110,
+        "F₁"
+       ],
+       [
+        "angle",
+        200,
+        130,
+        46,
+        150,
+        180,
+        "30°"
+       ],
+       [
+        "angle",
+        200,
+        130,
+        60,
+        20,
+        90,
+        "70°"
+       ],
+       [
+        "angle",
+        200,
+        130,
+        32,
+        -60,
+        0,
+        "60°"
+       ],
+       [
+        "line",
+        "M152 166h-32v24z"
+       ],
+       [
+        "note",
+        136,
+        160,
+        "4"
+       ],
+       [
+        "note",
+        111,
+        182,
+        "3"
+       ],
+       [
+        "note",
+        146,
+        188,
+        "5"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\sum F_x=0:\\) \\(\\displaystyle F_2\\sin70^\\circ+F_1\\cos60^\\circ-5\\cos30^\\circ-\\tfrac45(7)=0\\)",
+       "ar": "F2 زاويتها من y، فالـ x تاخذ sin. الباقي زواياهن من x."
+      },
+      {
+       "t": "\\(0.9397F_2+0.5F_1=9.930\\)",
+       "ar": "نرتبها."
+      },
+      {
+       "t": "\\(\\displaystyle \\sum F_y=0:\\) \\(\\displaystyle F_2\\cos70^\\circ+5\\sin30^\\circ-F_1\\sin60^\\circ-\\tfrac35(7)=0\\)",
+       "ar": "اللي يصعد موجب، واللي ينزل سالب."
+      },
+      {
+       "t": "\\(0.3420F_2-0.8660F_1=1.7\\)",
+       "ar": "صارن معادلتين بمجهولين."
+      },
+      {
+       "t": "\\(F_2=9.60\\ \\text{kN},\\quad F_1=1.83\\ \\text{kN}\\)",
+       "ar": "نحلهن سوا، بالتعويض أو بالحاسبة."
+      }
+     ],
+     "answer": "\\(F_1=1.83\\ \\text{kN},\\quad F_2=9.60\\ \\text{kN}\\)",
+     "use": "الاتزان"
+    },
+    {
+     "q": "Example 3. The \\(200\\ \\text{kg}\\) crate is suspended using the ropes \\(AB\\) and \\(AC\\). Each rope can withstand a maximum force of \\(10\\ \\text{kN}\\) before it breaks. If \\(AB\\) always remains horizontal, determine the smallest angle \\(\\theta\\) to which the crate can be suspended before one of the ropes breaks.",
+     "ar": "صندوق 200 كغم معلق بحبلين، وكل حبل يتحمل 10 كيلونيوتن. الحبل AB أفقي دائماً. جد أصغر زاوية θ قبل ما ينقطع واحد منهن.",
+     "fig": {
+      "title": "FBD of ring A",
+      "height": 220,
+      "shapes": [
+       [
+        "line",
+        "M172.5 110h137.5M200 137.5V24"
+       ],
+       [
+        "note",
+        320,
+        115,
+        "x"
+       ],
+       [
+        "note",
+        200,
+        16,
+        "y"
+       ],
+       [
+        "line",
+        "M70 110H200"
+       ],
+       [
+        "pull",
+        200,
+        110,
+        150,
+        120,
+        "F_C"
+       ],
+       [
+        "arrow",
+        "M200 110H292"
+       ],
+       [
+        "text",
+        276,
+        98,
+        "F_B"
+       ],
+       [
+        "pull",
+        200,
+        110,
+        -90,
+        78,
+        "1962 N"
+       ],
+       [
+        "angle",
+        200,
+        110,
+        48,
+        150,
+        180,
+        "θ"
+       ],
+       [
+        "dot",
+        200,
+        110,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(F_D=200(9.81)=1962\\ \\text{N}\\)",
+       "ar": "وزن الصندوق، وهو أقل من 10 كيلونيوتن."
+      },
+      {
+       "t": "\\(\\displaystyle \\sum F_x=0:\\) \\(\\displaystyle -F_C\\cos\\theta+F_B=0,\\) \\(\\displaystyle F_C=\\frac{F_B}{\\cos\\theta}\\)",
+       "ar": "cos دائماً أقل من 1 أو يساويه، فالـ FC دائماً أكبر من FB. يعني الحبل AC ينقطع أول."
+      },
+      {
+       "t": "\\(\\displaystyle \\sum F_y=0:\\) \\(\\displaystyle F_C\\sin\\theta-1962=0\\)",
+       "ar": "بس الحبل AC شايل الوزن."
+      },
+      {
+       "t": "\\(10(10^3)\\sin\\theta=1962\\)",
+       "ar": "نحط FC بأقصى قيمة، 10 كيلونيوتن."
+      },
+      {
+       "t": "\\(\\theta=\\sin^{-1}(0.1962)=11.31^\\circ=11.3^\\circ\\)",
+       "ar": "أصغر زاوية مسموحة."
+      },
+      {
+       "t": "\\(F_B=10\\cos11.31^\\circ=9.81\\ \\text{kN}\\)",
+       "ar": "نتأكد: أقل من 10، فالحبل AB ما ينقطع."
+      }
+     ],
+     "answer": "\\(\\theta=11.3^\\circ\\), with \\(F_B=9.81\\ \\text{kN}\\)",
+     "use": "الاتزان"
+    },
+    {
+     "q": "Example 4. Determine the required length of cord \\(AC\\) so that the \\(8\\ \\text{kg}\\) lamp can be suspended in the position shown. The undeformed length of spring \\(AB\\) is \\(l'_{AB}=0.4\\ \\text{m}\\), and the spring has a stiffness of \\(k_{AB}=300\\ \\text{N/m}\\). The horizontal distance from \\(C\\) to \\(B\\) is \\(2\\ \\text{m}\\).",
+     "ar": "مصباح 8 كغم معلق بحبل AC بزاوية 30° ونابض أفقي AB. المسافة الأفقية بين C وB مترين. جد طول الحبل AC.",
+     "fig": {
+      "title": "Lamp, cord and spring",
+      "height": 250,
+      "shapes": [
+       [
+        "wall",
+        50,
+        60,
+        50
+       ],
+       [
+        "wall",
+        356,
+        120,
+        50
+       ],
+       [
+        "line",
+        "M50 60L170 129.300"
+       ],
+       [
+        "line",
+        "M170 129.300H210l5 -10l9 20l9 -20l9 20l9 -20l9 20l9 -20l9 20l5 -10H356"
+       ],
+       [
+        "pull",
+        170,
+        129.3,
+        -90,
+        46,
+        "78.5 N"
+       ],
+       [
+        "dash",
+        "M110 129.300H170"
+       ],
+       [
+        "angle",
+        170,
+        129.3,
+        46,
+        150,
+        180,
+        "30°"
+       ],
+       [
+        "text",
+        66,
+        46,
+        "C"
+       ],
+       [
+        "text",
+        180,
+        120,
+        "A"
+       ],
+       [
+        "text",
+        334,
+        112,
+        "B"
+       ],
+       [
+        "note",
+        250,
+        158,
+        "k = 300 N/m"
+       ],
+       [
+        "dim",
+        50,
+        216,
+        306,
+        "2 m"
+       ],
+       [
+        "dot",
+        170,
+        129.3,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(W=8(9.81)=78.5\\ \\text{N}\\)",
+       "ar": "الوزن."
+      },
+      {
+       "t": "\\(\\displaystyle \\sum F_y=0:\\) \\(\\displaystyle T_{AC}\\sin30^\\circ-78.5=0,\\) \\(\\displaystyle T_{AC}=157.0\\ \\text{N}\\)",
+       "ar": "نبدي بـ y لأن بيها مجهول واحد. النابض أفقي فما يطلع بيها."
+      },
+      {
+       "t": "\\(\\displaystyle \\sum F_x=0:\\) \\(\\displaystyle T_{AB}-T_{AC}\\cos30^\\circ=0,\\) \\(\\displaystyle T_{AB}=135.9\\ \\text{N}\\)",
+       "ar": "هاي قوة النابض."
+      },
+      {
+       "t": "\\(\\displaystyle T_{AB}=k\\,s:\\) \\(\\displaystyle 135.9=300\\,s_{AB},\\) \\(\\displaystyle s_{AB}=0.453\\ \\text{m}\\)",
+       "ar": "من قوة النابض نطلع الاستطالة."
+      },
+      {
+       "t": "\\(l_{AB}=0.4+0.453=0.853\\ \\text{m}\\)",
+       "ar": "الطول الكلي: الأصلي زائد الاستطالة."
+      },
+      {
+       "t": "\\(2=l_{AC}\\cos30^\\circ+0.853\\)",
+       "ar": "المسافة الأفقية: مسقط الحبل زائد طول النابض."
+      },
+      {
+       "t": "\\(l_{AC}=1.32\\ \\text{m}\\)",
+       "ar": ""
+      }
+     ],
+     "answer": "\\(l_{AC}=1.32\\ \\text{m}\\)",
+     "use": "الاتزان والنابض"
+    },
+    {
+     "q": "Example 5. The gusset plate is subjected to the forces of three members. Determine the tension force in member \\(C\\) and its angle \\(\\theta\\) for equilibrium. The forces are concurrent at point \\(O\\). Take \\(F=8\\ \\text{kN}\\).",
+     "ar": "صفيحة عليها ثلاث أعضاء: A يسحب لفوگ 9 كيلونيوتن، وB يدفع باتجاه O بقوة 8 كيلونيوتن وميله 3-4-5، وC مجهول. جد الشد بـ C والزاوية θ بين B وC.",
+     "fig": {
+      "title": "Forces at O",
+      "height": 270,
+      "shapes": [
+       [
+        "line",
+        "M117.5 140h162.5M150 172.5V24"
+       ],
+       [
+        "note",
+        290,
+        145,
+        "x"
+       ],
+       [
+        "note",
+        150,
+        16,
+        "y"
+       ],
+       [
+        "pull",
+        150,
+        140,
+        90,
+        96,
+        ""
+       ],
+       [
+        "text",
+        178,
+        58,
+        "9 kN"
+       ],
+       [
+        "force",
+        150,
+        140,
+        216.87,
+        130,
+        "8 kN"
+       ],
+       [
+        "pull",
+        150,
+        140,
+        -33.3,
+        125,
+        "T"
+       ],
+       [
+        "line",
+        "M205 98.700h32v-24z"
+       ],
+       [
+        "note",
+        221,
+        113,
+        "4"
+       ],
+       [
+        "note",
+        248,
+        92,
+        "3"
+       ],
+       [
+        "note",
+        212,
+        80,
+        "5"
+       ],
+       [
+        "angle",
+        150,
+        140,
+        62,
+        -33.3,
+        0,
+        "φ"
+       ],
+       [
+        "angle",
+        150,
+        140,
+        36,
+        -33.3,
+        36.87,
+        ""
+       ],
+       [
+        "note",
+        197,
+        134,
+        "θ"
+       ],
+       [
+        "dot",
+        150,
+        140,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\sum F_x=0:\\) \\(\\displaystyle T\\cos\\phi-8\\left(\\tfrac45\\right)=0\\)",
+       "ar": "φ هي زاوية T جوه محور x. القوة 8 تدفع لليسار وجوه."
+      },
+      {
+       "t": "\\(\\displaystyle \\sum F_y=0:\\) \\(\\displaystyle 9-8\\left(\\tfrac35\\right)-T\\sin\\phi=0\\)",
+       "ar": "الـ 9 لفوگ، والباقي لجوه."
+      },
+      {
+       "t": "\\(T\\cos\\phi=6.4,\\quad T\\sin\\phi=4.2\\)",
+       "ar": "نرتب المعادلتين."
+      },
+      {
+       "t": "\\(\\displaystyle \\tan\\phi=\\frac{4.2}{6.4}=0.656,\\) \\(\\displaystyle \\phi=33.27^\\circ\\)",
+       "ar": "نقسم الثانية على الأولى فتنشطب T. حركة مفيدة من يكون المجهول قوة وزاويتها."
+      },
+      {
+       "t": "\\(\\displaystyle T=\\frac{6.4}{\\cos33.27^\\circ}=7.66\\ \\text{kN}\\)",
+       "ar": ""
+      },
+      {
+       "t": "\\(\\displaystyle \\theta=\\phi+\\tan^{-1}\\left(\\tfrac34\\right)=33.27^\\circ+36.87^\\circ=70.1^\\circ\\)",
+       "ar": "θ بالرسمة بين العضوين B وC، فنجمع ميل B."
+      }
+     ],
+     "answer": "\\(T=7.66\\ \\text{kN},\\quad\\theta=70.1^\\circ\\)",
+     "use": "الاتزان"
+    }
+   ],
+   "hw": [
+    {
+     "t": "Practice from the lecture",
+     "q": "In each case, draw a free-body diagram of the ring at \\(A\\) and identify each force. Case 1: cord \\(AB\\) at \\(30^\\circ\\), cord \\(AD\\) at \\(45^\\circ\\), and \\(500\\ \\text{N}\\) hanging from \\(A\\).",
+     "ar": "تمرين بالمحاضرة بدون حل: ارسم FBD للحلقة A وسمي كل قوة. الحلقة B معلقة بيها 200 نيوتن، وA معلقة بيها 500 نيوتن.",
+     "fig": {
+      "title": "Case 1",
+      "height": 240,
+      "shapes": [
+       [
+        "wall",
+        40,
+        40,
+        40
+       ],
+       [
+        "line",
+        "M40 40L106 100L206 157.700L310 53.700"
+       ],
+       [
+        "wall",
+        318,
+        54,
+        40
+       ],
+       [
+        "pull",
+        106,
+        100,
+        -90,
+        48,
+        "200 N"
+       ],
+       [
+        "pull",
+        206,
+        157.7,
+        -90,
+        48,
+        "500 N"
+       ],
+       [
+        "dash",
+        "M106 100H170M206 157.700H270"
+       ],
+       [
+        "note",
+        158,
+        116,
+        "30°"
+       ],
+       [
+        "note",
+        246,
+        146,
+        "45°"
+       ],
+       [
+        "text",
+        50,
+        30,
+        "C"
+       ],
+       [
+        "text",
+        120,
+        90,
+        "B"
+       ],
+       [
+        "text",
+        192,
+        168,
+        "A"
+       ],
+       [
+        "text",
+        296,
+        46,
+        "D"
+       ],
+       [
+        "dot",
+        106,
+        100,
+        ""
+       ],
+       [
+        "dot",
+        206,
+        157.7,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Practice from the lecture",
+     "q": "Case 2: spring \\(AC\\) is horizontal, cord \\(AB\\) is \\(30^\\circ\\) from the vertical, and a \\(600\\ \\text{N}\\) force pulls down and to the right with slope 3-4-5.",
+     "ar": "نفس التمرين، الحالة الثانية: نابض أفقي على اليسار، وحبل 30° عن العمود، وقوة 600 نيوتن بميل 3-4-5.",
+     "fig": {
+      "title": "Case 2",
+      "height": 230,
+      "shapes": [
+       [
+        "wall",
+        40,
+        130,
+        44
+       ],
+       [
+        "line",
+        "M40 130H80l5 -10l9 20l9 -20l9 20l9 -20l9 20l9 -20l9 20l5 -10H210"
+       ],
+       [
+        "line",
+        "M210 130L265,34.7"
+       ],
+       [
+        "dash",
+        "M210 130V50"
+       ],
+       [
+        "pull",
+        210,
+        130,
+        -36.87,
+        110,
+        ""
+       ],
+       [
+        "text",
+        323,
+        208.2,
+        "600 N"
+       ],
+       [
+        "angle",
+        210,
+        130,
+        56,
+        60,
+        90,
+        "30°"
+       ],
+       [
+        "line",
+        "M238 151h28v21z"
+       ],
+       [
+        "note",
+        252,
+        146,
+        "4"
+       ],
+       [
+        "note",
+        277,
+        166,
+        "3"
+       ],
+       [
+        "note",
+        244,
+        172,
+        "5"
+       ],
+       [
+        "text",
+        52,
+        112,
+        "C"
+       ],
+       [
+        "text",
+        200,
+        150,
+        "A"
+       ],
+       [
+        "text",
+        278,
+        38,
+        "B"
+       ],
+       [
+        "dot",
+        210,
+        130,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "t": "H.W. 5",
+     "q": "The crate has a weight of \\(550\\ \\text{lb}\\). Determine the force in each supporting cable.",
+     "ar": "صندوق وزنه 550 باوند (هذا وزن مو كتلة). جد القوة بكل حبل.",
+     "fig": {
+      "title": "H.W. 5, crate",
+      "height": 240,
+      "shapes": [
+       [
+        "wall",
+        40,
+        55,
+        44
+       ],
+       [
+        "line",
+        "M40 55L190 141.600L328 38.100"
+       ],
+       [
+        "wall",
+        336,
+        38,
+        44
+       ],
+       [
+        "line",
+        "M190 141.600V180"
+       ],
+       [
+        "box",
+        190,
+        204,
+        70,
+        46,
+        "550 lb"
+       ],
+       [
+        "dash",
+        "M120 141.600H190"
+       ],
+       [
+        "angle",
+        190,
+        141.6,
+        52,
+        150,
+        180,
+        "30°"
+       ],
+       [
+        "line",
+        "M240 104.100h36v-27z"
+       ],
+       [
+        "note",
+        258,
+        119,
+        "4"
+       ],
+       [
+        "note",
+        287,
+        94,
+        "3"
+       ],
+       [
+        "note",
+        249,
+        86,
+        "5"
+       ],
+       [
+        "text",
+        52,
+        44,
+        "B"
+       ],
+       [
+        "text",
+        318,
+        30,
+        "C"
+       ],
+       [
+        "text",
+        204,
+        152,
+        "A"
+       ],
+       [
+        "dot",
+        190,
+        141.6,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "t": "H.W. 5",
+     "q": "If the mass of cylinder \\(C\\) is \\(40\\ \\text{kg}\\), determine the mass of cylinder \\(A\\) in order to hold the assembly in the position shown.",
+     "ar": "الأسطوانة C كتلتها 40 كغم ومعلقة على بكرة عند B. جد كتلة الأسطوانة A حتى يبقى النظام بهذا الوضع.",
+     "fig": {
+      "title": "H.W. 5, cylinders",
+      "height": 250,
+      "shapes": [
+       [
+        "wall",
+        40,
+        130,
+        44
+       ],
+       [
+        "line",
+        "M40 130H170L290 60.700"
+       ],
+       [
+        "circle",
+        298,
+        64,
+        12
+       ],
+       [
+        "line",
+        "M310 64V150M170 130V180"
+       ],
+       [
+        "box",
+        310,
+        172,
+        56,
+        44,
+        "40 kg"
+       ],
+       [
+        "box",
+        170,
+        202,
+        46,
+        44,
+        "A"
+       ],
+       [
+        "dash",
+        "M170 130H240"
+       ],
+       [
+        "angle",
+        170,
+        130,
+        50,
+        0,
+        30,
+        "30°"
+       ],
+       [
+        "text",
+        50,
+        112,
+        "D"
+       ],
+       [
+        "text",
+        160,
+        120,
+        "E"
+       ],
+       [
+        "text",
+        320,
+        48,
+        "B"
+       ],
+       [
+        "text",
+        350,
+        178,
+        "C"
+       ],
+       [
+        "dot",
+        170,
+        130,
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "laws": {
+  "note": "كل قوانين المادة سوا، ويا شوكت تستعمل كل واحد."
+ },
+ "gallery": {
+  "note": "كل الرسوم التوضيحية سوا."
+ },
+ "compare": {
+  "note": "هاي المقارنات من الملازم. أهم صفين للحل: **المعلوم** و**يستعمل لـ**.",
+  "tables": [
+   {
+    "a": "Sine law",
+    "b": "Cosine law",
+    "rows": [
+     [
+      "Known",
+      "One side and its opposite angle",
+      "Two sides and the included angle",
+      "المعلوم",
+      "ضلع والزاوية المقابلة إله",
+      "ضلعين والزاوية المحصورة بينهن"
+     ],
+     [
+      "Used for",
+      "Direction of R, and components along two axes",
+      "Magnitude of R",
+      "يستعمل لـ",
+      "اتجاه المحصلة، والتحليل على محورين",
+      "مقدار المحصلة"
+     ],
+     [
+      "Order",
+      "Second, after R is known",
+      "First",
+      "الترتيب",
+      "ثاني خطوة، بعد ما تطلع R",
+      "أول خطوة"
+     ]
+    ]
+   },
+   {
+    "a": "θ from x",
+    "b": "θ from y",
+    "rows": [
+     [
+      "x component",
+      "F cos θ",
+      "F sin θ",
+      "مركبة x",
+      "cos لأنها تلمس الزاوية",
+      "sin لأنها مقابل الزاوية"
+     ],
+     [
+      "y component",
+      "F sin θ",
+      "F cos θ",
+      "مركبة y",
+      "sin لأنها مقابل الزاوية",
+      "cos لأنها تلمس الزاوية"
+     ]
+    ]
+   },
+   {
+    "a": "Scalars",
+    "b": "Vectors",
+    "rows": [
+     [
+      "Examples",
+      "mass, volume, length",
+      "force, velocity",
+      "أمثلة",
+      "كتلة، حجم، طول",
+      "قوة، سرعة"
+     ],
+     [
+      "Characteristics",
+      "A magnitude, positive or negative",
+      "A magnitude and a direction",
+      "الخصائص",
+      "مقدار موجب أو سالب",
+      "مقدار واتجاه"
+     ],
+     [
+      "Addition rule",
+      "Simple arithmetic",
+      "Parallelogram law",
+      "طريقة الجمع",
+      "جمع عادي",
+      "قانون متوازي الأضلاع"
+     ]
+    ]
+   },
+   {
+    "a": "SI",
+    "b": "U.S. Customary (FPS)",
+    "rows": [
+     [
+      "Length",
+      "meter (m)",
+      "foot (ft)",
+      "الطول",
+      "متر",
+      "قدم"
+     ],
+     [
+      "Time",
+      "second (s)",
+      "second (s)",
+      "الزمن",
+      "ثانية",
+      "ثانية"
+     ],
+     [
+      "Mass",
+      "kilogram (kg)",
+      "slug = lb·s²/ft (derived)",
+      "الكتلة",
+      "كيلوغرام",
+      "slug، وحدة مشتقة"
+     ],
+     [
+      "Force",
+      "newton N = kg·m/s² (derived)",
+      "pound (lb)",
+      "القوة",
+      "نيوتن، وحدة مشتقة",
+      "باوند"
+     ],
+     [
+      "g",
+      "9.81 m/s²",
+      "32.2 ft/s²",
+      "تعجيل الجاذبية",
+      "9.81",
+      "32.2"
+     ]
+    ]
+   }
+  ]
+ },
+ "draw": {
+  "note": "",
+  "figures": [
+   {
+    "id": "mec",
+    "lecture": "1",
+    "height": 196,
+    "title": "Branches of mechanics",
+    "ar": "الستاتك فرع من الأجسام الصلبة. الطريق البرتقالي يبين مكان مادتك.",
+    "on": [
+     "Statics"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M200 44V62M62 62H340M200 62V80M340 62V80M62 114V136M44 136H142M142 136V152"
+     ],
+     [
+      "curve",
+      "M200 44V62H62V80M62 114V136H44V152"
+     ],
+     [
+      "box",
+      200,
+      27,
+      120,
+      34,
+      "Mechanics"
+     ],
+     [
+      "box",
+      62,
+      97,
+      112,
+      34,
+      "Rigid bodies"
+     ],
+     [
+      "box",
+      200,
+      97,
+      146,
+      34,
+      "Deformable bodies"
+     ],
+     [
+      "box",
+      340,
+      97,
+      84,
+      34,
+      "Fluids"
+     ],
+     [
+      "box",
+      44,
+      169,
+      76,
+      34,
+      "Statics"
+     ],
+     [
+      "box",
+      142,
+      169,
+      90,
+      34,
+      "Dynamics"
+     ]
+    ]
+   },
+   {
+    "id": "n1",
+    "lecture": "1",
+    "height": 190,
+    "title": "Newton’s first law",
+    "ar": "القوى الثلاثة توازن بعضها، فالجسم يبقى ساكن أو يكمل بنفس سرعته v.",
+    "on": [
+     "First law"
+    ],
+    "shapes": [
+     [
+      "circle",
+      150,
+      84,
+      17
+     ],
+     [
+      "force",
+      136,
+      74,
+      -35,
+      66,
+      "F₁"
+     ],
+     [
+      "force",
+      164,
+      74,
+      215,
+      66,
+      "F₂"
+     ],
+     [
+      "force",
+      150,
+      102,
+      90,
+      56,
+      "F₃"
+     ],
+     [
+      "sum",
+      230,
+      84,
+      310,
+      84
+     ],
+     [
+      "text",
+      270,
+      72,
+      "v"
+     ],
+     [
+      "note",
+      300,
+      150,
+      "equilibrium"
+     ]
+    ]
+   },
+   {
+    "id": "n2",
+    "lecture": "1",
+    "height": 130,
+    "title": "Newton’s second law",
+    "ar": "القوة F تعجل الكتلة m، والتعجيل a بنفس اتجاه القوة.",
+    "on": [
+     "Second law"
+    ],
+    "shapes": [
+     [
+      "force",
+      128,
+      62,
+      0,
+      78,
+      "F"
+     ],
+     [
+      "circle",
+      148,
+      62,
+      20
+     ],
+     [
+      "text",
+      148,
+      67,
+      "m"
+     ],
+     [
+      "sum",
+      220,
+      62,
+      310,
+      62
+     ],
+     [
+      "text",
+      265,
+      50,
+      "a"
+     ],
+     [
+      "note",
+      200,
+      112,
+      "the acceleration follows the force"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "n3",
+    "title": "Newton’s third law",
+    "lecture": "1",
+    "height": 130,
+    "ar": "كل جسم يأثر على الثاني بنفس المقدار، والاتجاه معاكس.",
+    "on": [
+     "Third law"
+    ],
+    "shapes": [
+     [
+      "circle",
+      180,
+      64,
+      20
+     ],
+     [
+      "circle",
+      220,
+      64,
+      20
+     ],
+     [
+      "arrow",
+      "M80 64H156"
+     ],
+     [
+      "arrow",
+      "M320 64H244"
+     ],
+     [
+      "text",
+      180,
+      69,
+      "A"
+     ],
+     [
+      "text",
+      220,
+      69,
+      "B"
+     ],
+     [
+      "text",
+      66,
+      69,
+      "F"
+     ],
+     [
+      "text",
+      334,
+      69,
+      "F"
+     ],
+     [
+      "note",
+      110,
+      106,
+      "force of B on A"
+     ],
+     [
+      "note",
+      292,
+      106,
+      "force of A on B"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "wgt",
+    "lecture": "1",
+    "height": 170,
+    "title": "From mass to weight",
+    "ar": "من كتلة لوزن اضرب بالـ g، ومن وزن لكتلة اقسم على g.",
+    "on": [
+     "Weight from mass",
+     "Which g to use",
+     "Mass from weight"
+    ],
+    "shapes": [
+     [
+      "box",
+      66,
+      48,
+      96,
+      38,
+      "m in kg"
+     ],
+     [
+      "box",
+      334,
+      48,
+      96,
+      38,
+      "W in N"
+     ],
+     [
+      "both",
+      "M122 48H278"
+     ],
+     [
+      "note",
+      200,
+      38,
+      "× 9.81 m/s²"
+     ],
+     [
+      "box",
+      66,
+      120,
+      96,
+      38,
+      "m in slug"
+     ],
+     [
+      "box",
+      334,
+      120,
+      96,
+      38,
+      "W in lb"
+     ],
+     [
+      "both",
+      "M122 120H278"
+     ],
+     [
+      "note",
+      200,
+      110,
+      "× 32.2 ft/s²"
+     ]
+    ]
+   },
+   {
+    "id": "grv",
+    "lecture": "1",
+    "height": 150,
+    "title": "Gravitational attraction",
+    "ar": "كل جسم يجذب الثاني بنفس القوة F. من تكبر المسافة r، تقل القوة.",
+    "on": [
+     "Gravitational attraction"
+    ],
+    "shapes": [
+     [
+      "circle",
+      80,
+      62,
+      26
+     ],
+     [
+      "text",
+      80,
+      67,
+      "m₁"
+     ],
+     [
+      "circle",
+      320,
+      62,
+      26
+     ],
+     [
+      "text",
+      320,
+      67,
+      "m₂"
+     ],
+     [
+      "arrow",
+      "M108 62H168"
+     ],
+     [
+      "text",
+      140,
+      48,
+      "F"
+     ],
+     [
+      "arrow",
+      "M292 62H232"
+     ],
+     [
+      "text",
+      260,
+      48,
+      "F"
+     ],
+     [
+      "dim",
+      80,
+      112,
+      240,
+      "r"
+     ]
+    ]
+   },
+   {
+    "id": "cnc",
+    "lecture": "1",
+    "height": 150,
+    "title": "How the units cancel",
+    "ar": "km فوگ تنشطب ويا km جوه، وh جوه تنشطب ويا h فوگ. يبقى m/s.",
+    "on": [
+     "Steps to convert"
+    ],
+    "shapes": [
+     [
+      "text",
+      40,
+      58,
+      "2 km"
+     ],
+     [
+      "line",
+      "M14 70H66"
+     ],
+     [
+      "text",
+      40,
+      92,
+      "h"
+     ],
+     [
+      "text",
+      82,
+      75,
+      "×"
+     ],
+     [
+      "text",
+      132,
+      58,
+      "1000 m"
+     ],
+     [
+      "line",
+      "M100 70H164"
+     ],
+     [
+      "text",
+      132,
+      92,
+      "1 km"
+     ],
+     [
+      "text",
+      182,
+      75,
+      "×"
+     ],
+     [
+      "text",
+      228,
+      58,
+      "1 h"
+     ],
+     [
+      "line",
+      "M200 70H256"
+     ],
+     [
+      "text",
+      228,
+      92,
+      "3600 s"
+     ],
+     [
+      "text",
+      326,
+      75,
+      "= 0.556 m/s"
+     ],
+     [
+      "curve",
+      "M36 60L60 46M130 94L154 80M225 60L240 46M32 94L48 80"
+     ],
+     [
+      "note",
+      200,
+      132,
+      "the same unit, once above and once below"
+     ]
+    ]
+   },
+   {
+    "id": "cnv",
+    "lecture": "1",
+    "height": 200,
+    "title": "FPS and SI factors",
+    "ar": "من FPS إلى SI اضرب بالمعامل، وبالرجعة اقسم عليه.",
+    "on": [
+     "Factors to know"
+    ],
+    "shapes": [
+     [
+      "note",
+      66,
+      18,
+      "FPS"
+     ],
+     [
+      "note",
+      334,
+      18,
+      "SI"
+     ],
+     [
+      "box",
+      66,
+      50,
+      96,
+      36,
+      "1 lb"
+     ],
+     [
+      "box",
+      334,
+      50,
+      96,
+      36,
+      "4.448 N"
+     ],
+     [
+      "both",
+      "M122 50H278"
+     ],
+     [
+      "note",
+      200,
+      40,
+      "force"
+     ],
+     [
+      "box",
+      66,
+      110,
+      96,
+      36,
+      "1 slug"
+     ],
+     [
+      "box",
+      334,
+      110,
+      96,
+      36,
+      "14.59 kg"
+     ],
+     [
+      "both",
+      "M122 110H278"
+     ],
+     [
+      "note",
+      200,
+      100,
+      "mass"
+     ],
+     [
+      "box",
+      66,
+      170,
+      96,
+      36,
+      "1 ft"
+     ],
+     [
+      "box",
+      334,
+      170,
+      96,
+      36,
+      "0.3048 m"
+     ],
+     [
+      "both",
+      "M122 170H278"
+     ],
+     [
+      "note",
+      200,
+      160,
+      "length"
+     ]
+    ]
+   },
+   {
+    "id": "pfx",
+    "lecture": "1",
+    "height": 130,
+    "title": "The prefixes in order",
+    "ar": "كل خطوة لليمين تكبر ألف مرة، وكل خطوة لليسار تصغر ألف مرة.",
+    "on": [
+     "Large",
+     "Small"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M24 62H376"
+     ],
+     [
+      "line",
+      "M32 55v14"
+     ],
+     [
+      "text",
+      32,
+      42,
+      "n"
+     ],
+     [
+      "note",
+      32,
+      92,
+      "10^−9"
+     ],
+     [
+      "line",
+      "M88 55v14"
+     ],
+     [
+      "text",
+      88,
+      42,
+      "µ"
+     ],
+     [
+      "note",
+      88,
+      92,
+      "10^−6"
+     ],
+     [
+      "line",
+      "M144 55v14"
+     ],
+     [
+      "text",
+      144,
+      42,
+      "m"
+     ],
+     [
+      "note",
+      144,
+      92,
+      "10^−3"
+     ],
+     [
+      "line",
+      "M200 55v14"
+     ],
+     [
+      "text",
+      200,
+      42,
+      "1"
+     ],
+     [
+      "note",
+      200,
+      92,
+      "base"
+     ],
+     [
+      "line",
+      "M256 55v14"
+     ],
+     [
+      "text",
+      256,
+      42,
+      "k"
+     ],
+     [
+      "note",
+      256,
+      92,
+      "10^3"
+     ],
+     [
+      "line",
+      "M312 55v14"
+     ],
+     [
+      "text",
+      312,
+      42,
+      "M"
+     ],
+     [
+      "note",
+      312,
+      92,
+      "10^6"
+     ],
+     [
+      "line",
+      "M368 55v14"
+     ],
+     [
+      "text",
+      368,
+      42,
+      "G"
+     ],
+     [
+      "note",
+      368,
+      92,
+      "10^9"
+     ],
+     [
+      "note",
+      76,
+      118,
+      "small"
+     ],
+     [
+      "note",
+      324,
+      118,
+      "large"
+     ]
+    ]
+   },
+   {
+    "id": "svv",
+    "lecture": "2",
+    "height": 130,
+    "title": "Scalar and vector",
+    "ar": "السكالر رقم بس. المتجه رقم ويا اتجاه، فلازم سهم.",
+    "on": [
+     "Difference"
+    ],
+    "shapes": [
+     [
+      "box",
+      90,
+      52,
+      120,
+      40,
+      "mass, length"
+     ],
+     [
+      "note",
+      90,
+      104,
+      "scalar: magnitude only"
+     ],
+     [
+      "arrow",
+      "M240 80L337.1,28.4"
+     ],
+     [
+      "line",
+      "M240 80H350"
+     ],
+     [
+      "angle",
+      240,
+      80,
+      40,
+      0,
+      28,
+      "θ"
+     ],
+     [
+      "note",
+      300,
+      104,
+      "vector: also a direction"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "arw",
+    "title": "A force as an arrow",
+    "lecture": "2",
+    "height": 230,
+    "ar": "طول السهم = المقدار، والزاوية = الاتجاه، والراس = الجهة، والخط المنقط = خط العمل.",
+    "on": [
+     "Force as an arrow"
+    ],
+    "shapes": [
+     [
+      "dash",
+      "M40 200L360 40"
+     ],
+     [
+      "arrow",
+      "M100 170L260 90"
+     ],
+     [
+      "line",
+      "M100 170H330"
+     ],
+     [
+      "angle",
+      100,
+      170,
+      70,
+      0,
+      26.6,
+      "θ"
+     ],
+     [
+      "note",
+      150,
+      216,
+      "tail = point of application"
+     ],
+     [
+      "note",
+      232,
+      70,
+      "head = sense"
+     ],
+     [
+      "note",
+      122,
+      110,
+      "length = magnitude"
+     ],
+     [
+      "note",
+      330,
+      30,
+      "line of action"
+     ],
+     [
+      "note",
+      300,
+      188,
+      "reference"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "par",
+    "title": "Parallelogram and triangle",
+    "lecture": "2",
+    "height": 210,
+    "ar": "على اليسار: القوتين من نفس البداية والقطر هو المحصلة. على اليمين: نفس القوتين راس على بداية. المحصلة نفسها.",
+    "on": [
+     "Parallelogram law",
+     "Triangle rule"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M20 100L89.6,51.2"
+     ],
+     [
+      "arrow",
+      "M20 100L102.3,147.5"
+     ],
+     [
+      "dash",
+      "M89.6,51.2L171.9,98.7L102.3,147.5"
+     ],
+     [
+      "sum",
+      20,
+      100,
+      171.9,
+      98.7
+     ],
+     [
+      "text",
+      44,
+      66,
+      "A"
+     ],
+     [
+      "text",
+      50,
+      136,
+      "B"
+     ],
+     [
+      "text",
+      108,
+      92,
+      "R"
+     ],
+     [
+      "arrow",
+      "M220,110L289.6,61.2"
+     ],
+     [
+      "text",
+      242.8,
+      79.6,
+      "A"
+     ],
+     [
+      "arrow",
+      "M289.6,61.2L371.9,108.7"
+     ],
+     [
+      "text",
+      342.8,
+      77,
+      "B"
+     ],
+     [
+      "sum",
+      220,
+      110,
+      371.9,
+      108.7
+     ],
+     [
+      "text",
+      296,
+      129.4,
+      "R"
+     ],
+     [
+      "note",
+      90,
+      196,
+      "parallelogram law"
+     ],
+     [
+      "note",
+      300,
+      196,
+      "triangle rule"
+     ]
+    ]
+   },
+   {
+    "id": "alt",
+    "title": "Alternate angles",
+    "lecture": "2",
+    "height": 190,
+    "ar": "الـ 45° عند البداية تطلع نفسها عند راس السهم، لأن الخطين العموديين متوازيات. ومن الجهة الثانية 90 ناقص 30 = 60. فالزاوية داخل المثلث 45 + 60 = 105.",
+    "on": [
+     "Alternate angles"
+    ],
+    "shapes": [
+     [
+      "dash",
+      "M80 150H350M80 150V40"
+     ],
+     [
+      "arrow",
+      "M80 150L179,51"
+     ],
+     [
+      "arrow",
+      "M179,51L291.6,116"
+     ],
+     [
+      "dash",
+      "M179 51V150M179 51H290"
+     ],
+     [
+      "angle",
+      80,
+      150,
+      40,
+      45,
+      90,
+      "45°"
+     ],
+     [
+      "angle",
+      179,
+      51,
+      36,
+      225,
+      270,
+      "45°"
+     ],
+     [
+      "angle",
+      179,
+      51,
+      36,
+      270,
+      330,
+      "60°"
+     ],
+     [
+      "note",
+      222,
+      46,
+      ""
+     ],
+     [
+      "note",
+      250,
+      66,
+      "30°"
+     ],
+     [
+      "text",
+      122,
+      92,
+      "V₁"
+     ],
+     [
+      "text",
+      250,
+      118,
+      "V₂"
+     ]
+    ]
+   },
+   {
+    "id": "s180",
+    "lecture": "2",
+    "height": 190,
+    "title": "The three angles",
+    "ar": "هذا مثلث المثال 2.3. زاويتين معلومات، والثالثة 180 ناقص مجموعهن.",
+    "on": [
+     "Check",
+     "Angle opposite the resultant"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M104 150H293L173.300 30z"
+     ],
+     [
+      "angle",
+      104,
+      150,
+      34,
+      0,
+      60,
+      "60°"
+     ],
+     [
+      "angle",
+      293.3,
+      150,
+      34,
+      135,
+      180,
+      "45°"
+     ],
+     [
+      "angle",
+      173.3,
+      30,
+      30,
+      240,
+      315,
+      "75°"
+     ],
+     [
+      "note",
+      200,
+      178,
+      "60° + 45° + 75° = 180°"
+     ]
+    ]
+   },
+   {
+    "id": "kc",
+    "lecture": "2",
+    "height": 200,
+    "title": "Two sides and the angle between them",
+    "ar": "تعرف A وB والزاوية c اللي بينهن. تريد الضلع الثالث R، فاستعمل جيب التمام.",
+    "on": [
+     "The cosine law",
+     "When to use the cosine law"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M50 160L171.4,71.8"
+     ],
+     [
+      "arrow",
+      "M171.4,71.8L350 160"
+     ],
+     [
+      "sum",
+      50,
+      160,
+      350,
+      160
+     ],
+     [
+      "angle",
+      171.4,
+      71.8,
+      30,
+      216,
+      333.7,
+      "c"
+     ],
+     [
+      "text",
+      96,
+      106,
+      "A"
+     ],
+     [
+      "text",
+      272,
+      102,
+      "B"
+     ],
+     [
+      "text",
+      200,
+      186,
+      "R = ?"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "laws",
+    "title": "Which angle is opposite which side",
+    "lecture": "2",
+    "height": 210,
+    "ar": "الزاوية الصغيرة a مقابل الضلع A، وb مقابل B، وc مقابل R. مقابل يعني ما تلمس الضلع.",
+    "on": [
+     "The sine law"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M50,150L172.9,64"
+     ],
+     [
+      "text",
+      97.5,
+      99,
+      "A"
+     ],
+     [
+      "arrow",
+      "M172.9,64L337.4,159"
+     ],
+     [
+      "text",
+      269.2,
+      101.5,
+      "B"
+     ],
+     [
+      "sum",
+      50,
+      150,
+      337.4,
+      159
+     ],
+     [
+      "text",
+      193.7,
+      180.5,
+      "R"
+     ],
+     [
+      "angle",
+      50,
+      150,
+      40,
+      -3.5,
+      35,
+      "b"
+     ],
+     [
+      "note",
+      172,
+      88,
+      "c"
+     ],
+     [
+      "note",
+      292,
+      143,
+      "a"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "ks",
+    "lecture": "2",
+    "height": 200,
+    "title": "A side and its opposite angle",
+    "ar": "الزاوية a ما تلمس الضلع A، فهي مقابله (الخط المنقط). ونفس الشي c مقابل R. إذا عندك زوج كامل، استعمل قانون الجيب.",
+    "on": [
+     "When to use the sine law"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M50 160L171.4,71.8"
+     ],
+     [
+      "line",
+      "M171.4,71.8L350 160"
+     ],
+     [
+      "sum",
+      50,
+      160,
+      350,
+      160
+     ],
+     [
+      "angle",
+      171.4,
+      71.8,
+      28,
+      216,
+      333.7,
+      "c"
+     ],
+     [
+      "angle",
+      350,
+      160,
+      58,
+      153.7,
+      180,
+      "a"
+     ],
+     [
+      "dash",
+      "M272 148L88 139"
+     ],
+     [
+      "text",
+      92,
+      106,
+      "A"
+     ],
+     [
+      "text",
+      200,
+      186,
+      "R"
+     ]
+    ]
+   },
+   {
+    "id": "amb",
+    "lecture": "2",
+    "height": 180,
+    "title": "Two angles with the same sine",
+    "ar": "الزاويتين الهن نفس الـ sin. الحاسبة تنطيك الحادة α بس، فشوف الرسمة.",
+    "on": [
+     "Careful with sine"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 140H350"
+     ],
+     [
+      "arrow",
+      "M200 140L291.9,48.1"
+     ],
+     [
+      "sum",
+      200,
+      140,
+      108.1,
+      48.1
+     ],
+     [
+      "dash",
+      "M291.9,48.1L108.1,48.1"
+     ],
+     [
+      "angle",
+      200,
+      140,
+      44,
+      0,
+      45,
+      "α"
+     ],
+     [
+      "angle",
+      200,
+      140,
+      72,
+      0,
+      135,
+      ""
+     ],
+     [
+      "note",
+      104,
+      122,
+      "180° − α"
+     ],
+     [
+      "note",
+      200,
+      30,
+      "same height"
+     ]
+    ]
+   },
+   {
+    "id": "stp",
+    "lecture": "2",
+    "height": 220,
+    "title": "From two forces to a triangle",
+    "ar": "1 ارسم القوتين. 2 كمل متوازي الأضلاع. 3 خذ المثلث وحل بيه.",
+    "on": [
+     "Resultant of two forces"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M22 150L89.7,125.4"
+     ],
+     [
+      "arrow",
+      "M22 150L39.6,84.3"
+     ],
+     [
+      "text",
+      70,
+      152,
+      "A"
+     ],
+     [
+      "text",
+      18,
+      112,
+      "B"
+     ],
+     [
+      "arrow",
+      "M158 150L225.7,125.4"
+     ],
+     [
+      "arrow",
+      "M158 150L175.6,84.3"
+     ],
+     [
+      "dash",
+      "M225.7,125.4L243.3,59.7L175.6,84.3"
+     ],
+     [
+      "sum",
+      158,
+      150,
+      243.3,
+      59.7
+     ],
+     [
+      "text",
+      206,
+      152,
+      "A"
+     ],
+     [
+      "text",
+      154,
+      112,
+      "B"
+     ],
+     [
+      "arrow",
+      "M296 150L363.7,125.4"
+     ],
+     [
+      "arrow",
+      "M363.7,125.4L381.3,59.7"
+     ],
+     [
+      "sum",
+      296,
+      150,
+      381.3,
+      59.7
+     ],
+     [
+      "text",
+      344,
+      152,
+      "A"
+     ],
+     [
+      "text",
+      390,
+      96,
+      "B"
+     ],
+     [
+      "text",
+      318,
+      92,
+      "R"
+     ],
+     [
+      "note",
+      58,
+      196,
+      "1 forces"
+     ],
+     [
+      "note",
+      200,
+      196,
+      "2 parallelogram"
+     ],
+     [
+      "note",
+      340,
+      196,
+      "3 triangle"
+     ]
+    ]
+   },
+   {
+    "id": "uv",
+    "lecture": "2",
+    "height": 210,
+    "title": "Components along u and v",
+    "ar": "المحورين مو متعامدات. ارسم من راس القوة خطوط موازية إلهن، ويطلع المثلث.",
+    "on": [
+     "Components along two axes"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 150L94.9,32.2M40 150H190"
+     ],
+     [
+      "note",
+      104,
+      28,
+      "v"
+     ],
+     [
+      "note",
+      200,
+      155,
+      "u"
+     ],
+     [
+      "pull",
+      40,
+      150,
+      34,
+      118,
+      "F"
+     ],
+     [
+      "dash",
+      "M137.8,84L70.8,84M137.8,84L107 150"
+     ],
+     [
+      "arrow",
+      "M236 150L333.8,84"
+     ],
+     [
+      "sum",
+      236,
+      150,
+      303,
+      150
+     ],
+     [
+      "sum",
+      303,
+      150,
+      333.8,
+      84
+     ],
+     [
+      "text",
+      268,
+      174,
+      "F_u"
+     ],
+     [
+      "text",
+      338,
+      124,
+      "F_v"
+     ],
+     [
+      "text",
+      270,
+      106,
+      "F"
+     ],
+     [
+      "note",
+      110,
+      198,
+      "on the axes"
+     ],
+     [
+      "note",
+      290,
+      198,
+      "the triangle"
+     ]
+    ]
+   },
+   {
+    "id": "xy",
+    "title": "Angle from x, angle from y",
+    "lecture": "3",
+    "height": 250,
+    "ar": "على اليسار الزاوية تلمس محور x، فالمركبة الأفقية cos. على اليمين تلمس محور y، فالمركبة العمودية cos.",
+    "on": [
+     "Angle from the x axis",
+     "Angle from the y axis"
+    ],
+    "shapes": [
+     [
+      "dash",
+      "M40 170H190M40 170V60"
+     ],
+     [
+      "arrow",
+      "M40 170L146.5,95.4"
+     ],
+     [
+      "sum",
+      40,
+      170,
+      146.5,
+      170
+     ],
+     [
+      "sum",
+      40,
+      170,
+      40,
+      95.4
+     ],
+     [
+      "dash",
+      "M146.500 170V95.400H40"
+     ],
+     [
+      "angle",
+      40,
+      170,
+      36,
+      0,
+      35,
+      "θ"
+     ],
+     [
+      "text",
+      96,
+      112,
+      "F"
+     ],
+     [
+      "text",
+      100,
+      192,
+      "F cos θ"
+     ],
+     [
+      "text",
+      66,
+      84,
+      "F sin θ"
+     ],
+     [
+      "dash",
+      "M230 170H380M230 170V60"
+     ],
+     [
+      "arrow",
+      "M230 170L313.6,70.4"
+     ],
+     [
+      "sum",
+      230,
+      170,
+      313.6,
+      170
+     ],
+     [
+      "sum",
+      230,
+      170,
+      230,
+      70.4
+     ],
+     [
+      "dash",
+      "M313.600 170V70.400H230"
+     ],
+     [
+      "angle",
+      230,
+      170,
+      40,
+      50,
+      90,
+      "θ"
+     ],
+     [
+      "text",
+      290,
+      116,
+      "F"
+     ],
+     [
+      "text",
+      276,
+      192,
+      "F sin θ"
+     ],
+     [
+      "text",
+      260,
+      58,
+      "F cos θ"
+     ],
+     [
+      "note",
+      110,
+      226,
+      "θ from the x axis"
+     ],
+     [
+      "note",
+      300,
+      226,
+      "θ from the y axis"
+     ]
+    ]
+   },
+   {
+    "id": "one",
+    "lecture": "3",
+    "height": 190,
+    "title": "Touches it or faces it",
+    "ar": "الضلع اللي يلمس الزاوية ياخذ cos، واللي مقابلها ياخذ sin. وين ما كانت الزاوية.",
+    "on": [
+     "One rule for both"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M70 140L260 40"
+     ],
+     [
+      "sum",
+      70,
+      140,
+      260,
+      140
+     ],
+     [
+      "sum",
+      260,
+      140,
+      260,
+      44
+     ],
+     [
+      "angle",
+      70,
+      140,
+      48,
+      0,
+      27.8,
+      "θ"
+     ],
+     [
+      "text",
+      150,
+      78,
+      "F"
+     ],
+     [
+      "text",
+      165,
+      166,
+      "touches θ: cos"
+     ],
+     [
+      "text",
+      326,
+      86,
+      "faces θ:"
+     ],
+     [
+      "text",
+      326,
+      106,
+      "sin"
+     ]
+    ]
+   },
+   {
+    "id": "slp",
+    "title": "Slope triangle",
+    "lecture": "3",
+    "height": 200,
+    "ar": "المثلث الصغير له نفس ميل القوة: الأفقي 4 والعمودي 3 والوتر 5. فالمركبة الأفقية 4/5 من القوة، والعمودية 3/5.",
+    "on": [
+     "Slope triangle"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M25 160h275M80 215V24"
+     ],
+     [
+      "note",
+      310,
+      165,
+      "x"
+     ],
+     [
+      "note",
+      80,
+      16,
+      "y"
+     ],
+     [
+      "arrow",
+      "M80 160L216,58"
+     ],
+     [
+      "line",
+      "M130 122.500h48v-36z"
+     ],
+     [
+      "note",
+      154,
+      138,
+      "4"
+     ],
+     [
+      "note",
+      190,
+      110,
+      "3"
+     ],
+     [
+      "note",
+      146,
+      98,
+      "5"
+     ],
+     [
+      "text",
+      228,
+      54,
+      "F"
+     ],
+     [
+      "sum",
+      80,
+      160,
+      216,
+      160
+     ],
+     [
+      "dash",
+      "M216 160V58"
+     ],
+     [
+      "text",
+      160,
+      184,
+      "F (4/5)"
+     ],
+     [
+      "text",
+      250,
+      116,
+      "F (3/5)"
+     ]
+    ]
+   },
+   {
+    "id": "sgn",
+    "lecture": "3",
+    "height": 240,
+    "title": "The sign in each quarter",
+    "ar": "أول إشارة للـ x والثانية للـ y. شوف السهم بأي ربع واكتب إشاراته.",
+    "on": [
+     "Sign of each component"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 115H350M200 22V208"
+     ],
+     [
+      "note",
+      362,
+      120,
+      "x"
+     ],
+     [
+      "note",
+      200,
+      14,
+      "y"
+     ],
+     [
+      "pull",
+      200,
+      115,
+      40,
+      90,
+      ""
+     ],
+     [
+      "pull",
+      200,
+      115,
+      140,
+      90,
+      ""
+     ],
+     [
+      "pull",
+      200,
+      115,
+      220,
+      90,
+      ""
+     ],
+     [
+      "pull",
+      200,
+      115,
+      320,
+      90,
+      ""
+     ],
+     [
+      "text",
+      318,
+      62,
+      "( + , + )"
+     ],
+     [
+      "text",
+      82,
+      62,
+      "( − , + )"
+     ],
+     [
+      "text",
+      82,
+      178,
+      "( − , − )"
+     ],
+     [
+      "text",
+      318,
+      178,
+      "( + , − )"
+     ]
+    ]
+   },
+   {
+    "id": "ijv",
+    "lecture": "3",
+    "height": 210,
+    "title": "F written with i and j",
+    "ar": "i خطوة على x، وj خطوة على y. القوة هي مجموع المركبتين.",
+    "on": [
+     "Writing with i and j"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 160H350M80 188V22"
+     ],
+     [
+      "note",
+      362,
+      165,
+      "x"
+     ],
+     [
+      "note",
+      80,
+      14,
+      "y"
+     ],
+     [
+      "arrow",
+      "M80 160L280 60"
+     ],
+     [
+      "sum",
+      80,
+      160,
+      280,
+      160
+     ],
+     [
+      "sum",
+      80,
+      160,
+      80,
+      60
+     ],
+     [
+      "dash",
+      "M280 160V60H80"
+     ],
+     [
+      "text",
+      296,
+      54,
+      "F"
+     ],
+     [
+      "text",
+      200,
+      184,
+      "F_x i"
+     ],
+     [
+      "text",
+      50,
+      112,
+      "F_y j"
+     ]
+    ]
+   },
+   {
+    "id": "smc",
+    "lecture": "3",
+    "height": 210,
+    "title": "Resolve, then add",
+    "ar": "1 حلل كل قوة إلى x وy. 2 اجمع الـ x وحدهن والـ y وحدهن، ويا الإشارات.",
+    "on": [
+     "Sum of components",
+     "Steps for the resultant"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M20 100H180M100 24V172M220 100H380M300 24V172"
+     ],
+     [
+      "pull",
+      100,
+      100,
+      25,
+      76,
+      "F₁"
+     ],
+     [
+      "pull",
+      100,
+      100,
+      155,
+      76,
+      "F₂"
+     ],
+     [
+      "pull",
+      100,
+      100,
+      -45,
+      70,
+      "F₃"
+     ],
+     [
+      "sum",
+      300,
+      96,
+      369,
+      96
+     ],
+     [
+      "sum",
+      300,
+      96,
+      231,
+      96
+     ],
+     [
+      "sum",
+      300,
+      104,
+      350,
+      104
+     ],
+     [
+      "sum",
+      296,
+      100,
+      296,
+      68
+     ],
+     [
+      "sum",
+      304,
+      100,
+      304,
+      68
+     ],
+     [
+      "sum",
+      300,
+      100,
+      300,
+      150
+     ],
+     [
+      "text",
+      366,
+      84,
+      "F_1x"
+     ],
+     [
+      "text",
+      240,
+      84,
+      "F_2x"
+     ],
+     [
+      "text",
+      362,
+      124,
+      "F_3x"
+     ],
+     [
+      "text",
+      324,
+      64,
+      "F_1y"
+     ],
+     [
+      "text",
+      276,
+      64,
+      "F_2y"
+     ],
+     [
+      "text",
+      322,
+      152,
+      "F_3y"
+     ],
+     [
+      "note",
+      100,
+      198,
+      "the forces"
+     ],
+     [
+      "note",
+      300,
+      198,
+      "their components"
+     ]
+    ]
+   },
+   {
+    "id": "res",
+    "title": "Resultant from its components",
+    "lecture": "3",
+    "height": 210,
+    "ar": "بعد ما تجمع المركبات، المحصلة وتر المثلث القائم: فيثاغورس للمقدار وtan للزاوية.",
+    "on": [
+     "Magnitude of the resultant",
+     "Angle of the resultant"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M47.5 170h262.5M100 222.5V24"
+     ],
+     [
+      "note",
+      320,
+      175,
+      "x"
+     ],
+     [
+      "note",
+      100,
+      16,
+      "y"
+     ],
+     [
+      "arrow",
+      "M100 170H250"
+     ],
+     [
+      "arrow",
+      "M100 170V80"
+     ],
+     [
+      "sum",
+      100,
+      170,
+      250,
+      80
+     ],
+     [
+      "dash",
+      "M250 170V80H100"
+     ],
+     [
+      "angle",
+      100,
+      170,
+      48,
+      0,
+      31,
+      "θ"
+     ],
+     [
+      "text",
+      180,
+      192,
+      "F_Rx"
+     ],
+     [
+      "text",
+      74,
+      122,
+      "F_Ry"
+     ],
+     [
+      "text",
+      266,
+      74,
+      "F_R"
+     ]
+    ]
+   },
+   {
+    "id": "q3",
+    "title": "Both components negative",
+    "lecture": "3",
+    "height": 230,
+    "ar": "المحصلة يسار وجوه. الزاوية الحادة φ من محور x السالب، فالزاوية من x الموجب 180 + φ.",
+    "on": [
+     "Angle from positive x"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 90H350M200 30V210"
+     ],
+     [
+      "arrow",
+      "M200 90H140"
+     ],
+     [
+      "arrow",
+      "M200 90V186"
+     ],
+     [
+      "sum",
+      200,
+      90,
+      140,
+      186
+     ],
+     [
+      "dash",
+      "M140 90V186H200"
+     ],
+     [
+      "angle",
+      200,
+      90,
+      30,
+      180,
+      238,
+      "φ"
+     ],
+     [
+      "angle",
+      200,
+      90,
+      56,
+      0,
+      238,
+      ""
+     ],
+     [
+      "text",
+      292,
+      54,
+      "180° + φ"
+     ],
+     [
+      "text",
+      120,
+      200,
+      "F_R"
+     ],
+     [
+      "note",
+      360,
+      95,
+      "x"
+     ]
+    ]
+   },
+   {
+    "id": "mth",
+    "lecture": "3",
+    "height": 170,
+    "title": "Choosing the method",
+    "ar": "عد القوى أول شي. ثلاثة أو أكثر، روح للمركبات مباشرة.",
+    "on": [
+     "Two forces or more"
+    ],
+    "shapes": [
+     [
+      "box",
+      74,
+      46,
+      116,
+      38,
+      "2 forces"
+     ],
+     [
+      "box",
+      74,
+      124,
+      116,
+      38,
+      "3 or more"
+     ],
+     [
+      "box",
+      316,
+      46,
+      144,
+      38,
+      "sine and cosine"
+     ],
+     [
+      "box",
+      316,
+      124,
+      144,
+      38,
+      "components"
+     ],
+     [
+      "arrow",
+      "M136 46H238"
+     ],
+     [
+      "arrow",
+      "M136 60L238 112"
+     ],
+     [
+      "arrow",
+      "M136 124H238"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "eq",
+    "title": "Coplanar forces in equilibrium",
+    "lecture": "4",
+    "height": 260,
+    "ar": "كل قوة نحللها لـ x وy. مجموع اللي لليمين يساوي اللي لليسار، ومجموع اللي لفوگ يساوي اللي لجوه.",
+    "on": [
+     "Equilibrium"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M60 130H340M200 20V240"
+     ],
+     [
+      "pull",
+      200,
+      130,
+      42,
+      110,
+      "F₁"
+     ],
+     [
+      "force",
+      200,
+      130,
+      -40,
+      110,
+      "F₂"
+     ],
+     [
+      "pull",
+      200,
+      130,
+      240,
+      100,
+      "F₃"
+     ],
+     [
+      "force",
+      200,
+      130,
+      120,
+      110,
+      "F₄"
+     ],
+     [
+      "dash",
+      "M281.700 56.400V130M281.700 56.400H200M150 216.600V130M150 216.600H200"
+     ],
+     [
+      "dot",
+      200,
+      130,
+      ""
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "bal",
+    "lecture": "4",
+    "height": 220,
+    "title": "The two equations",
+    "ar": "اللي لليمين يساوي اللي لليسار، واللي لفوگ يساوي اللي لجوه.",
+    "on": [
+     "Two equations",
+     "When to use equilibrium"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M100 90H170"
+     ],
+     [
+      "arrow",
+      "M100 90H30"
+     ],
+     [
+      "dot",
+      100,
+      90,
+      ""
+     ],
+     [
+      "note",
+      100,
+      70,
+      "right = left"
+     ],
+     [
+      "text",
+      100,
+      186,
+      "ΣF_x = 0"
+     ],
+     [
+      "arrow",
+      "M300 90V24"
+     ],
+     [
+      "arrow",
+      "M300 90V156"
+     ],
+     [
+      "dot",
+      300,
+      90,
+      ""
+     ],
+     [
+      "note",
+      350,
+      86,
+      "up ="
+     ],
+     [
+      "note",
+      350,
+      104,
+      "down"
+     ],
+     [
+      "text",
+      300,
+      186,
+      "ΣF_y = 0"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "fbd3",
+    "lecture": "4",
+    "height": 230,
+    "title": "The free-body diagram in three steps",
+    "ar": "1 الصورة الحقيقية. 2 الجسم وحده، بدون الحبل. 3 حط مكان الحبل الشد T، وارسم الوزن W.",
+    "on": [
+     "Steps to draw it"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M24 24H108M66 24V96"
+     ],
+     [
+      "poly",
+      "M36 96H96L86 142H46Z"
+     ],
+     [
+      "poly",
+      "M170 96H230L220 142H180Z"
+     ],
+     [
+      "poly",
+      "M304 96H364L354 142H314Z"
+     ],
+     [
+      "pull",
+      334,
+      96,
+      90,
+      52,
+      "T"
+     ],
+     [
+      "pull",
+      334,
+      120,
+      -90,
+      50,
+      "W"
+     ],
+     [
+      "note",
+      66,
+      218,
+      "1 the picture"
+     ],
+     [
+      "note",
+      200,
+      218,
+      "2 the body alone"
+     ],
+     [
+      "note",
+      334,
+      218,
+      "3 its forces"
+     ]
+    ]
+   },
+   {
+    "id": "rng",
+    "lecture": "4",
+    "height": 230,
+    "title": "Start from the ring",
+    "ar": "الحبال الثلاثة تلتقي عند الحلقة A، فارسم الـ FBD مالتها. كل حبل يصير قوة طالعة منها.",
+    "on": [
+     "Which point to choose"
+    ],
+    "shapes": [
+     [
+      "wall",
+      24,
+      40,
+      40
+     ],
+     [
+      "wall",
+      186,
+      40,
+      40
+     ],
+     [
+      "line",
+      "M24 40L100 100L177 40M100 100V136"
+     ],
+     [
+      "dot",
+      100,
+      100,
+      ""
+     ],
+     [
+      "text",
+      122,
+      112,
+      "A"
+     ],
+     [
+      "box",
+      100,
+      156,
+      64,
+      38,
+      "load"
+     ],
+     [
+      "pull",
+      300,
+      100,
+      142,
+      84,
+      "T_B"
+     ],
+     [
+      "pull",
+      300,
+      100,
+      38,
+      84,
+      "T_C"
+     ],
+     [
+      "pull",
+      300,
+      100,
+      -90,
+      62,
+      "W"
+     ],
+     [
+      "dot",
+      300,
+      100,
+      ""
+     ],
+     [
+      "note",
+      100,
+      216,
+      "the picture"
+     ],
+     [
+      "note",
+      300,
+      216,
+      "FBD of ring A"
+     ]
+    ]
+   },
+   {
+    "id": "wt4",
+    "lecture": "4",
+    "height": 190,
+    "title": "Weight on any surface",
+    "ar": "حتى لو السطح مايل، الوزن يبقى لجوه عمودي.",
+    "on": [
+     "Weight of a body"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M30 150H170"
+     ],
+     [
+      "poly",
+      "M70 110H130V150H70Z"
+     ],
+     [
+      "pull",
+      100,
+      130,
+      -90,
+      46,
+      ""
+     ],
+     [
+      "text",
+      128,
+      176,
+      "W"
+     ],
+     [
+      "line",
+      "M220 170H380L220 170L375.4,87.4"
+     ],
+     [
+      "poly",
+      "M281.8,137.1L329.5,111.8L310.7,76.5L263,101.8Z"
+     ],
+     [
+      "pull",
+      296,
+      106,
+      -90,
+      76,
+      ""
+     ],
+     [
+      "text",
+      318,
+      190,
+      "W"
+     ]
+    ]
+   },
+   {
+    "id": "ten",
+    "lecture": "4",
+    "height": 200,
+    "title": "A cable only pulls",
+    "ar": "السهم لازم يطلع من الجسيم على خط الحبل. الحبل ما يدفع.",
+    "on": [
+     "Tension in a cable"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 24H160M100 24V60"
+     ],
+     [
+      "arrow",
+      "M100 132V64"
+     ],
+     [
+      "dot",
+      100,
+      132,
+      ""
+     ],
+     [
+      "text",
+      122,
+      92,
+      "T"
+     ],
+     [
+      "note",
+      100,
+      176,
+      "right: away from it"
+     ],
+     [
+      "line",
+      "M240 24H360M300 24V60"
+     ],
+     [
+      "arrow",
+      "M300 60V126"
+     ],
+     [
+      "dot",
+      300,
+      132,
+      ""
+     ],
+     [
+      "curve",
+      "M282 78L318 112M318 78L282 112"
+     ],
+     [
+      "note",
+      300,
+      176,
+      "wrong: into it"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "pul",
+    "lecture": "4",
+    "height": 200,
+    "title": "Pulley",
+    "ar": "نفس الحبل من الجهتين، فالشد T نفسه بالجهتين.",
+    "on": [
+     "Pulley"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M150 26H250M200 26V52"
+     ],
+     [
+      "circle",
+      200,
+      70,
+      18
+     ],
+     [
+      "arrow",
+      "M218 70V156"
+     ],
+     [
+      "text",
+      236,
+      160,
+      "T"
+     ],
+     [
+      "arrow",
+      "M187.3,57.3L113.8,130.8"
+     ],
+     [
+      "text",
+      98,
+      148,
+      "T"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "smo",
+    "lecture": "4",
+    "height": 210,
+    "title": "Smooth surface",
+    "ar": "القوة N عمودية على السطح. السطح مايل 30 عن الأفق، فالـ N تميل 30 عن العمود.",
+    "on": [
+     "Smooth contact"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M70 176H330M70 176L269.2,61"
+     ],
+     [
+      "angle",
+      70,
+      176,
+      54,
+      0,
+      30,
+      "30°"
+     ],
+     [
+      "circle",
+      182,
+      82,
+      26
+     ],
+     [
+      "pull",
+      182,
+      82,
+      -90,
+      76,
+      ""
+     ],
+     [
+      "text",
+      182,
+      172,
+      "W"
+     ],
+     [
+      "force",
+      195,
+      104.5,
+      120,
+      76,
+      ""
+     ],
+     [
+      "text",
+      250,
+      166,
+      "N"
+     ],
+     [
+      "pull",
+      182,
+      82,
+      70,
+      66,
+      "T"
+     ]
+    ]
+   },
+   {
+    "id": "spr",
+    "title": "Spring",
+    "lecture": "4",
+    "height": 230,
+    "ar": "l₀ الطول الأصلي، وl الطول بعد السحب، والفرق بينهن s هو اللي يدخل بالقانون.",
+    "on": [
+     "Spring"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M130 24H270"
+     ],
+     [
+      "line",
+      "M200 24v12l-12 6l24 12l-24 12l24 12l-24 12l24 12l-24 12l24 12l-24 12l12 6v12"
+     ],
+     [
+      "pull",
+      200,
+      160,
+      -90,
+      48,
+      "F"
+     ],
+     [
+      "line",
+      "M120 24V112M112 112H170M112 160H190M120 112V160M290 24V160M200 160H300"
+     ],
+     [
+      "text",
+      104,
+      72,
+      "l₀"
+     ],
+     [
+      "text",
+      104,
+      141,
+      "s"
+     ],
+     [
+      "text",
+      306,
+      96,
+      "l"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "neg",
+    "lecture": "4",
+    "height": 150,
+    "title": "A negative answer",
+    "ar": "إذا طلعت F سالبة، القوة صحيحة بالمقدار بس اتجاهها عكس اللي رسمته.",
+    "on": [
+     "Steps of equilibrium"
+    ],
+    "shapes": [
+     [
+      "dot",
+      60,
+      60,
+      ""
+     ],
+     [
+      "arrow",
+      "M66 60H156"
+     ],
+     [
+      "text",
+      112,
+      46,
+      "F"
+     ],
+     [
+      "note",
+      106,
+      104,
+      "as you drew it"
+     ],
+     [
+      "text",
+      200,
+      66,
+      "F < 0"
+     ],
+     [
+      "dot",
+      340,
+      60,
+      ""
+     ],
+     [
+      "sum",
+      334,
+      60,
+      246,
+      60
+     ],
+     [
+      "text",
+      292,
+      46,
+      "F"
+     ],
+     [
+      "note",
+      292,
+      104,
+      "the real direction"
+     ]
+    ]
+   }
+  ]
+ },
+ "words": {
+  "note": "الكلمة اللي تحتها خط منقط بالمخطط، دوس عليها ويطلع معناها. وهنا كلهن سوا."
+ },
+ "abbr": {
+  "note": "الرموز اللي تتكرر بالحل.",
+  "find": "ابحث: FBD أو Tension",
+  "groups": [
+   {
+    "h": "Units",
+    "rows": [
+     [
+      "N",
+      "newton"
+     ],
+     [
+      "kN",
+      "kilonewton = 1000 N"
+     ],
+     [
+      "kg",
+      "kilogram"
+     ],
+     [
+      "Mg",
+      "megagram = 1000 kg"
+     ],
+     [
+      "lb",
+      "pound"
+     ],
+     [
+      "kip",
+      "kilo-pound = 1000 lb"
+     ],
+     [
+      "slug",
+      "lb·s²/ft"
+     ],
+     [
+      "ft",
+      "foot = 12 in"
+     ],
+     [
+      "in",
+      "inch"
+     ],
+     [
+      "mi",
+      "mile = 5280 ft"
+     ]
+    ]
+   },
+   {
+    "h": "Symbols",
+    "rows": [
+     [
+      "R, FR",
+      "Resultant force"
+     ],
+     [
+      "Fx, Fy",
+      "Components of F"
+     ],
+     [
+      "i, j",
+      "Unit vectors along x and y"
+     ],
+     [
+      "T",
+      "Tension"
+     ],
+     [
+      "W",
+      "Weight"
+     ],
+     [
+      "N",
+      "Normal force"
+     ],
+     [
+      "k",
+      "Spring stiffness"
+     ],
+     [
+      "s",
+      "Stretch of the spring"
+     ],
+     [
+      "g",
+      "Acceleration due to gravity"
+     ],
+     [
+      "FBD",
+      "Free-body diagram"
+     ],
+     [
+      "SI",
+      "International System of Units"
+     ],
+     [
+      "FPS",
+      "Foot, pound, second system"
+     ]
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "note": "أسئلة الملازم الاختيارية. جاوب بنفسك أول، وبعدها دوس على السؤال حتى يطلع الجواب.",
+  "groups": [
+   {
+    "h": "Lecture 1, reading quiz",
+    "items": [
+     {
+      "q": "The subject of mechanics deals with what happens to a body when ______ is / are applied to it.",
+      "options": [
+       "A) magnetic field",
+       "B) heat",
+       "C) forces",
+       "D) neutrons",
+       "E) lasers"
+      ],
+      "a": "C) forces"
+     }
+    ]
+   },
+   {
+    "h": "Lecture 3, attention quiz",
+    "items": [
+     {
+      "q": "\\(F=80\\ \\text{N}\\) points down and to the right, \\(30^\\circ\\) from the negative y axis. Resolve \\(\\mathbf{F}\\) along the x and y axes and write it in vector form.",
+      "options": [
+       "A) \\(80\\cos30^\\circ\\,\\mathbf{i}-80\\sin30^\\circ\\,\\mathbf{j}\\)",
+       "B) \\(80\\sin30^\\circ\\,\\mathbf{i}+80\\cos30^\\circ\\,\\mathbf{j}\\)",
+       "C) \\(80\\sin30^\\circ\\,\\mathbf{i}-80\\cos30^\\circ\\,\\mathbf{j}\\)",
+       "D) \\(80\\cos30^\\circ\\,\\mathbf{i}+80\\sin30^\\circ\\,\\mathbf{j}\\)"
+      ],
+      "a": "C) \\(80\\sin30^\\circ\\,\\mathbf{i}-80\\cos30^\\circ\\,\\mathbf{j}\\)",
+      "ar": "الزاوية من y، فالـ x تاخذ sin، والقوة تنزل فالـ y سالب."
+     }
+    ]
+   },
+   {
+    "h": "Lecture 4",
+    "items": [
+     {
+      "q": "When a particle is in equilibrium, the sum of forces acting on it equals ______. (Choose the most appropriate answer)",
+      "options": [
+       "A) a constant",
+       "B) a positive number",
+       "C) zero",
+       "D) a negative number",
+       "E) an integer"
+      ],
+      "a": "C) zero"
+     }
+    ]
+   }
+  ]
+ }
+}

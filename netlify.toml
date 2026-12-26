@@ -1,0 +1,17 @@
+# A change to the subjects alone (public/data/*.json) needs no build: the pages read them straight from this repository
+[build]
+  publish = "public"
+  command = "echo ready"
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)public/data/*.json' ':(exclude)README.md'"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    Cache-Control = "no-cache"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://stalwart-cupcake-cbd587.netlify.app; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
