@@ -1,0 +1,5518 @@
+{
+ "id": "physics",
+ "name": "فيزياء أشباه الموصلات",
+ "en": "Physics of Materials and Semiconductors",
+ "also": [
+  "فيزياء",
+  "الفيزياء",
+  "فيزياء المواد",
+  "أشباه الموصلات",
+  "اشباه الموصلات",
+  "semiconductors",
+  "physics"
+ ],
+ "title": "مخططات فيزياء أشباه الموصلات",
+ "neat": true,
+ "note": "من ملازم م. مهند غازي، المحاضرات 1 إلى 4. **الأصفر** هو القوانين، والرسم يم كل موضوع. حل المثال بنفسك أول، وبعدها طلع الخطوات وحدة وحدة. الاختيار من تقديري، مو من الأستاذ.",
+ "parts": [
+  {
+   "id": "a",
+   "lectures": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "id": "1",
+   "n": "1",
+   "title": "Atomic structure and models",
+   "ar": "تركيب الذرة ونماذجها",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "صور العلماء، وتفاصيل صورة سلاسل الطيف (Lyman وBalmer وPaschen)، لأن الملزمة ما شرحتها.",
+   "words": [
+    [
+     "nucleus",
+     "النواة، مركز الذرة"
+    ],
+    [
+     "orbit",
+     "مدار"
+    ],
+    [
+     "orbiting",
+     "يدور حول"
+    ],
+    [
+     "neutral",
+     "متعادل كهربائياً"
+    ],
+    [
+     "ion",
+     "ذرة مشحونة، مو متعادلة"
+    ],
+    [
+     "isotopes",
+     "النظائر"
+    ],
+    [
+     "radiates",
+     "يشع"
+    ],
+    [
+     "absorbing",
+     "يمتص"
+    ],
+    [
+     "emits",
+     "يبعث"
+    ],
+    [
+     "blackbody",
+     "جسم أسود يمتص كل الإشعاع"
+    ],
+    [
+     "frequency",
+     "التردد"
+    ],
+    [
+     "excited",
+     "متهيج، بمستوى طاقة أعلى"
+    ],
+    [
+     "photon",
+     "الفوتون، كمية طاقة ضوئية"
+    ]
+   ],
+   "hw": [],
+   "branches": [
+    {
+     "h": "Inside the atom",
+     "items": [
+      {
+       "n": "Parts of the atom",
+       "en": "A central nucleus of protons and neutrons, surrounded by electrons",
+       "ar": "الذرة: نواة بالوسط بيها بروتونات ونيوترونات، وحولها إلكترونات. القوة الكهرومغناطيسية هي اللي تربط الإلكترونات بالنواة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Charges",
+       "en": "Proton (+), neutron (neutral), electron (−). So the nucleus is positive",
+       "ar": "البروتون موجب، النيوترون متعادل، والإلكترون سالب. لأن النواة بيها بروتونات موجبة ونيوترونات متعادلة، فالنواة كلها موجبة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Neutral atom or ion",
+       "en": "Equal protons and electrons: neutral atom. Otherwise it is an ion",
+       "ar": "إذا عدد البروتونات يساوي عدد الإلكترونات فالذرة متعادلة. إذا ما تساوى تصير مشحونة، واسمها ion.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Where the mass is",
+       "en": "Over 99% of the mass is in the nucleus",
+       "ar": "أكثر من 99% من كتلة الذرة بالنواة، وكتلة البروتون تقريباً تساوي كتلة النيوترون.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Masses and charge",
+       "en": "\\(m_p=1.67\\times10^{-27}\\ \\text{kg}\\approx m_n\\), \\(m_e=9.1\\times10^{-31}\\ \\text{kg}\\), \\(e=1.6\\times10^{-19}\\ \\text{C}\\)",
+       "ar": "كتلة البروتون، وكتلة الإلكترون، وشحنة الإلكترون. هاي تحتاجها بالمسائل، فخليها ببالك.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "What each number decides",
+       "en": "Protons: magnetic properties. Electrons: chemical properties. Neutrons: the isotope",
+       "ar": "حسب الملزمة: عدد البروتونات يحدد الخواص المغناطيسية، وعدد الإلكترونات يحدد الخواص الكيميائية، وعدد النيوترونات يحدد النظير.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Mass number and atomic number",
+     "items": [
+      {
+       "n": "Mass number A",
+       "en": "\\(\\ou{A}=\\gv{\\text{protons}}+\\gv{\\text{neutrons}}\\)",
+       "ar": "العدد الكتلي A: مجموع البروتونات والنيوترونات. تقريباً يساوي الوزن الذري.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Atomic number Z",
+       "en": "\\(\\ou{Z}=\\gv{\\text{protons}}\\)",
+       "ar": "العدد الذري Z: عدد البروتونات. يساوي عدد الإلكترونات بس إذا الذرة متعادلة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Number of neutrons",
+       "en": "\\(\\ou{\\text{neutrons}}=\\gv{A}-\\gv{Z}\\)",
+       "ar": "حتى تطلع عدد النيوترونات: العدد الكتلي ناقص العدد الذري.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Reading the symbol",
+       "en": "In the isotope symbol, A is on top and Z is at the bottom",
+       "ar": "برمز العنصر: الرقم الفوگ هو A، والرقم الجوه هو Z.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Isotopes",
+       "en": "Same protons, different number of neutrons. Example: carbon-12, carbon-13 and carbon-14",
+       "ar": "النظائر: نفس العنصر ونفس عدد البروتونات، بس عدد النيوترونات يختلف. الكاربون عنده 6 بروتونات، والنيوترونات 6 أو 7 أو 8.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "The first models",
+     "items": [
+      {
+       "n": "Thomson",
+       "en": "Electrons in a cloud of positive charge that balances them",
+       "ar": "تومسون: الذرة عبارة عن غيمة شحنة موجبة، والإلكترونات السالبة موزعة جواها حتى تتعادل. هو أول من اقترح الإلكترون.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Rutherford",
+       "en": "A central charge surrounded by orbiting electrons",
+       "ar": "رذرفورد: شحنة بالمركز، والإلكترونات تدور حولها. قوة جذب النواة تتوازن ويا القوة الطاردة من حركة الإلكترون.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Problem with Rutherford",
+       "en": "An accelerating electron radiates energy, so it would lose energy and strike the nucleus",
+       "ar": "المشكلة: الإلكترون المتسارع يشع طاقة باستمرار، فيخسر طاقته ويقترب لحد ما يصدم النواة، وهيج الذرة ما تبقى مستقرة.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Bohr",
+       "en": "Electrons move in orbits of fixed size and energy. Smaller orbit means lower energy",
+       "ar": "بور حل المشكلة: الإلكترون يدور بمدارات ثابتة الحجم والطاقة. كل ما صغر المدار قلت طاقته.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Jumping between orbits",
+       "en": "To a larger orbit it absorbs a photon. To a closer orbit it emits a photon",
+       "ar": "إذا قفز الإلكترون لمدار أكبر لازم يمتص فوتون. وإذا نزل لمدار أقرب للنواة يبعث فوتون. طاقة الفوتون تساوي الفرق بين طاقة المدارين.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Bohr’s energy equation",
+     "d": "One electron moves in a circle of radius r",
+     "dAr": "إلكترون واحد يدور بدائرة نصف قطرها r حول النواة.",
+     "items": [
+      {
+       "n": "What Z means here",
+       "en": "In these equations \\(Z=\\dfrac{1}{4\\pi\\varepsilon_0}\\), \\(\\varepsilon_0=8.85\\times10^{-12}\\ \\text{F/m}\\)",
+       "ar": "انتبه: الملزمة تستعمل نفس الحرف Z لشيئين. بأول المحاضرة هو العدد الذري، وهنا بالمعادلات هو الثابت 1 على 4πε₀.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Two equal forces",
+       "en": "\\(\\dfrac{\\gv{m}\\gv{v}^2}{\\gv{r}}=\\dfrac{Z\\gv{e}^2}{\\gv{r}^2}\\)",
+       "ar": "القوة الطاردة لبره تساوي قوة الجذب الكهرومغناطيسية لجوه. هاي معادلة 1، ومنها يبدي كل الاشتقاق.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Speed of the electron",
+       "en": "\\(\\ou{v}=\\sqrt{\\dfrac{Z\\gv{e}^2}{\\gv{r}\\gv{m}}}\\)",
+       "ar": "من معادلة 1 تطلع سرعة الإلكترون. نرجع نستعملها بالمحاضرة الثانية.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Kinetic and potential energy",
+       "en": "\\(K=\\tfrac12 mv^2\\), \\(U=-\\dfrac{Ze^2}{r}\\)",
+       "ar": "الطاقة الحركية K من حركة الإلكترون، وطاقة الوضع U من الجذب. السالب معناه القوة باتجاه النواة.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Steps of the derivation",
+       "en": "1) Start with \\(E=K+U=\\tfrac12mv^2-\\dfrac{Ze^2}{r}\\) 2) From equation 1, \\(mv^2=\\dfrac{Ze^2}{r}\\) 3) Substitute: \\(E=\\tfrac12\\dfrac{Ze^2}{r}-\\dfrac{Ze^2}{r}\\) 4) Result: \\(E=-\\dfrac{Ze^2}{2r}\\)",
+       "ar": "1) الطاقة الكلية تساوي الحركية زائد الوضع 2) من معادلة 1 عندنا قيمة mv² 3) عوضها بمكان mv² 4) نص ناقص واحد يطلع سالب نص",
+       "key": 1,
+       "kind": "steps"
+      },
+      {
+       "n": "Total energy",
+       "en": "\\(\\ou{E}=-\\dfrac{Z\\gv{e}^2}{2\\gv{r}}\\)",
+       "ar": "الطاقة الكلية للإلكترون. سالبة، ومعناها الإلكترون مربوط بالنواة.",
+       "key": 1,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Planck",
+     "items": [
+      {
+       "n": "Blackbody",
+       "en": "It absorbs all the radiation falling on it, and can emit all radiation when heated",
+       "ar": "الجسم الأسود يمتص كل الإشعاع اللي يوصله، ومن يسخن يشع. الفيزياء القديمة توقعت طاقته تصير لا نهائية، وهذا ما صار.",
+       "key": 0,
+       "kind": ""
+      },
+      {
+       "n": "Quantum idea",
+       "en": "Energy has specific values only, and rises by small jumps. A quantum is the smallest bit of radiation",
+       "ar": "فكرة بلانك: الطاقة ما تاخذ أي قيمة، بس قيم محددة وتزيد بقفزات صغيرة. الـ quantum هو أصغر كمية إشعاع ممكن تنبعث.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Planck’s equation",
+       "en": "\\(\\ou{E}=h\\,\\gv{f}\\), \\(h=6.62607\\times10^{-34}\\ \\text{J}\\cdot\\text{s}\\)",
+       "ar": "الطاقة تساوي ثابت بلانك ضرب التردد. إذا زاد التردد زادت الطاقة.",
+       "key": 1,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Definitions",
+     "items": [
+      {
+       "n": "Ground state",
+       "en": "The electron is in its initial orbit",
+       "ar": "الإلكترون بمداره الأصلي، بأقل طاقة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Excited state",
+       "en": "The electron moved to a higher level by absorbing a photon",
+       "ar": "الإلكترون صعد لمستوى طاقة أعلى لأنه امتص فوتون.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Emission energy",
+       "en": "The energy the electron emits when it returns from the excited state",
+       "ar": "الطاقة اللي يبعثها الإلكترون من يرجع من المستوى المتهيج.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Photon",
+       "en": "A mass of energy associated with light. Its energy is proportional to its frequency",
+       "ar": "الفوتون: كمية من الطاقة مرتبطة بالضوء، وطاقته تتناسب ويا التردد.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Number of neutrons",
+     "ar": "عدد النيوترونات",
+     "t": "\\ou{\\text{neutrons}}=\\gv{A}-\\gv{Z}",
+     "w": "When you have the isotope symbol",
+     "wAr": "من ينطيك رمز العنصر وعليه A وZ.",
+     "fig": "sym",
+     "ex": 1
+    },
+    {
+     "n": "Balance of forces (Bohr)",
+     "ar": "توازن القوتين",
+     "t": "\\frac{\\gv{m}\\gv{v}^2}{\\gv{r}}=\\frac{Z\\gv{e}^2}{\\gv{r}^2}",
+     "w": "To start the derivation, or to find v",
+     "wAr": "بداية الاشتقاق، أو من تريد السرعة v.",
+     "fig": "bf",
+     "also": [
+      "\\ou{v}=\\sqrt{\\frac{Z\\gv{e}^2}{\\gv{r}\\gv{m}}}"
+     ]
+    },
+    {
+     "n": "Total energy of the electron",
+     "ar": "الطاقة الكلية للإلكترون",
+     "t": "\\ou{E}=-\\frac{Z\\gv{e}^2}{2\\gv{r}}",
+     "w": "When the radius of the orbit is known",
+     "wAr": "من تعرف نصف قطر المدار.",
+     "fig": "enr",
+     "also": [
+      "Z=\\frac{1}{4\\pi\\varepsilon_0}"
+     ]
+    },
+    {
+     "n": "Planck’s equation",
+     "ar": "معادلة بلانك",
+     "t": "\\ou{E}=h\\,\\gv{f}",
+     "w": "Energy of a photon from its frequency",
+     "wAr": "طاقة الفوتون من تعرف التردد.",
+     "fig": "jmp",
+     "also": [
+      "h=6.62607\\times10^{-34}\\ \\text{J}\\cdot\\text{s}"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "use": "رمز العنصر",
+     "q": "Determine the number of protons, electrons, neutrons, the atomic number and the atomic weight of argon, \\({}^{40}_{18}\\text{Ar}\\), assuming it is neutral.",
+     "ar": "جد عدد البروتونات والإلكترونات والنيوترونات، والعدد الذري والوزن الذري للأركون، إذا الذرة متعادلة.",
+     "steps": [
+      {
+       "t": "\\(Z=18\\), so protons \\(=18\\)",
+       "ar": "الرقم الجوه هو العدد الذري، وهو نفسه عدد البروتونات."
+      },
+      {
+       "t": "electrons \\(=18\\)",
+       "ar": "لأن الذرة متعادلة، فالإلكترونات بعدد البروتونات."
+      },
+      {
+       "t": "neutrons \\(=A-Z=40-18=22\\)",
+       "ar": "العدد الكتلي ناقص العدد الذري."
+      },
+      {
+       "t": "atomic weight \\(=A=40\\)",
+       "ar": "الوزن الذري تقريباً هو العدد الكتلي."
+      }
+     ],
+     "answer": "18 protons, 18 electrons, 22 neutrons, \\(Z=18\\), \\(A=40\\)"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "title": "De Broglie, energy bands and Fermi level",
+   "ar": "دي برولي، حزم الطاقة، ومستوى فيرمي",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "أسماء العلماء والصور. معادلات rₙ وEₙ افهم منين تجي، والاشتقاق الكامل بقسم الواجب.",
+   "words": [
+    [
+     "particles",
+     "جسيمات"
+    ],
+    [
+     "wavelength",
+     "الطول الموجي"
+    ],
+    [
+     "circumference",
+     "محيط الدائرة"
+    ],
+    [
+     "transition",
+     "انتقال من مستوى لمستوى"
+    ],
+    [
+     "band",
+     "حزمة، مجموعة مستويات طاقة"
+    ],
+    [
+     "valence",
+     "التكافؤ، آخر مدار بالذرة"
+    ],
+    [
+     "conduction",
+     "التوصيل"
+    ],
+    [
+     "forbidden",
+     "ممنوع"
+    ],
+    [
+     "gap",
+     "فجوة"
+    ],
+    [
+     "insulator",
+     "عازل"
+    ],
+    [
+     "conductor",
+     "موصل"
+    ],
+    [
+     "overlap",
+     "متداخلة"
+    ],
+    [
+     "probability",
+     "احتمالية"
+    ],
+    [
+     "doping",
+     "التطعيم، إضافة شوائب"
+    ],
+    [
+     "impurity",
+     "شائبة، ذرة غريبة"
+    ],
+    [
+     "intrinsic",
+     "نقي، بدون شوائب"
+    ],
+    [
+     "covalent",
+     "تساهمية، تشارك بالإلكترونات"
+    ],
+    [
+     "hole",
+     "فجوة، مكان إلكترون فارغ"
+    ]
+   ],
+   "hw": [
+    {
+     "t": "Try to derive by yourself (page 3)",
+     "q": "From \\(n\\left(\\dfrac{h}{e}\\right)\\sqrt{\\dfrac{r_n}{Zm}}=2\\pi r_n\\), derive \\(r_n=\\varepsilon_0\\dfrac{n^2h^2}{\\pi m_ee^2}\\).",
+     "ar": "اشتق معادلة نصف القطر. تلميح: ربع الطرفين، وعوض Z بـ 1 على 4πε₀."
+    },
+    {
+     "t": "Try to derive by yourself (page 3)",
+     "q": "From \\(E_n=-\\dfrac{Ze^2}{2r_n}\\) and the equation of \\(r_n\\), derive \\(E_n=-\\dfrac{1}{\\varepsilon_0^2}\\dfrac{m_ee^4}{8n^2h^2}\\).",
+     "ar": "اشتق معادلة الطاقة. تلميح: عوض rₙ من السؤال الأول."
+    }
+   ],
+   "branches": [
+    {
+     "h": "De Broglie: particles act like waves",
+     "items": [
+      {
+       "n": "The idea",
+       "en": "Things believed to be particles, such as electrons, sometimes act like waves",
+       "ar": "فكرته: الأشياء اللي نعتبرها جسيمات، مثل الإلكترون، أحياناً تتصرف مثل الموجة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Steps to his equation",
+       "en": "1) Particle: \\(E=mc^2\\) 2) Wave: \\(E=hf\\) 3) Make them equal: \\(mc^2=hf\\) 4) Real particles move at v, not c: \\(mv^2=hf\\) 5) Put \\(f=v/\\lambda\\): \\(mv^2=\\dfrac{hv}{\\lambda}\\) 6) Cancel v: \\(\\lambda=\\dfrac{h}{mv}\\)",
+       "ar": "1) معادلة أينشتاين للجسيم 2) معادلة بلانك للموجة 3) الطاقتين متساويات 4) الجسيم الحقيقي ما يمشي بسرعة الضوء، فنخلي v بدل c 5) عوض التردد 6) اختصر v من الطرفين",
+       "key": 1,
+       "kind": "steps"
+      },
+      {
+       "n": "De Broglie wavelength",
+       "en": "\\(\\ou{\\lambda}=\\dfrac{h}{\\gv{m}\\,\\gv{v}}\\)",
+       "ar": "الطول الموجي للجسيم: ثابت بلانك على الكتلة ضرب السرعة. إذا زادت السرعة قل الطول الموجي.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "From the radius",
+       "en": "\\(\\ou{\\lambda}=\\left(\\dfrac{h}{e}\\right)\\sqrt{\\dfrac{\\gv{r}}{Zm}}\\)",
+       "ar": "إذا ما تعرف السرعة وتعرف نصف قطر المدار، استعمل هاي. جايه من تعويض سرعة بور من المحاضرة الأولى. Z هنا هم هو 1 على 4πε₀.",
+       "key": 1,
+       "kind": "law",
+       "ex": 2
+      },
+      {
+       "n": "Waves fit the orbit",
+       "en": "\\(\\gv{n}\\,\\lambda=2\\pi\\,\\ou{r_n}\\)",
+       "ar": "محيط المدار يساوي عدد صحيح من الأطوال الموجية. المدار الأول بيه موجة وحدة، والثاني موجتين، وهيج.",
+       "key": 1,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Radius and energy of orbit n",
+     "items": [
+      {
+       "n": "Radius of orbit n",
+       "en": "\\(\\ou{r_n}=\\varepsilon_0\\dfrac{\\gv{n}^2h^2}{\\pi m_e e^2}\\)",
+       "ar": "نصف قطر المدار رقم n. يكبر ويا مربع n.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Energy of orbit n",
+       "en": "\\(\\ou{E_n}=-\\dfrac{1}{\\varepsilon_0^2}\\,\\dfrac{m_e e^4}{8\\gv{n}^2h^2}\\)",
+       "ar": "طاقة المدار رقم n. كل ما كبر n تقرب الطاقة من الصفر.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Electron transition",
+       "en": "\\(\\Delta E=hf=E_i-E_f\\)",
+       "ar": "من ينزل الإلكترون من مستوى i (البداية) لمستوى f (النهاية)، يطلع فوتون طاقته تساوي الفرق.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Rydberg equation",
+       "en": "\\(\\dfrac{1}{\\ou{\\lambda}}=R\\left[\\dfrac{1}{\\gv{n_f}^2}-\\dfrac{1}{\\gv{n_i}^2}\\right]\\), \\(R=1.094779\\times10^{7}\\ \\text{m}^{-1}\\)",
+       "ar": "تطلع الطول الموجي للفوتون من أرقام المدارات. R ثابت ريدبيرغ.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "c, not v",
+       "en": "For a photon, \\(f=c/\\lambda\\)",
+       "ar": "الفوتون يمشي بسرعة الضوء، فنستعمل c هنا، مو v مثل ما سوينا ويا الإلكترون.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Energy bands",
+     "items": [
+      {
+       "n": "Valence band",
+       "en": "Where electrons are normally present at absolute zero. They are bound to atoms",
+       "ar": "حزمة التكافؤ: بيها الإلكترونات بالوضع الطبيعي وهي مربوطة بالذرات.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Conduction band",
+       "en": "Electrons here are free to move within the lattice",
+       "ar": "حزمة التوصيل: الإلكترونات هنا حرة وتتحرك، فهي اللي تنقل التيار.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Forbidden gap",
+       "en": "No electrons are allowed between the two bands. Its width depends on the material and the temperature",
+       "ar": "بين الحزمتين فجوة ممنوعة، ما يوجد بيها إلكترون. عرضها Eg يعتمد على المادة والحرارة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "How an electron jumps",
+       "en": "With enough energy, it jumps from the valence band to the conduction band",
+       "ar": "إذا كسب الإلكترون طاقة كافية يعبر الفجوة ويصير حر.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Three types of materials",
+     "d": "The size of the gap decides the type",
+     "dAr": "عرض الفجوة هو اللي يحدد نوع المادة.",
+     "items": [
+      {
+       "n": "Insulator",
+       "en": "Very wide gap (\\(E_g>5\\ \\text{eV}\\)), full valence band, empty conduction band",
+       "ar": "العازل: الفجوة كلش عريضة، فما يكدر إلكترون يعبرها. ما يوصل كهرباء.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Semiconductor",
+       "en": "Narrow gap: \\(1.1\\ \\text{eV}\\) for Si and \\(0.67\\ \\text{eV}\\) for Ge",
+       "ar": "شبه الموصل: الفجوة ضيقة. بدرجة الصفر المطلق حزمة التوصيل فارغة، ومن ترتفع الحرارة تعبر إلكترونات.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Conductor",
+       "en": "No gap: the two bands overlap, with plenty of free electrons",
+       "ar": "الموصل: ماكو فجوة، الحزمتين متداخلات، والإلكترونات الحرة هواي.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Fermi level",
+     "items": [
+      {
+       "n": "Fermi-Dirac function",
+       "en": "\\(\\ou{f(E)}=\\dfrac{1}{1+e^{(\\gv{E}-\\gv{E_F})/k\\gv{T}}}\\)",
+       "ar": "تنطيك احتمالية وجود إلكترون بمستوى الطاقة E بدرجة حرارة T. الناتج رقم بين 0 و1.",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      },
+      {
+       "n": "Symbols and units",
+       "en": "T in kelvin, \\(k=1.38\\times10^{-23}\\ \\text{J/K}\\), \\(1\\ \\text{eV}=1.6\\times10^{-19}\\ \\text{J}\\)",
+       "ar": "إذا الطاقة بالـ eV، حولها لجول أول، لأن k بالجول.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Above or below",
+       "en": "Above \\(E_F\\): \\(E-E_F\\) is positive. Below \\(E_F\\): it is negative",
+       "ar": "فوگ فيرمي الفرق موجب والاحتمالية أقل من النص. جوه فيرمي الفرق سالب والاحتمالية أكبر من النص.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Not having an electron",
+       "en": "\\(1-f(E)\\)",
+       "ar": "إذا السؤال يكول احتمالية عدم وجود إلكترون، هاي 1 ناقص f(E). اقرا السؤال زين.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 4
+      },
+      {
+       "n": "Steps to find T or E",
+       "en": "1) Write \\(f(E)\\) as a decimal 2) Find \\(E-E_F\\) with its sign, in joules 3) Turn the equation over: \\(\\dfrac{1}{f}-1=e^{(E-E_F)/kT}\\) 4) Take ln of both sides 5) Solve for the unknown",
+       "ar": "1) اكتب الاحتمالية كرقم عشري، مثل 1% يعني 0.01 2) جد الفرق بإشارته وبالجول 3) اقلب المعادلة حتى تبقى e وحدها 4) خذ ln للطرفين 5) طلع المجهول",
+       "key": 1,
+       "kind": "steps",
+       "ex": 4
+      },
+      {
+       "n": "Effect of temperature",
+       "en": "As temperature increases, electrons are more likely to be in higher energy states",
+       "ar": "من ترتفع الحرارة يزيد احتمال وجود الإلكترونات بالمستويات العالية.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Semiconductors and doping",
+     "items": [
+      {
+       "n": "Four outer electrons",
+       "en": "Silicon has 4 valence electrons. Atoms share them in covalent bonds",
+       "ar": "السليكون عنده 4 إلكترونات بآخر مدار، وكل ذرة تتشارك بيها ويا جاراتها بروابط تساهمية.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Intrinsic",
+       "en": "Pure semiconductor: all electrons are bound, so it acts as an insulator",
+       "ar": "النقي (intrinsic): كل الإلكترونات مربوطة، فيتصرف مثل العازل.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Doping",
+       "en": "Adding impurity atoms to make it conduct",
+       "ar": "التطعيم: نضيف ذرات غريبة حتى يوصل كهرباء.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Donor",
+       "en": "5 outer electrons, such as arsenic: four bond and one is left free",
+       "ar": "المانح (Donor): عنده 5 إلكترونات. أربعة ترتبط، والخامس يبقى حر وينقل التيار. مثل الزرنيخ.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Acceptor",
+       "en": "3 outer electrons: it accepts an electron from the silicon",
+       "ar": "المستقبل (Acceptor): عنده 3 إلكترونات، فياخذ إلكترون من السليكون.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Holes",
+       "en": "When an electron leaves the valence band, a hole is left behind",
+       "ar": "من يطلع إلكترون من حزمة التكافؤ، يبقى مكانه فارغ واسمه hole.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Two currents",
+       "en": "Electron current and hole current. They flow in opposite directions",
+       "ar": "تيار شبه الموصل بيه جزئين: تيار الإلكترونات وتيار الفجوات، واتجاههن متعاكس.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "De Broglie wavelength",
+     "ar": "طول موجة دي برولي",
+     "t": "\\ou{\\lambda}=\\frac{h}{\\gv{m}\\,\\gv{v}}",
+     "w": "When the speed of the particle is given",
+     "wAr": "من ينطيك سرعة الجسيم.",
+     "fig": "wv",
+     "ex": 1
+    },
+    {
+     "n": "Wavelength from the radius",
+     "ar": "الطول الموجي من نصف القطر",
+     "t": "\\ou{\\lambda}=\\left(\\frac{h}{e}\\right)\\sqrt{\\frac{\\gv{r}}{Zm}}",
+     "w": "When the radius of the orbit is given",
+     "wAr": "من ينطيك نصف قطر المدار بدل السرعة.",
+     "fig": "fit",
+     "ex": 2,
+     "also": [
+      "\\gv{n}\\lambda=2\\pi r_n"
+     ]
+    },
+    {
+     "n": "Rydberg equation",
+     "ar": "معادلة ريدبيرغ",
+     "t": "\\frac{1}{\\ou{\\lambda}}=R\\left[\\frac{1}{\\gv{n_f}^2}-\\frac{1}{\\gv{n_i}^2}\\right]",
+     "w": "Wavelength of the photon from the two orbit numbers",
+     "wAr": "من تعرف رقم مدار البداية ورقم مدار النهاية.",
+     "fig": "trn",
+     "also": [
+      "R=1.094779\\times10^{7}\\ \\text{m}^{-1}"
+     ]
+    },
+    {
+     "n": "Fermi-Dirac function",
+     "ar": "دالة فيرمي ديراك",
+     "t": "\\ou{f(E)}=\\frac{1}{1+e^{(\\gv{E}-\\gv{E_F})/k\\gv{T}}}",
+     "w": "Probability of finding an electron at level E",
+     "wAr": "احتمالية وجود إلكترون بمستوى معين.",
+     "fig": "fd",
+     "ex": 3,
+     "also": [
+      "k=1.38\\times10^{-23}\\ \\text{J/K}"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "use": "دي برولي",
+     "q": "What is the wavelength of an electron moving at \\(5.31\\times10^{6}\\ \\text{m/s}\\)? Given \\(m_e=9.11\\times10^{-31}\\ \\text{kg}\\) and \\(h=6.626\\times10^{-34}\\ \\text{J}\\cdot\\text{s}\\).",
+     "ar": "جد الطول الموجي لإلكترون سرعته معلومة.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\lambda=\\frac{h}{mv}\\)",
+       "ar": "السرعة معلومة، فنستعمل معادلة دي برولي مباشرة."
+      },
+      {
+       "t": "\\(\\displaystyle \\lambda=\\frac{6.626\\times10^{-34}}{(9.11\\times10^{-31})(5.31\\times10^{6})}\\)",
+       "ar": "عوض الأرقام."
+      },
+      {
+       "t": "\\(\\displaystyle \\lambda=\\frac{6.626\\times10^{-34}}{4.8374\\times10^{-24}}=1.3697\\times10^{-10}\\ \\text{m}\\)",
+       "ar": "احسب المقام أول، وبعدها اقسم."
+      }
+     ],
+     "answer": "\\(\\lambda=1.3697\\times10^{-10}\\ \\text{m}\\)"
+    },
+    {
+     "use": "الطول الموجي من r",
+     "q": "The radius of the hydrogen atom is \\(r=5.3\\times10^{-11}\\ \\text{m}\\). Find the De Broglie wavelength of its electron and compare it with the circumference of the orbit.",
+     "ar": "نصف قطر ذرة الهيدروجين معلوم. جد الطول الموجي وقارنه ويا محيط المدار.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle Z=\\frac{1}{4\\pi(8.85\\times10^{-12})}=8.9918\\times10^{9}\\)",
+       "ar": "أول شي الثابت Z. الملزمة كاتبة 8.987 بسطر التعويض، بس جوابها محسوب بـ 8.9918."
+      },
+      {
+       "t": "\\(\\displaystyle \\begin{aligned}\\lambda&=\\frac{6.62607\\times10^{-34}}{1.6\\times10^{-19}}\\\\&\\times\\sqrt{\\frac{5.3\\times10^{-11}}{8.1825\\times10^{-21}}}\\\\&=3.33295\\times10^{-10}\\ \\text{m}\\end{aligned}\\)",
+       "ar": "السرعة مو معلومة، فنستعمل صيغة r. اللي جوه الجذر هو Zm: 8.9918 × 10⁹ ضرب كتلة الإلكترون."
+      },
+      {
+       "t": "\\(\\displaystyle 2\\pi r=2\\pi(5.3\\times10^{-11})=3.33\\times10^{-10}\\ \\text{m}\\)",
+       "ar": "هذا محيط المدار."
+      },
+      {
+       "t": "\\(\\lambda\\approx2\\pi r\\)",
+       "ar": "تقريباً متساويات، يعني المدار الأول يسع موجة وحدة بالضبط."
+      }
+     ],
+     "answer": "\\(\\lambda=3.33295\\times10^{-10}\\ \\text{m}\\approx2\\pi r\\)"
+    },
+    {
+     "use": "فيرمي: الاحتمالية",
+     "q": "Determine the probability of having an electron in an energy level \\(3kT\\) above the Fermi level.",
+     "ar": "جد احتمالية وجود إلكترون بمستوى أعلى من فيرمي بمقدار 3kT.",
+     "steps": [
+      {
+       "t": "\\(E-E_F=3kT\\)",
+       "ar": "فوگ فيرمي، فالفرق موجب."
+      },
+      {
+       "t": "\\(\\displaystyle f(E)=\\frac{1}{1+e^{3kT/kT}}=\\frac{1}{1+e^{3}}\\)",
+       "ar": "kT تنشطب، فما نحتاج درجة الحرارة."
+      },
+      {
+       "t": "\\(f(E)=0.0474258\\)",
+       "ar": "احسب e أس 3، زيد واحد، واقلب."
+      }
+     ],
+     "answer": "\\(f(E)=4.74258\\,\\%\\)"
+    },
+    {
+     "use": "فيرمي: درجة الحرارة",
+     "q": "Calculate the temperature at which there is a \\(1\\%\\) probability of not having an electron in an energy level \\(0.3\\ \\text{eV}\\) below the Fermi level.",
+     "ar": "جد درجة الحرارة اللي بيها احتمالية عدم وجود إلكترون 1%، بمستوى جوه فيرمي بـ 0.3 eV.",
+     "fig": {
+      "title": "E below the Fermi level",
+      "height": 120,
+      "shapes": [
+       [
+        "dash",
+        "M90 34H310"
+       ],
+       [
+        "dash",
+        "M90 88H310"
+       ],
+       [
+        "both",
+        "M200 38V84"
+       ],
+       [
+        "text",
+        66,
+        39,
+        "E_F"
+       ],
+       [
+        "text",
+        66,
+        93,
+        "E"
+       ],
+       [
+        "text",
+        240,
+        66,
+        "0.3 eV"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(1-f(E)=0.01\\ \\Rightarrow\\ f(E)=0.99\\)",
+       "ar": "السؤال عن عدم وجود إلكترون، فنطرح من واحد."
+      },
+      {
+       "t": "\\(E-E_F=-0.3(1.6\\times10^{-19})=-0.48\\times10^{-19}\\ \\text{J}\\)",
+       "ar": "المستوى جوه فيرمي فالفرق سالب، وحولناه لجول."
+      },
+      {
+       "t": "\\(\\displaystyle 0.99=\\frac{1}{1+e^{-0.48\\times10^{-19}/(1.38\\times10^{-23}\\,T)}}=\\frac{1}{1+e^{-3478.26/T}}\\)",
+       "ar": "عوض بالدالة."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{1}{0.99}-1=0.0101=e^{-3478.26/T}\\)",
+       "ar": "اقلب الطرفين واطرح واحد."
+      },
+      {
+       "t": "\\(\\displaystyle \\ln(0.0101)=-4.59511=\\frac{-3478.26}{T}\\)",
+       "ar": "خذ ln حتى تنزل الأس."
+      },
+      {
+       "t": "\\(T=756.948\\ \\text{K}\\)",
+       "ar": "اقسم وتطلع الحرارة بالكلفن."
+      }
+     ],
+     "answer": "\\(T=756.948\\ \\text{K}\\)"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "title": "The P-N junction",
+   "ar": "وصلة P-N",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "رقم الصفحات والرسوم المكررة للوصلة. مقاومة نقطة A وB مثال قراءة من الرسم، مو قانون جديد.",
+   "words": [
+    [
+     "junction",
+     "الوصلة، الحد بين المنطقتين"
+    ],
+    [
+     "depletion",
+     "استنزاف، فراغ من الشحنات الحرة"
+    ],
+    [
+     "barrier",
+     "حاجز"
+    ],
+    [
+     "diffusion",
+     "انتشار من التركيز العالي للقليل"
+    ],
+    [
+     "drift",
+     "انجراف بسبب المجال الكهربائي"
+    ],
+    [
+     "carriers",
+     "حاملات الشحنة: إلكترونات وفجوات"
+    ],
+    [
+     "minority",
+     "الأقلية"
+    ],
+    [
+     "immobile",
+     "ثابتة، ما تتحرك"
+    ],
+    [
+     "recombine",
+     "يتحد الإلكترون ويا الفجوة"
+    ],
+    [
+     "bias",
+     "الانحياز، طريقة ربط البطارية"
+    ],
+    [
+     "threshold",
+     "العتبة، بداية مرور التيار"
+    ],
+    [
+     "leakage",
+     "تسرب"
+    ],
+    [
+     "saturation",
+     "إشباع، ما يزيد بعد"
+    ],
+    [
+     "breakdown",
+     "انهيار"
+    ]
+   ],
+   "hw": [],
+   "branches": [
+    {
+     "h": "What the junction is",
+     "items": [
+      {
+       "n": "P-N junction",
+       "en": "One piece of semiconductor: half doped P-type, half doped N-type",
+       "ar": "قطعة شبه موصل وحدة: نص مطعم P (بيه فجوات هواي)، ونص مطعم N (بيه إلكترونات هواي). الحد بينهن اسمه junction.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Three things happen",
+       "en": "1) A thin depletion layer forms on both sides 2) A barrier potential develops across the junction 3) The depletion layer gives a junction capacitance",
+       "ar": "1) تتكون طبقة استنزاف رقيقة على الجهتين 2) يتكون جهد حاجز على الوصلة 3) تظهر سعة للوصلة بسبب طبقة الاستنزاف",
+       "key": 1,
+       "kind": "steps"
+      }
+     ]
+    },
+    {
+     "h": "How the depletion layer forms",
+     "items": [
+      {
+       "n": "Diffusion",
+       "en": "Holes diffuse from P to N, and electrons from N to P, because the concentrations differ",
+       "ar": "الانتشار: الفجوات تعبر من P إلى N، والإلكترونات من N إلى P، لأن كل وحدة تروح من التركيز العالي للقليل.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Fixed ions",
+       "en": "They leave negative ions on the P side and positive ions on the N side",
+       "ar": "وراهن تبقى أيونات ثابتة: سالبة بجهة P وموجبة بجهة N. هاي مثبتة بالبلورة وما تتحرك.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Depletion layer",
+       "en": "A layer with no mobile carriers, only immobile ions",
+       "ar": "طبقة الاستنزاف: ما بيها شحنات حرة، بس أيونات ثابتة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Why it stops",
+       "en": "The ions set up a field. Its drift current is equal and opposite to the diffusion current",
+       "ar": "الأيونات تسوي مجال كهربائي يدفع عكس الانتشار. تيار الانجراف يساوي تيار الانتشار ويعاكسه، فالتيار الكلي صفر.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Barrier voltage",
+     "items": [
+      {
+       "n": "Typical values",
+       "en": "At 300 K, \\(V_B\\approx0.3\\ \\text{V}\\) for Ge and \\(0.7\\ \\text{V}\\) for Si",
+       "ar": "جهد الحاجز بحرارة الغرفة: 0.3 فولت للجرمانيوم و0.7 فولت للسليكون. احفظهن.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Barrier voltage equation",
+       "en": "\\(\\ou{V_B}=\\dfrac{k\\gv{T}}{e}\\ln\\dfrac{\\gv{N_a}\\gv{N_d}}{\\gv{n_i}^2}\\)",
+       "ar": "تحسب جهد الحاجز من التطعيم. Na كثافة المستقبلات بجهة P، وNd كثافة المانحات بجهة N، وni كثافة المادة النقية.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Change of the barrier",
+       "en": "\\(\\ou{\\Delta V_B}=\\dfrac{kT}{e}\\ln\\dfrac{\\gv{N_{d2}}}{\\gv{N_{d1}}}\\)",
+       "ar": "إذا تغير تطعيم جهة وحدة بس، تنشطب باقي القيم وتبقى النسبة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 2
+      },
+      {
+       "n": "Temperature in kelvin",
+       "en": "\\(T(\\text{K})=T(^\\circ\\text{C})+273\\)",
+       "ar": "لا تعوض السيليزي بالقانون. حولها كلفن أول.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "kT over e",
+       "en": "At 300 K, \\(\\dfrac{kT}{e}\\approx26\\ \\text{mV}\\)",
+       "ar": "قيمة تقريبية تسرع الحل. الأدق 25.875 ملي فولت، والملزمة تستعمل الأدق بالجواب النهائي.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Forward bias",
+     "items": [
+      {
+       "n": "Connection",
+       "en": "Battery (+) to P, battery (−) to N",
+       "ar": "الانحياز الأمامي: الموجب على P والسالب على N.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "What happens",
+       "en": "Holes and electrons are pushed toward the junction, recombine, and a large current flows. Resistance is low",
+       "ar": "البطارية تدفع الفجوات والإلكترونات للوصلة، يتحدون، ويمر تيار كبير. المقاومة قليلة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Threshold voltage",
+       "en": "Below \\(V_{th}\\) the current is negligible. Above it, the current rises sharply",
+       "ar": "تقريباً نفس جهد الحاجز: 0.3 للـ Ge و0.7 للـ Si. قبله التيار ما يذكر، وبعده يصعد بسرعة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Forward resistance",
+       "en": "\\(\\ou{R_F}=\\dfrac{\\gv{V}}{\\gv{I}}\\)",
+       "ar": "تقرا الفولتية والتيار من نقطة على المنحني وتقسم. مثال الملزمة: 0.36 على 20 ملي أمبير يطلع 18 أوم للـ Ge، و0.8 على 20 ملي يطلع 40 أوم للـ Si.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Too much voltage",
+       "en": "A very large current may destroy the junction by overheating",
+       "ar": "إذا زادت الفولتية عن الحد الآمن، التيار يصير كبير كلش والوصلة تحترگ من الحرارة.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Diode equation",
+     "items": [
+      {
+       "n": "Boltzmann’s diode equation",
+       "en": "\\(\\ou{I}=\\gv{I_0}\\left(e^{e\\gv{V}/k\\gv{T}}-1\\right)\\)",
+       "ar": "تنطيك تيار الدايود من الفولتية. I₀ تيار الإشباع العكسي. انتبه: e الكبيرة هي الأساس الأسي، وe بالأس هي شحنة الإلكترون.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Approximation",
+       "en": "\\(\\ou{I}\\approx\\gv{I_0}\\,e^{e\\gv{V}/k\\gv{T}}\\)",
+       "ar": "الأس كبير، فالواحد ما يأثر ونهمله.",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      },
+      {
+       "n": "Solving for V",
+       "en": "\\(\\ou{V}=\\dfrac{kT}{e}\\ln\\left(\\dfrac{\\gv{I}}{\\gv{I_0}}+1\\right)\\)",
+       "ar": "نفس المعادلة بس مقلوبة، من تعرف التيار وتريد الفولتية.",
+       "key": 1,
+       "kind": "law",
+       "ex": 4
+      },
+      {
+       "n": "Log rules",
+       "en": "\\(\\ln x-\\ln y=\\ln\\dfrac{x}{y}\\), \\(\\dfrac{e^x}{e^y}=e^{x-y}\\)",
+       "ar": "هاي القاعدتين تحتاجهن بكل مسألة بيها فرق فولتية.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Reverse bias",
+     "items": [
+      {
+       "n": "Reverse connection",
+       "en": "Battery (−) to P, battery (+) to N",
+       "ar": "الانحياز العكسي: السالب على P والموجب على N.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "What happens in reverse",
+       "en": "Carriers move away from the junction, the depletion layer widens, and the barrier becomes \\(V+V_B\\)",
+       "ar": "الشحنات تبتعد عن الوصلة، وطبقة الاستنزاف تعرض، والحاجز يكبر. المقاومة عالية وتيار الأغلبية ما يمر.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Reverse saturation current",
+       "en": "\\(I_0\\): a few µA, from minority carriers",
+       "ar": "يمر تيار صغير كلش بس من حاملات الأقلية. اسمه هم leakage current، ويزيد هواي ويا الحرارة لأن هاي الشحنات تتولد من الحرارة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Reverse resistance",
+       "en": "\\(\\ou{R_R}=\\dfrac{\\gv{V_R}}{\\gv{I_0}}\\)",
+       "ar": "مثال الملزمة للسليكون: 15 فولت على 16 مايكرو أمبير يطلع 0.9375 ميگا أوم.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Breakdown voltage",
+       "en": "At \\(V_{BR}\\) the reverse current rises sharply and the junction is damaged",
+       "ar": "إذا وصلت الفولتية العكسية حد الانهيار، التيار يصعد فجأة والوصلة تخرب وما تشتغل بعد.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Barrier voltage",
+     "ar": "جهد الحاجز",
+     "t": "\\ou{V_B}=\\frac{k\\gv{T}}{e}\\ln\\frac{\\gv{N_a}\\gv{N_d}}{\\gv{n_i}^2}",
+     "w": "When the doping densities are given",
+     "wAr": "من ينطيك كثافات التطعيم.",
+     "fig": "bar",
+     "ex": 1
+    },
+    {
+     "n": "Change of the barrier voltage",
+     "ar": "تغير جهد الحاجز",
+     "t": "\\ou{\\Delta V_B}=\\frac{kT}{e}\\ln\\frac{\\gv{N_{d2}}}{\\gv{N_{d1}}}",
+     "w": "When only one side’s doping changes",
+     "wAr": "من يتغير تطعيم جهة وحدة بس.",
+     "fig": "ion",
+     "ex": 2
+    },
+    {
+     "n": "Diode equation",
+     "ar": "معادلة الدايود",
+     "t": "\\ou{I}=\\gv{I_0}\\left(e^{e\\gv{V}/k\\gv{T}}-1\\right)",
+     "w": "Current of a diode from its voltage",
+     "wAr": "تيار الدايود من الفولتية.",
+     "fig": "vi",
+     "ex": 3,
+     "also": [
+      "\\ou{I}\\approx\\gv{I_0}\\,e^{e\\gv{V}/k\\gv{T}}"
+     ]
+    },
+    {
+     "n": "Diode voltage",
+     "ar": "فولتية الدايود",
+     "t": "\\ou{V}=\\frac{k\\gv{T}}{e}\\ln\\left(\\frac{\\gv{I}}{\\gv{I_0}}+1\\right)",
+     "w": "When the current and the leakage current are given",
+     "wAr": "من ينطيك التيار وتيار التسرب.",
+     "fig": "fwd",
+     "ex": 4
+    }
+   ],
+   "problems": [
+    {
+     "use": "جهد الحاجز",
+     "q": "Calculate the barrier potential at room temperature for a silicon P-N junction doped with \\(10^{21}\\ \\text{m}^{-3}\\) on the P side and \\(10^{22}\\ \\text{m}^{-3}\\) on the N side. The intrinsic carrier density is \\(1.4\\times10^{16}\\ \\text{m}^{-3}\\).",
+     "ar": "جد جهد الحاجز بحرارة الغرفة من كثافات التطعيم.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle V_B=\\frac{kT}{e}\\ln\\frac{N_aN_d}{n_i^2}\\)",
+       "ar": "كثافات التطعيم معلومة، وحرارة الغرفة 300 كلفن."
+      },
+      {
+       "t": "\\(\\displaystyle \\begin{aligned}V_B&=\\frac{(1.38\\times10^{-23})(300)}{1.6\\times10^{-19}}\\\\&\\times\\ln\\frac{10^{21}\\times10^{22}}{(1.4\\times10^{16})^2}\\end{aligned}\\)",
+       "ar": "لا تنسى تربع ni."
+      },
+      {
+       "t": "\\(V_B=0.63796\\ \\text{V}\\)",
+       "ar": "قريب من 0.7، وهذا منطقي للسليكون."
+      }
+     ],
+     "answer": "\\(V_B=0.63796\\ \\text{V}\\)"
+    },
+    {
+     "use": "تغير الحاجز",
+     "q": "Calculate the change in barrier potential of a P-N junction at 300 K if the doping on the N side is increased 1000 times while the P side is unchanged.",
+     "ar": "زاد تطعيم جهة N ألف مرة وجهة P ما تغيرت. جد التغير بجهد الحاجز.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle V_{B1}=\\frac{kT}{e}\\ln\\frac{N_{a1}N_{d1}}{n_i^2},\\quad V_{B2}=\\frac{kT}{e}\\ln\\frac{N_{a2}N_{d2}}{n_i^2}\\)",
+       "ar": "اكتب الجهد قبل وبعد."
+      },
+      {
+       "t": "\\(\\displaystyle V_{B2}-V_{B1}=\\frac{kT}{e}\\ln\\frac{N_{d2}}{N_{d1}}\\)",
+       "ar": "اطرح، والـ Na والـ ni ينشطبن."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{kT}{e}\\ln1000=178.738\\ \\text{mV}\\)",
+       "ar": "الملزمة حسبت الجواب بالقيمة الدقيقة 25.875. إذا استعملت 26 يطلع قريب 179.6."
+      }
+     ],
+     "answer": "\\(\\Delta V_B=178.738\\ \\text{mV}\\)"
+    },
+    {
+     "use": "معادلة الدايود",
+     "q": "Using the approximated diode equation, find the change in forward bias voltage that doubles the forward current of a germanium semiconductor at 290 K.",
+     "ar": "شكد لازم تتغير الفولتية حتى يتضاعف التيار بحرارة 290 كلفن؟",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle I_1=I_0e^{eV_1/kT},\\quad I_2=I_0e^{eV_2/kT}\\)",
+       "ar": "اكتب المعادلة للحالتين."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{I_2}{I_1}=e^{\\frac{e}{kT}(V_2-V_1)}\\)",
+       "ar": "اقسم، والـ I₀ تنشطب."
+      },
+      {
+       "t": "\\(\\displaystyle V_2-V_1=\\frac{kT}{e}\\ln\\frac{I_2}{I_1}\\)",
+       "ar": "خذ ln للطرفين."
+      },
+      {
+       "t": "\\(\\displaystyle =25\\ln2=17.3373\\ \\text{mV}\\)",
+       "ar": "التيار تضاعف، فالنسبة 2. وبحرارة 290 القيمة kT/e تقريباً 25 ملي فولت."
+      }
+     ],
+     "answer": "\\(V_2-V_1=17.3373\\ \\text{mV}\\)"
+    },
+    {
+     "use": "فولتية الدايود والحرارة",
+     "q": "A P-N junction diode has a leakage current of \\(10^{-14}\\ \\text{A}\\) at \\(27^\\circ\\text{C}\\) and \\(10^{-9}\\ \\text{A}\\) at \\(125^\\circ\\text{C}\\). It is forward-biased with a constant current of \\(1\\ \\text{mA}\\). Calculate the junction voltage at both temperatures.",
+     "ar": "تيار الدايود ثابت 1 ملي أمبير، وتيار التسرب يتغير ويا الحرارة. جد الفولتية بالحرارتين.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle V=\\frac{kT}{e}\\ln\\left(\\frac{I}{I_0}+1\\right)\\)",
+       "ar": "التيار معلوم ونريد الفولتية، فنقلب المعادلة."
+      },
+      {
+       "t": "\\(T_1=27+273=300\\ \\text{K},\\quad T_2=125+273=398\\ \\text{K}\\)",
+       "ar": "حول للكلفن."
+      },
+      {
+       "t": "\\(\\displaystyle V_{27}=\\frac{kT_1}{e}\\ln\\left(\\frac{10^{-3}}{10^{-14}}+1\\right)=655.373\\ \\text{mV}\\)",
+       "ar": "هنا kT/e تساوي 25.875 ملي فولت."
+      },
+      {
+       "t": "\\(\\displaystyle V_{125}=\\frac{kT_2}{e}\\ln\\left(\\frac{10^{-3}}{10^{-9}}+1\\right)=474.252\\ \\text{mV}\\)",
+       "ar": "هنا kT/e تساوي 34.33 ملي فولت. الملزمة كاتبتها 36 كتقريب كبير، بس الجواب محسوب بالقيمة الدقيقة."
+      }
+     ],
+     "answer": "\\(655.373\\ \\text{mV}\\) at \\(27^\\circ\\text{C}\\), \\(474.252\\ \\text{mV}\\) at \\(125^\\circ\\text{C}\\)"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "title": "Diodes and their circuits",
+   "ar": "الدايود ودوائره",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "مثال 11 مكتوب يمه Optional بحساب الزمن. افهم الفكرة: المكثف ينشحن وما يلحگ يفرغ.",
+   "words": [
+    [
+     "anode",
+     "الطرف الموجب للدايود"
+    ],
+    [
+     "cathode",
+     "الطرف السالب للدايود"
+    ],
+    [
+     "short circuit",
+     "سلك، مقاومته صفر"
+    ],
+    [
+     "open circuit",
+     "قطع، ما يمر تيار"
+    ],
+    [
+     "peak",
+     "القمة، أعلى قيمة"
+    ],
+    [
+     "half-cycle",
+     "نصف الموجة"
+    ],
+    [
+     "clipper",
+     "دائرة تقص جزء من الموجة"
+    ],
+    [
+     "clamper",
+     "دائرة ترفع أو تنزل الموجة كلها"
+    ],
+    [
+     "rectifier",
+     "مقوم، يبقي نص الموجة"
+    ],
+    [
+     "time constant",
+     "ثابت الزمن"
+    ],
+    [
+     "regulator",
+     "منظم فولتية"
+    ],
+    [
+     "load",
+     "الحمل"
+    ]
+   ],
+   "hw": [
+    {
+     "t": "Example 8, try to solve it yourself (page 3)",
+     "q": "A 30 V peak sine wave is applied to a \\(5\\ \\text{k}\\Omega\\) resistor, then two parallel branches: \\(D_1\\) with a 10 V battery and \\(D_2\\) with a 10 V battery, facing opposite ways. Sketch the output voltage \\(V_o\\).",
+     "ar": "ارسم الخارج. تلميح: كل دايود مسؤول عن نص من الموجة، فاستعمل خطوات الـ clipper مرتين.",
+     "fig": {
+      "title": "Example 8",
+      "height": 240,
+      "shapes": [
+       [
+        "line",
+        "M40 90V30H100M160 30H360M210 30V45M290 30V65M283 65H297M275 75H305M290 75V115M210 105V135M210 165V210M290 175V210M40 150V210H360"
+       ],
+       [
+        "src",
+        40,
+        120,
+        "",
+        1
+       ],
+       [
+        "text",
+        74,
+        125,
+        "V_in"
+       ],
+       [
+        "res",
+        130,
+        30,
+        ""
+       ],
+       [
+        "text",
+        130,
+        58,
+        "5 kΩ"
+       ],
+       [
+        "line",
+        "M210 45L210 65M210 85L210 105"
+       ],
+       [
+        "poly",
+        "M221 65L199 65L210 85Z"
+       ],
+       [
+        "line",
+        "M222 85L198 85"
+       ],
+       [
+        "text",
+        180,
+        80,
+        "D₁"
+       ],
+       [
+        "batt",
+        210,
+        150,
+        "",
+        1
+       ],
+       [
+        "text",
+        178,
+        155,
+        "10 V"
+       ],
+       [
+        "line",
+        "M290 175L290 155M290 135L290 115"
+       ],
+       [
+        "poly",
+        "M279 155L301 155L290 135Z"
+       ],
+       [
+        "line",
+        "M278 135L302 135"
+       ],
+       [
+        "text",
+        322,
+        150,
+        "D₂"
+       ],
+       [
+        "text",
+        324,
+        75,
+        "10 V"
+       ],
+       [
+        "text",
+        374,
+        124,
+        "V_o"
+       ],
+       [
+        "both",
+        "M352 42V198"
+       ]
+      ]
+     }
+    }
+   ],
+   "branches": [
+    {
+     "h": "The ideal diode",
+     "items": [
+      {
+       "n": "Symbol",
+       "en": "The arrow points from anode (+) to cathode (−)",
+       "ar": "المثلث يأشر باتجاه التيار، من الأنود للكاثود. الخط يم الكاثود.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Forward: short circuit",
+       "en": "Forward-biased: \\(R=0\\), no voltage drop",
+       "ar": "أمامي: اعتبره سلك. مقاومته صفر وفولتيته صفر.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Reverse: open circuit",
+       "en": "Reverse-biased: \\(R=\\infty\\), no current",
+       "ar": "عكسي: اعتبره مقطوع. ما يمر تيار.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Steps to solve a diode circuit",
+       "en": "1) Assume the diode is ideal, unless the question says otherwise 2) See whether the anode is more positive than the cathode 3) If yes, replace it with a wire. If no, cut it out 4) Solve what is left with Ohm’s law",
+       "ar": "1) اعتبر الدايود مثالي إلا إذا السؤال كال غير هيج 2) شوف الأنود موجب أكثر من الكاثود لو لا 3) إذا إي بدله بسلك، وإذا لا اقطعه 4) حل الباقي بقانون أوم",
+       "key": 1,
+       "kind": "steps",
+       "ex": 1
+      }
+     ]
+    },
+    {
+     "h": "The real diode",
+     "items": [
+      {
+       "n": "Forward model",
+       "en": "An ideal diode, a small opposing battery \\(V_K\\), and a resistance \\(r_{ac}\\)",
+       "ar": "الحقيقي بالاتجاه الأمامي: دايود مثالي وياه بطارية صغيرة معاكسة ومقاومة صغيرة. ما يوصل إلا بعد ما تعبر الفولتية VK.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Dynamic resistance",
+       "en": "\\(\\ou{r_{ac}}=\\dfrac{\\gv{\\Delta V}}{\\gv{\\Delta I}}\\)",
+       "ar": "المقاومة الديناميكية: تجي من ميل الخط بعد الركبة، التغير بالفولتية على التغير بالتيار.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Reverse model",
+       "en": "A very large resistance: \\(R_R=\\dfrac{V_R}{I_R}\\)",
+       "ar": "بالعكسي مقاومته كبيرة كلش مو لا نهائية. مثال الملزمة: 50 فولت على 10 مايكرو أمبير يطلع 5 ميگا أوم.",
+       "key": 1,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Clippers",
+     "items": [
+      {
+       "n": "What a clipper does",
+       "en": "It removes signal voltages above or below a chosen level",
+       "ar": "يقص الموجة فوگ أو جوه مستوى معين.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Parts of a clipper",
+       "en": "A diode, a resistor and a battery. The battery sets the clipping level",
+       "ar": "دايود ومقاومة وبطارية. البطارية تحدد وين يصير القص.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Steps to draw the output",
+       "en": "1) Take the positive half-cycle alone and decide: is the diode on or off? 2) Diode on: the output is stuck at the battery level (or 0.7 V for silicon) 3) Diode off: no current, so nothing drops on R and the output follows the input 4) Repeat for the negative half-cycle 5) Join the two halves",
+       "ar": "1) خذ النص الموجب وحده وشوف الدايود يوصل لو لا 2) إذا يوصل، الخارج يثبت على مستوى البطارية، أو 0.7 للسليكون 3) إذا ما يوصل، ماكو تيار فالخارج نفس الداخل 4) سوي نفس الشي للنص السالب 5) اربط النصين",
+       "key": 1,
+       "kind": "steps",
+       "ex": 3
+      },
+      {
+       "n": "Half wave rectifier",
+       "en": "Swap the diode and the resistor: the output across R keeps only one half",
+       "ar": "إذا بدلنا مكان الدايود والمقاومة وأخذنا الخارج من المقاومة، يبقى نص الموجة بس. هذا اسمه Half Wave Rectifier.",
+       "key": 1,
+       "kind": "",
+       "ex": 4
+      },
+      {
+       "n": "With a load",
+       "en": "\\(\\ou{V_o}=\\gv{V}\\,\\dfrac{\\gv{R_L}}{\\gv{R}+\\gv{R_L}}\\)",
+       "ar": "من يكون الدايود مقطوع والحمل موجود، الفولتية تنقسم بين R وRL.",
+       "key": 1,
+       "kind": "law",
+       "ex": 5
+      }
+     ]
+    },
+    {
+     "h": "Clampers",
+     "items": [
+      {
+       "n": "What a clamper does",
+       "en": "It shifts the whole signal up or down by adding a DC level",
+       "ar": "يرفع أو ينزل الموجة كلها بدون ما يغير شكلها.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Parts of a clamper",
+       "en": "Diode, capacitor, resistor and battery",
+       "ar": "دايود ومكثف ومقاومة وبطارية.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Time constant",
+       "en": "\\(\\ou{\\lambda}=\\gv{C}\\times\\gv{R}\\), with \\(\\lambda\\gg\\dfrac{T}{2}\\)",
+       "ar": "ثابت الزمن لازم يكون أكبر هواي من نص الدورة، حتى المكثف ما يلحگ يفرغ. للنتيجة الزينة: على الأقل 10 أضعاف الدورة T.",
+       "key": 1,
+       "kind": "law",
+       "ex": 6
+      },
+      {
+       "n": "The swing stays the same",
+       "en": "From the lowest to the highest value, input and output are equal",
+       "ar": "المسافة من أوطأ نقطة لأعلى نقطة تبقى نفسها قبل وبعد. استعملها حتى تتأكد من رسمك.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Clipper or clamper",
+       "en": "A clipper cuts the wave. A clamper moves it",
+       "ar": "الـ clipper يقص، والـ clamper يحرك. وجود المكثف بالدائرة علامة إنه clamper.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Diode logic gates",
+     "items": [
+      {
+       "n": "OR gate",
+       "en": "Output is 1 if any input is 1. It is 0 only when both are 0",
+       "ar": "بوابة OR: إذا أي مدخل 1، يمر تيار بالمقاومة ويطلع 1. تطلع 0 بس إذا الاثنين 0.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "AND gate",
+       "en": "Output is 1 only when both inputs are 1",
+       "ar": "بوابة AND: إذا الاثنين 1، الدايودين عكسيات وماكو تيار، فيطلع 1. إذا أي مدخل 0، الدايود مالته يوصل وينزل الخارج للصفر.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Zener diode",
+     "items": [
+      {
+       "n": "What is special",
+       "en": "In reverse, once the voltage passes \\(V_Z\\), the voltage across it stays constant",
+       "ar": "الزينر بالأمامي مثل الدايود العادي. بالعكسي، من تعبر الفولتية VZ، تبقى فولتيته ثابتة حتى لو التيار تغير هواي.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Regulator circuit",
+       "en": "\\(R_S\\) in series limits the current. The Zener is reverse-biased, and the load is in parallel with it",
+       "ar": "دائرة التنظيم: RS بالتوالي حتى تحدد التيار، والزينر موصل عكسي، والحمل بالتوازي وياه. ففولتية الحمل دائماً تساوي VZ.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Maximum Zener current",
+       "en": "\\(\\ou{I_{Z,max}}=\\dfrac{\\gv{P_Z}}{\\gv{V_Z}}\\)",
+       "ar": "أعلى تيار يتحمله الزينر، من القدرة على الفولتية. يصير من يكون تيار الحمل صفر.",
+       "key": 1,
+       "kind": "law",
+       "ex": 7
+      },
+      {
+       "n": "Minimum series resistor",
+       "en": "\\(\\ou{R_S}=\\dfrac{\\gv{V_S}-\\gv{V_Z}}{\\gv{I_Z}}\\)",
+       "ar": "أقل مقاومة توالي، تنحسب ويا أعلى تيار للزينر.",
+       "key": 1,
+       "kind": "law",
+       "ex": 7
+      },
+      {
+       "n": "Load current",
+       "en": "\\(\\ou{I_L}=\\dfrac{\\gv{V_Z}}{\\gv{R_L}}\\)",
+       "ar": "فولتية الحمل هي VZ، فاقسمها على مقاومة الحمل.",
+       "key": 1,
+       "kind": "law",
+       "ex": 7
+      },
+      {
+       "n": "Minimum Zener current",
+       "en": "The Zener current must stay above a minimum value for regulation to work",
+       "ar": "تيار الزينر لازم يبقى فوگ حد أدنى، وإلا ما ينظم الفولتية.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Ohm’s law with an ideal diode",
+     "ar": "قانون أوم ويا الدايود المثالي",
+     "t": "\\ou{I}=\\frac{\\gv{V}}{\\gv{R_T}}",
+     "w": "After replacing each diode with a wire or a cut",
+     "wAr": "بعد ما تبدل كل دايود بسلك أو قطع.",
+     "fig": "idl",
+     "ex": 2,
+     "also": [
+      "\\ou{P}=\\gv{I}^2\\gv{R}"
+     ]
+    },
+    {
+     "n": "Output with a load",
+     "ar": "الخارج ويا الحمل",
+     "t": "\\ou{V_o}=\\gv{V}\\,\\frac{\\gv{R_L}}{\\gv{R}+\\gv{R_L}}",
+     "w": "Diode off, with R and the load in series",
+     "wAr": "من يكون الدايود مقطوع، وR والحمل توالي.",
+     "fig": "clp",
+     "ex": 5
+    },
+    {
+     "n": "Time constant",
+     "ar": "ثابت الزمن",
+     "t": "\\ou{\\lambda}=\\gv{C}\\,\\gv{R}",
+     "w": "To check that a clamper works",
+     "wAr": "حتى تتأكد إن الـ clamper يشتغل زين.",
+     "fig": "cmp",
+     "ex": 6,
+     "also": [
+      "\\lambda\\gg\\frac{T}{2}"
+     ]
+    },
+    {
+     "n": "Zener regulator",
+     "ar": "منظم الزينر",
+     "t": "\\ou{I_{Z,max}}=\\frac{\\gv{P_Z}}{\\gv{V_Z}}",
+     "w": "Solve in this order: Zener current, series resistor, load current",
+     "wAr": "حل بهالترتيب: تيار الزينر، بعدها مقاومة التوالي، بعدها تيار الحمل.",
+     "fig": "reg",
+     "ex": 7,
+     "also": [
+      "\\ou{R_S}=\\frac{\\gv{V_S}-\\gv{V_Z}}{\\gv{I_Z}}",
+      "\\ou{I_L}=\\frac{\\gv{V_Z}}{\\gv{R_L}}"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "use": "دايود مثالي",
+     "q": "A 12 V source, an ideal diode (forward-biased) and a \\(6\\ \\Omega\\) resistor are in series. Calculate the current, and the power in the diode and in the resistor.",
+     "ar": "مصدر 12 فولت ودايود مثالي أمامي ومقاومة 6 أوم على التوالي. جد التيار والقدرة.",
+     "fig": {
+      "title": "Example 5",
+      "height": 170,
+      "shapes": [
+       [
+        "line",
+        "M60 55V30H110M170 30H300V55M300 115V140H60V115"
+       ],
+       [
+        "batt",
+        60,
+        85,
+        "",
+        1
+       ],
+       [
+        "text",
+        28,
+        90,
+        "12 V"
+       ],
+       [
+        "line",
+        "M110 30L130 30M150 30L170 30"
+       ],
+       [
+        "poly",
+        "M130 19L130 41L150 30Z"
+       ],
+       [
+        "line",
+        "M150 18L150 42"
+       ],
+       [
+        "res",
+        300,
+        85,
+        "6 Ω",
+        1
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Forward-biased and ideal: replace it with a wire",
+       "ar": "الدايود أمامي، فنبدله بسلك."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac{V}{R}=\\frac{12}{6}=2\\ \\text{A}\\)",
+       "ar": "نفس التيار يمر بالدايود والمقاومة لأن الدائرة توالي."
+      },
+      {
+       "t": "\\(P_{diode}=0\\)",
+       "ar": "فولتية الدايود المثالي صفر، فقدرته صفر."
+      },
+      {
+       "t": "\\(P_{R}=I^2R=2^2\\times6=24\\ \\text{W}\\)",
+       "ar": "كل القدرة بالمقاومة."
+      }
+     ],
+     "answer": "\\(I=2\\ \\text{A}\\), \\(P_{diode}=0\\), \\(P_R=24\\ \\text{W}\\)"
+    },
+    {
+     "use": "أي دايود يوصل",
+     "q": "A 12 V source feeds a \\(2\\ \\Omega\\) resistor, then two parallel branches: \\(D_1\\) (reverse-biased) with \\(8\\ \\Omega\\), and \\(D_2\\) (forward-biased) with \\(4\\ \\Omega\\). Calculate the circuit current.",
+     "ar": "فرعين توازي: D1 عكسي ويا 8 أوم، وD2 أمامي ويا 4 أوم. جد تيار الدائرة.",
+     "fig": {
+      "title": "Example 6",
+      "height": 220,
+      "shapes": [
+       [
+        "line",
+        "M50 80V30H80M140 30H340V45M220 30V45M340 105V115M220 105V115M340 175V195H50V140M220 175V195"
+       ],
+       [
+        "batt",
+        50,
+        110,
+        "",
+        1
+       ],
+       [
+        "text",
+        22,
+        115,
+        "12 V"
+       ],
+       [
+        "res",
+        110,
+        30,
+        ""
+       ],
+       [
+        "text",
+        110,
+        58,
+        "2 Ω"
+       ],
+       [
+        "line",
+        "M220 105L220 85M220 65L220 45"
+       ],
+       [
+        "poly",
+        "M209 85L231 85L220 65Z"
+       ],
+       [
+        "line",
+        "M208 65L232 65"
+       ],
+       [
+        "text",
+        188,
+        80,
+        "D₁"
+       ],
+       [
+        "res",
+        220,
+        145,
+        "8 Ω",
+        1
+       ],
+       [
+        "line",
+        "M340 45L340 65M340 85L340 105"
+       ],
+       [
+        "poly",
+        "M351 65L329 65L340 85Z"
+       ],
+       [
+        "line",
+        "M352 85L328 85"
+       ],
+       [
+        "text",
+        310,
+        80,
+        "D₂"
+       ],
+       [
+        "res",
+        340,
+        145,
+        "4 Ω",
+        1
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(D_1\\) is reverse-biased: open circuit",
+       "ar": "السهم مالته عكس التيار، فنقطعه. ما يمر تيار بالـ 8 أوم."
+      },
+      {
+       "t": "\\(D_2\\) is forward-biased: short circuit",
+       "ar": "السهم ويا التيار، فنبدله بسلك."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac{V}{R_1+R_2}=\\frac{12}{2+4}=2\\ \\text{A}\\)",
+       "ar": "بقت بس 2 و4 على التوالي."
+      }
+     ],
+     "answer": "\\(I=2\\ \\text{A}\\)"
+    },
+    {
+     "use": "clipper ويا بطارية",
+     "q": "A sine wave of peak 50 V is applied to a \\(5\\ \\text{k}\\Omega\\) resistor in series with an ideal diode and a 10 V battery. The output is taken across the diode and the battery. Sketch \\(V_o\\).",
+     "ar": "موجة قمتها 50 فولت، ومقاومة ودايود مثالي وبطارية 10 فولت. ارسم الخارج.",
+     "fig": {
+      "title": "Example 7",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M40 90V30H100M160 30H340M220 30V45M220 105V115M220 175V200M40 150V200H340"
+       ],
+       [
+        "src",
+        40,
+        120,
+        "",
+        1
+       ],
+       [
+        "text",
+        74,
+        125,
+        "V_in"
+       ],
+       [
+        "res",
+        130,
+        30,
+        ""
+       ],
+       [
+        "text",
+        130,
+        58,
+        "5 kΩ"
+       ],
+       [
+        "line",
+        "M220 45L220 65M220 85L220 105"
+       ],
+       [
+        "poly",
+        "M231 65L209 65L220 85Z"
+       ],
+       [
+        "line",
+        "M232 85L208 85"
+       ],
+       [
+        "text",
+        190,
+        80,
+        "D"
+       ],
+       [
+        "batt",
+        220,
+        145,
+        "",
+        1
+       ],
+       [
+        "text",
+        188,
+        150,
+        "10 V"
+       ],
+       [
+        "both",
+        "M340 40V190"
+       ],
+       [
+        "text",
+        364,
+        120,
+        "V_o"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Positive half: the diode turns on when \\(V_{in}>10\\ \\text{V}\\)",
+       "ar": "الدايود ما يوصل إلا بعد ما الداخل يعبر البطارية."
+      },
+      {
+       "t": "Diode on: \\(V_o=10\\ \\text{V}\\)",
+       "ar": "الدايود سلك، فالخارج هو البطارية ويبقى ثابت على 10."
+      },
+      {
+       "t": "Negative half: the diode is open, so \\(V_o=V_{in}\\)",
+       "ar": "ماكو تيار، فماكو هبوط على المقاومة، والخارج نفس الداخل لحد سالب 50."
+      }
+     ],
+     "answer": "\\(V_o\\) is cut at \\(+10\\ \\text{V}\\) and follows the input down to \\(-50\\ \\text{V}\\)"
+    },
+    {
+     "use": "clipper وتبديل المكان",
+     "q": "A 30 V peak sine wave is applied through R to an ideal diode whose arrow points up (toward A). Find \\(V_o\\) across the diode. What happens if the diode and the resistor are interchanged?",
+     "ar": "جد شكل الخارج على الدايود، وشنو يصير إذا بدلنا مكان الدايود والمقاومة.",
+     "fig": {
+      "title": "Example 9",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M40 90V30H100M160 30H340M220 30V75M220 135V200M40 150V200H340"
+       ],
+       [
+        "src",
+        40,
+        120,
+        "",
+        1
+       ],
+       [
+        "text",
+        74,
+        125,
+        "V_in"
+       ],
+       [
+        "res",
+        130,
+        30,
+        ""
+       ],
+       [
+        "text",
+        130,
+        58,
+        "R"
+       ],
+       [
+        "line",
+        "M220 135L220 115M220 95L220 75"
+       ],
+       [
+        "poly",
+        "M209 115L231 115L220 95Z"
+       ],
+       [
+        "line",
+        "M208 95L232 95"
+       ],
+       [
+        "text",
+        190,
+        110,
+        "D"
+       ],
+       [
+        "both",
+        "M340 40V190"
+       ],
+       [
+        "text",
+        364,
+        120,
+        "V_o"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Positive half: diode reverse-biased, open",
+       "ar": "الخارج على الدايود يساوي الداخل كله، يعني النص الموجب يبقى."
+      },
+      {
+       "t": "Negative half: diode forward-biased, short, \\(V_o=0\\)",
+       "ar": "الدايود سلك وفولتيته صفر، فالنص السالب ينمسح."
+      },
+      {
+       "t": "Interchanged: the output is across R",
+       "ar": "بالموجب ماكو تيار فالخارج صفر، وبالسالب كل الفولتية على المقاومة. يعني يبقى النص السالب بس، وهذا Half Wave Rectifier."
+      }
+     ],
+     "answer": "Across the diode: positive half only. Interchanged: negative half only"
+    },
+    {
+     "use": "clipper ويا حمل",
+     "q": "A 15 V peak sine wave is applied through \\(R=100\\ \\Omega\\) to a silicon diode (0.7 V) in parallel with \\(R_L=1\\ \\text{k}\\Omega\\). The diode conducts in the negative half. What is the output?",
+     "ar": "دايود سليكون بالتوازي ويا الحمل، ويوصل بالنص السالب. جد الخارج.",
+     "fig": {
+      "title": "Example 10",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M40 90V30H100M160 30H340M220 30V75M220 135V200M40 150V200H340M290 30V75M290 135V200"
+       ],
+       [
+        "src",
+        40,
+        120,
+        "",
+        1
+       ],
+       [
+        "text",
+        74,
+        125,
+        "V_in"
+       ],
+       [
+        "res",
+        130,
+        30,
+        ""
+       ],
+       [
+        "text",
+        130,
+        58,
+        "100 Ω"
+       ],
+       [
+        "line",
+        "M220 135L220 115M220 95L220 75"
+       ],
+       [
+        "poly",
+        "M209 115L231 115L220 95Z"
+       ],
+       [
+        "line",
+        "M208 95L232 95"
+       ],
+       [
+        "text",
+        190,
+        110,
+        "D"
+       ],
+       [
+        "res",
+        290,
+        105,
+        "1 kΩ",
+        1
+       ],
+       [
+        "both",
+        "M340 40V190"
+       ],
+       [
+        "text",
+        364,
+        120,
+        "V_o"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Negative half: the diode conducts after 0.7 V, so \\(V_o=-0.7\\ \\text{V}\\)",
+       "ar": "الدايود والحمل توازي، ففولتية الحمل ما تعبر 0.7."
+      },
+      {
+       "t": "Positive half: the diode is open",
+       "ar": "ماكو دايود، وR وRL صارن توالي."
+      },
+      {
+       "t": "\\(\\displaystyle V_o=15\\left(\\frac{R_L}{R+R_L}\\right)=15\\left(\\frac{1}{1.1}\\right)=13.63636\\ \\text{V}\\)",
+       "ar": "قانون تقسيم الفولتية. الأرقام بالكيلو أوم."
+      }
+     ],
+     "answer": "Positive peak \\(13.63636\\ \\text{V}\\), negative side cut at \\(-0.7\\ \\text{V}\\)"
+    },
+    {
+     "use": "clamper",
+     "q": "A square wave from \\(+5\\ \\text{V}\\) to \\(-10\\ \\text{V}\\) at 1000 Hz is applied to a clamper with \\(C=1\\ \\mu\\text{F}\\), \\(R=10\\ \\text{k}\\Omega\\) and an ideal diode. Draw \\(V_o\\). What changes if \\(R=100\\ \\Omega\\)?",
+     "ar": "موجة مربعة من موجب 5 لسالب 10، وتردد 1000. ارسم الخارج، وشنو يصير إذا صارت R تساوي 100 أوم.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle T=\\frac{1}{1000}=1\\ \\text{ms},\\quad \\frac T2=0.5\\ \\text{ms}\\)",
+       "ar": "زمن الدورة من التردد."
+      },
+      {
+       "t": "\\(\\lambda=CR=(1\\times10^{-6})(10\\times10^{3})=10\\ \\text{ms}\\gg0.5\\ \\text{ms}\\)",
+       "ar": "أكبر هواي، فالمكثف ما يلحگ يفرغ."
+      },
+      {
+       "t": "Positive half: diode short, \\(V_o=0\\), the capacitor charges to 5 V",
+       "ar": "الدايود سلك فالخارج صفر، والمكثف ينشحن 5 فولت."
+      },
+      {
+       "t": "Negative half: diode open, \\(V_o=-(5+10)=-15\\ \\text{V}\\)",
+       "ar": "فولتية المكثف تنضاف على الداخل."
+      },
+      {
+       "t": "Check: input swing \\(=5+10=15\\), output swing \\(=15\\)",
+       "ar": "المسافة نفسها، فالرسم صحيح."
+      },
+      {
+       "t": "With \\(R=100\\ \\Omega\\): \\(\\lambda=0.1\\ \\text{ms}\\)",
+       "ar": "صار أصغر من نص الدورة، فالمكثف يفرغ. الخارج يبدي بسالب 15 ويرجع للصفر قبل ما تنقلب الموجة."
+      }
+     ],
+     "answer": "\\(V_o\\) goes between \\(0\\) and \\(-15\\ \\text{V}\\). With \\(100\\ \\Omega\\) it starts at \\(-15\\ \\text{V}\\) and falls back to zero"
+    },
+    {
+     "use": "منظم الزينر",
+     "q": "A Zener diode with \\(V_Z=5\\ \\text{V}\\) is reverse-biased by a 12 V source. Its maximum power is 2 W. Find: a) the maximum Zener current, b) the minimum \\(R_S\\), c) the load current for \\(R_L=1\\ \\text{k}\\Omega\\).",
+     "ar": "زينر 5 فولت، مصدر 12 فولت، وأقصى قدرة 2 واط. جد أعلى تيار، وأقل مقاومة توالي، وتيار الحمل.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle I_{Z,max}=\\frac{P_Z}{V_Z}=\\frac{2}{5}=400\\ \\text{mA}\\)",
+       "ar": "القدرة على الفولتية."
+      },
+      {
+       "t": "\\(\\displaystyle R_S=\\frac{V_S-V_Z}{I_Z}=\\frac{12-5}{0.4}=17.5\\ \\Omega\\)",
+       "ar": "الفرق بين المصدر والزينر ينزل على RS."
+      },
+      {
+       "t": "\\(\\displaystyle I_L=\\frac{V_Z}{R_L}=\\frac{5}{1000}=5\\ \\text{mA}\\)",
+       "ar": "فولتية الحمل هي فولتية الزينر."
+      }
+     ],
+     "answer": "\\(400\\ \\text{mA}\\), \\(17.5\\ \\Omega\\), \\(5\\ \\text{mA}\\)"
+    }
+   ]
+  }
+ ],
+ "laws": {
+  "note": "كل قوانين المادة سوا، ويا شوكت تستعمل كل واحد."
+ },
+ "gallery": {
+  "note": "كل الرسوم التوضيحية سوا."
+ },
+ "compare": {
+  "note": "هاي المقارنات من الملازم، وأهمهن للامتحان الأمامي والعكسي.",
+  "tables": [
+   {
+    "a": "Forward bias",
+    "b": "Reverse bias",
+    "rows": [
+     [
+      "Battery (+) goes to",
+      "P",
+      "N",
+      "موجب البطارية على",
+      "P",
+      "N"
+     ],
+     [
+      "Depletion layer",
+      "Thin",
+      "Wider",
+      "طبقة الاستنزاف",
+      "رقيقة",
+      "أعرض"
+     ],
+     [
+      "Resistance",
+      "Low",
+      "Very high",
+      "المقاومة",
+      "قليلة",
+      "عالية كلش"
+     ],
+     [
+      "Current",
+      "Large, majority carriers",
+      "A few µA, minority carriers",
+      "التيار",
+      "كبير، من الأغلبية",
+      "صغير كلش، من الأقلية"
+     ],
+     [
+      "Ideal diode acts as",
+      "Short circuit",
+      "Open circuit",
+      "الدايود المثالي يصير",
+      "سلك",
+      "قطع"
+     ]
+    ]
+   },
+   {
+    "a": "Donor (N-type)",
+    "b": "Acceptor (P-type)",
+    "rows": [
+     [
+      "Outer electrons",
+      "5",
+      "3",
+      "إلكترونات آخر مدار",
+      "5",
+      "3"
+     ],
+     [
+      "What it does",
+      "Gives an extra electron",
+      "Accepts an electron",
+      "شيسوي",
+      "ينطي إلكترون زايد",
+      "ياخذ إلكترون"
+     ],
+     [
+      "Fixed ion becomes",
+      "Positive",
+      "Negative",
+      "أيونه الثابت يصير",
+      "موجب",
+      "سالب"
+     ]
+    ]
+   },
+   {
+    "a": "Diffusion",
+    "b": "Drift",
+    "rows": [
+     [
+      "Cause",
+      "Difference in concentration",
+      "Electric field of the ions",
+      "السبب",
+      "فرق التركيز",
+      "مجال الأيونات"
+     ],
+     [
+      "Holes move",
+      "P to N",
+      "N to P",
+      "الفجوات تمشي",
+      "من P إلى N",
+      "من N إلى P"
+     ],
+     [
+      "Electrons move",
+      "N to P",
+      "P to N",
+      "الإلكترونات تمشي",
+      "من N إلى P",
+      "من P إلى N"
+     ]
+    ]
+   },
+   {
+    "a": "Clipper",
+    "b": "Clamper",
+    "rows": [
+     [
+      "What it does",
+      "Cuts part of the wave",
+      "Shifts the whole wave",
+      "شيسوي",
+      "يقص جزء من الموجة",
+      "يحرك الموجة كلها"
+     ],
+     [
+      "Parts",
+      "Diode, resistor, battery",
+      "Diode, capacitor, resistor, battery",
+      "مكوناته",
+      "دايود ومقاومة وبطارية",
+      "نفسهن ويا مكثف"
+     ],
+     [
+      "Swing",
+      "Becomes smaller",
+      "Stays the same",
+      "المدى من جوه لفوگ",
+      "يقل",
+      "يبقى نفسه"
+     ]
+    ]
+   },
+   {
+    "a": "Insulator",
+    "b": "Semiconductor",
+    "rows": [
+     [
+      "Energy gap",
+      "Very wide, > 5 eV",
+      "Narrow: Si 1.1 eV, Ge 0.67 eV",
+      "الفجوة",
+      "كلش عريضة",
+      "ضيقة"
+     ],
+     [
+      "Valence band",
+      "Full",
+      "Full at absolute zero",
+      "حزمة التكافؤ",
+      "مليانة",
+      "مليانة بالصفر المطلق"
+     ],
+     [
+      "Conduction band",
+      "Empty",
+      "Empty at absolute zero",
+      "حزمة التوصيل",
+      "فارغة",
+      "فارغة بالصفر المطلق"
+     ]
+    ]
+   }
+  ]
+ },
+ "draw": {
+  "note": "",
+  "figures": [
+   {
+    "id": "atm",
+    "lecture": "1",
+    "height": 230,
+    "title": "Parts of the atom",
+    "ar": "النواة بالوسط بيها بروتونات ونيوترونات، والإلكترونات تدور حولها.",
+    "on": [
+     "Parts of the atom"
+    ],
+    "shapes": [
+     [
+      "circle",
+      200,
+      115,
+      54
+     ],
+     [
+      "dot",
+      254,
+      115,
+      ""
+     ],
+     [
+      "dot",
+      146,
+      115,
+      ""
+     ],
+     [
+      "circle",
+      200,
+      115,
+      96
+     ],
+     [
+      "dot",
+      296,
+      115,
+      ""
+     ],
+     [
+      "dot",
+      200,
+      211,
+      ""
+     ],
+     [
+      "dot",
+      104,
+      115,
+      ""
+     ],
+     [
+      "dot",
+      200,
+      19,
+      ""
+     ],
+     [
+      "circle",
+      200,
+      115,
+      24
+     ],
+     [
+      "text",
+      200,
+      120,
+      "P N"
+     ],
+     [
+      "note",
+      92,
+      30,
+      "electron"
+     ],
+     [
+      "arrow",
+      "M118 34L188 22"
+     ],
+     [
+      "note",
+      350,
+      206,
+      "nucleus"
+     ],
+     [
+      "arrow",
+      "M332 194L222 128"
+     ]
+    ]
+   },
+   {
+    "id": "sym",
+    "lecture": "1",
+    "height": 150,
+    "title": "Reading the isotope symbol",
+    "ar": "الفوگ A العدد الكتلي، والجوه Z عدد البروتونات. الأركون: 40 ناقص 18 يطلع 22 نيوترون.",
+    "on": [
+     "Reading the symbol"
+    ],
+    "shapes": [
+     [
+      "frame",
+      152,
+      27,
+      96,
+      96
+     ],
+     [
+      "text",
+      210,
+      82,
+      "Ar"
+     ],
+     [
+      "text",
+      178,
+      56,
+      "40"
+     ],
+     [
+      "text",
+      178,
+      108,
+      "18"
+     ],
+     [
+      "note",
+      70,
+      50,
+      "A: mass number"
+     ],
+     [
+      "arrow",
+      "M118 50H160"
+     ],
+     [
+      "note",
+      70,
+      108,
+      "Z: protons"
+     ],
+     [
+      "arrow",
+      "M108 104H160"
+     ],
+     [
+      "note",
+      326,
+      80,
+      "40 − 18 = 22 n"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "iso",
+    "lecture": "1",
+    "height": 170,
+    "title": "Isotopes of carbon",
+    "ar": "البروتونات 6 بالثلاثة، وبس النيوترونات تتغير.",
+    "on": [
+     "Isotopes"
+    ],
+    "shapes": [
+     [
+      "circle",
+      70,
+      70,
+      44
+     ],
+     [
+      "text",
+      70,
+      62,
+      "6 p"
+     ],
+     [
+      "text",
+      70,
+      90,
+      "6 n"
+     ],
+     [
+      "note",
+      70,
+      142,
+      "carbon-12"
+     ],
+     [
+      "circle",
+      200,
+      70,
+      44
+     ],
+     [
+      "text",
+      200,
+      62,
+      "6 p"
+     ],
+     [
+      "text",
+      200,
+      90,
+      "7 n"
+     ],
+     [
+      "note",
+      200,
+      142,
+      "carbon-13"
+     ],
+     [
+      "circle",
+      330,
+      70,
+      44
+     ],
+     [
+      "text",
+      330,
+      62,
+      "6 p"
+     ],
+     [
+      "text",
+      330,
+      90,
+      "8 n"
+     ],
+     [
+      "note",
+      330,
+      142,
+      "carbon-14"
+     ]
+    ]
+   },
+   {
+    "id": "mod",
+    "lecture": "1",
+    "height": 210,
+    "title": "Thomson and Rutherford",
+    "ar": "تومسون: إلكترونات جوه غيمة موجبة. رذرفورد: شحنة بالمركز والإلكترونات تدور حولها.",
+    "on": [
+     "Thomson",
+     "Rutherford"
+    ],
+    "shapes": [
+     [
+      "circle",
+      100,
+      90,
+      66
+     ],
+     [
+      "circle",
+      76,
+      60,
+      9
+     ],
+     [
+      "text",
+      76,
+      60,
+      "−"
+     ],
+     [
+      "circle",
+      122,
+      66,
+      9
+     ],
+     [
+      "text",
+      122,
+      66,
+      "−"
+     ],
+     [
+      "circle",
+      92,
+      104,
+      9
+     ],
+     [
+      "text",
+      92,
+      104,
+      "−"
+     ],
+     [
+      "circle",
+      134,
+      108,
+      9
+     ],
+     [
+      "text",
+      134,
+      108,
+      "−"
+     ],
+     [
+      "circle",
+      66,
+      96,
+      9
+     ],
+     [
+      "text",
+      66,
+      96,
+      "−"
+     ],
+     [
+      "text",
+      100,
+      40,
+      "+"
+     ],
+     [
+      "text",
+      98,
+      80,
+      "+"
+     ],
+     [
+      "text",
+      108,
+      136,
+      "+"
+     ],
+     [
+      "text",
+      46,
+      72,
+      "+"
+     ],
+     [
+      "text",
+      150,
+      84,
+      "+"
+     ],
+     [
+      "circle",
+      300,
+      90,
+      9
+     ],
+     [
+      "text",
+      300,
+      90,
+      "+"
+     ],
+     [
+      "circle",
+      300,
+      90,
+      38
+     ],
+     [
+      "dot",
+      338,
+      90,
+      ""
+     ],
+     [
+      "circle",
+      300,
+      90,
+      66
+     ],
+     [
+      "dot",
+      366,
+      90,
+      ""
+     ],
+     [
+      "dot",
+      267,
+      147.2,
+      ""
+     ],
+     [
+      "dot",
+      267,
+      32.8,
+      ""
+     ],
+     [
+      "note",
+      100,
+      190,
+      "Thomson"
+     ],
+     [
+      "note",
+      300,
+      190,
+      "Rutherford"
+     ]
+    ]
+   },
+   {
+    "id": "jmp",
+    "lecture": "1",
+    "height": 210,
+    "title": "Absorbing and emitting",
+    "ar": "يصعد: يمتص فوتون. ينزل: يبعث فوتون. طاقة الفوتون E = h f.",
+    "on": [
+     "Jumping between orbits",
+     "Planck’s equation"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M60 50H340M60 150H340"
+     ],
+     [
+      "arrow",
+      "M130 150V56"
+     ],
+     [
+      "sum",
+      270,
+      50,
+      270,
+      146
+     ],
+     [
+      "dot",
+      130,
+      150,
+      ""
+     ],
+     [
+      "dot",
+      270,
+      50,
+      ""
+     ],
+     [
+      "note",
+      130,
+      184,
+      "absorbs a photon"
+     ],
+     [
+      "note",
+      270,
+      184,
+      "emits a photon"
+     ],
+     [
+      "text",
+      32,
+      55,
+      "E₂"
+     ],
+     [
+      "text",
+      32,
+      155,
+      "E₁"
+     ],
+     [
+      "text",
+      200,
+      105,
+      "ΔE = h f"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "bf",
+    "lecture": "1",
+    "height": 210,
+    "title": "Two equal forces",
+    "ar": "القوة الطاردة لبره، وقوة الجذب لجوه، ومتساويات حتى المدار يبقى ثابت.",
+    "on": [
+     "Two equal forces"
+    ],
+    "shapes": [
+     [
+      "circle",
+      170,
+      105,
+      76
+     ],
+     [
+      "circle",
+      170,
+      105,
+      9
+     ],
+     [
+      "text",
+      170,
+      105,
+      "+"
+     ],
+     [
+      "dot",
+      246,
+      105,
+      ""
+     ],
+     [
+      "arrow",
+      "M246 105H330"
+     ],
+     [
+      "sum",
+      240,
+      105,
+      190,
+      105
+     ],
+     [
+      "note",
+      340,
+      86,
+      "centrifugal"
+     ],
+     [
+      "note",
+      214,
+      90,
+      "attraction"
+     ],
+     [
+      "dash",
+      "M170 105L116 158"
+     ],
+     [
+      "text",
+      134,
+      126,
+      "r"
+     ],
+     [
+      "text",
+      258,
+      130,
+      "e"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "enr",
+    "lecture": "1",
+    "height": 190,
+    "title": "Smaller orbit, lower energy",
+    "ar": "كل ما قرب الإلكترون من النواة صارت طاقته أوطأ، يعني سالب أكثر.",
+    "on": [
+     "Total energy"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M90 150H310M90 86H310M90 58H310"
+     ],
+     [
+      "dash",
+      "M90 30H310"
+     ],
+     [
+      "text",
+      336,
+      35,
+      "E = 0"
+     ],
+     [
+      "note",
+      56,
+      155,
+      "small r"
+     ],
+     [
+      "note",
+      56,
+      63,
+      "large r"
+     ],
+     [
+      "arrow",
+      "M56 138V78"
+     ],
+     [
+      "text",
+      330,
+      155,
+      "n = 1"
+     ],
+     [
+      "text",
+      330,
+      91,
+      "n = 2"
+     ],
+     [
+      "text",
+      330,
+      63,
+      "n = 3"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "exc",
+    "lecture": "1",
+    "height": 180,
+    "title": "Ground and excited state",
+    "ar": "المستوى الأول هو الأرضي، وكل اللي فوگاه متهيج.",
+    "on": [
+     "Ground state",
+     "Excited state"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M110 144H290M110 80H290M110 50H290M110 34H290"
+     ],
+     [
+      "dot",
+      200,
+      144,
+      ""
+     ],
+     [
+      "arrow",
+      "M200 136V86"
+     ],
+     [
+      "note",
+      56,
+      149,
+      "ground state"
+     ],
+     [
+      "note",
+      56,
+      66,
+      "excited states"
+     ],
+     [
+      "text",
+      316,
+      149,
+      "n = 1"
+     ],
+     [
+      "text",
+      316,
+      85,
+      "n = 2"
+     ],
+     [
+      "text",
+      316,
+      55,
+      "n = 3"
+     ]
+    ]
+   },
+   {
+    "id": "wv",
+    "lecture": "2",
+    "height": 150,
+    "title": "A particle with a wave",
+    "ar": "جسيم سرعته v وياه موجة طولها λ. إذا زادت v يقصر λ.",
+    "on": [
+     "The idea"
+    ],
+    "shapes": [
+     [
+      "dot",
+      60,
+      70,
+      ""
+     ],
+     [
+      "arrow",
+      "M68 70H116"
+     ],
+     [
+      "text",
+      92,
+      58,
+      "v"
+     ],
+     [
+      "curve",
+      "M140 70L142.3 64.9L144.6 60.1L146.9 55.6L149.2 51.6L151.5 48.4L153.8 46L156 44.5L158.3 44L160.6 44.5L162.9 46L165.2 48.4L167.5 51.6L169.8 55.6L172.1 60.1L174.4 64.9L176.7 70L179 75.1L181.3 79.9L183.5 84.4L185.8 88.4L188.1 91.6L190.4 94L192.7 95.5L195 96L197.3 95.5L199.6 94L201.9 91.6L204.2 88.4L206.5 84.4L208.8 79.9L211 75.1L213.3 70L215.6 64.9L217.9 60.1L220.2 55.6L222.5 51.6L224.8 48.4L227.1 46L229.4 44.5L231.7 44L234 44.5L236.3 46L238.5 48.4L240.8 51.6L243.1 55.6L245.4 60.1L247.7 64.9L250 70L252.3 75.1L254.6 79.9L256.9 84.4L259.2 88.4L261.5 91.6L263.8 94L266 95.5L268.3 96L270.6 95.5L272.9 94L275.2 91.6L277.5 88.4L279.8 84.4L282.1 79.9L284.4 75.1L286.7 70L289 64.9L291.3 60.1L293.5 55.6L295.8 51.6L298.1 48.4L300.4 46L302.7 44.5L305 44L307.3 44.5L309.6 46L311.9 48.4L314.2 51.6L316.5 55.6L318.8 60.1L321 64.9L323.3 70L325.6 75.1L327.9 79.9L330.2 84.4L332.5 88.4L334.8 91.6L337.1 94L339.4 95.5L341.7 96L344 95.5L346.3 94L348.5 91.6L350.8 88.4L353.1 84.4L355.4 79.9L357.7 75.1L360 70"
+     ],
+     [
+      "dim",
+      158,
+      112,
+      73.3,
+      "λ"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "fit",
+    "lecture": "2",
+    "height": 220,
+    "title": "Waves fit the orbit",
+    "ar": "المدار الأول يسع موجة وحدة، والثالث يسع ثلاث موجات كاملات.",
+    "on": [
+     "Waves fit the orbit"
+    ],
+    "shapes": [
+     [
+      "dash",
+      "M50 95a60 60 0 1 0 120 0a60 60 0 1 0 -120 0"
+     ],
+     [
+      "curve",
+      "M170 95L170.5 91.8L170.9 88.6L171.1 85.3L171.1 82L171 78.7L170.6 75.3L170 72L169.3 68.6L168.3 65.3L167.2 62L165.8 58.8L164.2 55.6L162.5 52.5L160.6 49.5L158.4 46.6L156.1 43.8L153.6 41.1L151 38.6L148.2 36.2L145.2 34L142.1 32L138.9 30.2L135.5 28.5L132.1 27.1L128.5 25.8L124.9 24.8L121.2 24L117.5 23.5L113.8 23.1L110 23L106.2 23.1L102.5 23.5L98.8 24L95.1 24.8L91.5 25.8L87.9 27.1L84.5 28.5L81.1 30.2L77.9 32L74.8 34L71.8 36.2L69 38.6L66.4 41.1L63.9 43.8L61.6 46.6L59.4 49.5L57.5 52.5L55.8 55.6L54.2 58.8L52.8 62L51.7 65.3L50.7 68.6L50 72L49.4 75.3L49 78.7L48.9 82L48.9 85.3L49.1 88.6L49.5 91.8L50 95L50.7 98.1L51.6 101.1L52.6 104.1L53.8 107L55 109.7L56.5 112.4L58 115L59.6 117.4L61.4 119.8L63.2 122L65.2 124.1L67.2 126.1L69.2 128L71.4 129.8L73.6 131.4L75.8 133L78.1 134.4L80.4 135.7L82.8 136.9L85.2 138L87.6 138.9L90.1 139.8L92.5 140.6L95 141.2L97.5 141.8L100 142.2L102.5 142.6L105 142.8L107.5 143L110 143L112.5 143L115 142.8L117.5 142.6L120 142.2L122.5 141.8L125 141.2L127.5 140.6L129.9 139.8L132.4 138.9L134.8 138L137.2 136.9L139.6 135.7L141.9 134.4L144.2 133L146.4 131.4L148.6 129.8L150.8 128L152.8 126.1L154.8 124.1L156.8 122L158.6 119.8L160.4 117.4L162 115L163.5 112.4L165 109.7L166.2 107L167.4 104.1L168.4 101.1L169.3 98.1L170 95Z"
+     ],
+     [
+      "circle",
+      110,
+      95,
+      9
+     ],
+     [
+      "text",
+      110,
+      95,
+      "+"
+     ],
+     [
+      "text",
+      110,
+      204,
+      "n = 1"
+     ],
+     [
+      "dash",
+      "M230 95a60 60 0 1 0 120 0a60 60 0 1 0 -120 0"
+     ],
+     [
+      "curve",
+      "M350 95L351.8 91.8L353.4 88.3L354.6 84.8L355.6 81.1L356.2 77.3L356.3 73.5L356 69.7L355.2 66L354 62.4L352.4 59L350.3 55.9L347.8 53L344.9 50.5L341.8 48.4L338.4 46.6L334.9 45.2L331.2 44.1L327.4 43.5L323.7 43.1L320 43L316.4 43.2L312.9 43.6L309.5 44.1L306.4 44.6L303.3 45.2L300.5 45.8L297.7 46.3L295.1 46.7L292.5 46.9L290 47L287.5 46.9L284.9 46.7L282.3 46.3L279.5 45.8L276.7 45.2L273.6 44.6L270.5 44.1L267.1 43.6L263.6 43.2L260 43L256.3 43.1L252.6 43.5L248.8 44.1L245.1 45.2L241.6 46.6L238.2 48.4L235.1 50.5L232.2 53L229.7 55.9L227.6 59L226 62.4L224.8 66L224 69.7L223.7 73.5L223.8 77.3L224.4 81.1L225.4 84.8L226.6 88.3L228.2 91.8L230 95L232 98L234 100.9L236.1 103.5L238.2 106L240.2 108.3L242.2 110.5L244 112.7L245.6 114.8L247.1 116.9L248.4 119L249.6 121.2L250.7 123.6L251.7 126L252.6 128.7L253.6 131.4L254.6 134.3L255.7 137.4L256.9 140.5L258.3 143.7L260 147L261.9 150.1L264.1 153.2L266.5 156.1L269.3 158.8L272.3 161.2L275.5 163.2L278.9 164.8L282.5 166L286.2 166.8L290 167L293.8 166.8L297.5 166L301.1 164.8L304.5 163.2L307.7 161.2L310.7 158.8L313.5 156.1L315.9 153.2L318.1 150.1L320 147L321.7 143.7L323.1 140.5L324.3 137.4L325.4 134.3L326.4 131.4L327.4 128.7L328.3 126L329.3 123.6L330.4 121.2L331.6 119L332.9 116.9L334.4 114.8L336 112.7L337.8 110.5L339.8 108.3L341.8 106L343.9 103.5L346 100.9L348 98L350 95Z"
+     ],
+     [
+      "circle",
+      290,
+      95,
+      9
+     ],
+     [
+      "text",
+      290,
+      95,
+      "+"
+     ],
+     [
+      "text",
+      290,
+      204,
+      "n = 3"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "trn",
+    "lecture": "2",
+    "height": 180,
+    "title": "Electron transition",
+    "ar": "الإلكترون ينزل من Ei إلى Ef، والفرق يطلع فوتون.",
+    "on": [
+     "Electron transition"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M80 44H230M80 140H230"
+     ],
+     [
+      "sum",
+      155,
+      44,
+      155,
+      136
+     ],
+     [
+      "dot",
+      155,
+      44,
+      ""
+     ],
+     [
+      "text",
+      54,
+      49,
+      "E_i"
+     ],
+     [
+      "text",
+      54,
+      145,
+      "E_f"
+     ],
+     [
+      "curve",
+      "M190 92L190.9 89.4L191.9 87L192.8 84.9L193.8 83.3L194.7 82.3L195.6 82L196.6 82.3L197.5 83.3L198.4 84.9L199.4 87L200.3 89.4L201.3 92L202.2 94.6L203.1 97L204.1 99.1L205 100.7L205.9 101.7L206.9 102L207.8 101.7L208.8 100.7L209.7 99.1L210.6 97L211.6 94.6L212.5 92L213.4 89.4L214.4 87L215.3 84.9L216.3 83.3L217.2 82.3L218.1 82L219.1 82.3L220 83.3L220.9 84.9L221.9 87L222.8 89.4L223.8 92L224.7 94.6L225.6 97L226.6 99.1L227.5 100.7L228.4 101.7L229.4 102L230.3 101.7L231.3 100.7L232.2 99.1L233.1 97L234.1 94.6L235 92L235.9 89.4L236.9 87L237.8 84.9L238.8 83.3L239.7 82.3L240.6 82L241.6 82.3L242.5 83.3L243.4 84.9L244.4 87L245.3 89.4L246.3 92L247.2 94.6L248.1 97L249.1 99.1L250 100.7L250.9 101.7L251.9 102L252.8 101.7L253.8 100.7L254.7 99.1L255.6 97L256.6 94.6L257.5 92L258.4 89.4L259.4 87L260.3 84.9L261.3 83.3L262.2 82.3L263.1 82L264.1 82.3L265 83.3L265.9 84.9L266.9 87L267.8 89.4L268.8 92L269.7 94.6L270.6 97L271.6 99.1L272.5 100.7L273.4 101.7L274.4 102L275.3 101.7L276.3 100.7L277.2 99.1L278.1 97L279.1 94.6L280 92"
+     ],
+     [
+      "arrow",
+      "M280 92H300"
+     ],
+     [
+      "note",
+      330,
+      97,
+      "photon hf"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "bnd",
+    "lecture": "2",
+    "height": 210,
+    "title": "The two bands and the gap",
+    "ar": "الإلكترون يحتاج طاقة Eg حتى يعبر من حزمة التكافؤ لحزمة التوصيل.",
+    "on": [
+     "Valence band",
+     "Conduction band",
+     "Forbidden gap",
+     "How an electron jumps"
+    ],
+    "shapes": [
+     [
+      "box",
+      200,
+      40,
+      240,
+      44,
+      "Conduction band"
+     ],
+     [
+      "box",
+      200,
+      170,
+      240,
+      44,
+      "Valence band"
+     ],
+     [
+      "both",
+      "M120 64V146"
+     ],
+     [
+      "text",
+      98,
+      110,
+      "E_g"
+     ],
+     [
+      "dot",
+      250,
+      142,
+      ""
+     ],
+     [
+      "arrow",
+      "M250 136V68"
+     ],
+     [
+      "note",
+      196,
+      110,
+      "forbidden gap"
+     ],
+     [
+      "text",
+      52,
+      66,
+      "E_c"
+     ],
+     [
+      "text",
+      52,
+      154,
+      "E_v"
+     ]
+    ]
+   },
+   {
+    "id": "mat",
+    "lecture": "2",
+    "height": 240,
+    "title": "Insulator, semiconductor, conductor",
+    "ar": "الفجوة عريضة بالعازل، وضيقة بشبه الموصل، وماكو بالموصل.",
+    "on": [
+     "Insulator",
+     "Semiconductor",
+     "Conductor"
+    ],
+    "shapes": [
+     [
+      "frame",
+      18,
+      24,
+      96,
+      36
+     ],
+     [
+      "frame",
+      18,
+      152,
+      96,
+      38
+     ],
+     [
+      "frame",
+      152,
+      50,
+      96,
+      36
+     ],
+     [
+      "frame",
+      152,
+      120,
+      96,
+      38
+     ],
+     [
+      "frame",
+      286,
+      72,
+      96,
+      40
+     ],
+     [
+      "frame",
+      286,
+      100,
+      96,
+      40
+     ],
+     [
+      "text",
+      66,
+      111,
+      "wide gap"
+     ],
+     [
+      "text",
+      200,
+      108,
+      "narrow"
+     ],
+     [
+      "text",
+      334,
+      64,
+      "overlap"
+     ],
+     [
+      "dot",
+      36,
+      171,
+      ""
+     ],
+     [
+      "dot",
+      56,
+      171,
+      ""
+     ],
+     [
+      "dot",
+      76,
+      171,
+      ""
+     ],
+     [
+      "dot",
+      96,
+      171,
+      ""
+     ],
+     [
+      "dot",
+      170,
+      139,
+      ""
+     ],
+     [
+      "dot",
+      190,
+      139,
+      ""
+     ],
+     [
+      "dot",
+      210,
+      139,
+      ""
+     ],
+     [
+      "dot",
+      230,
+      139,
+      ""
+     ],
+     [
+      "dot",
+      185,
+      68,
+      ""
+     ],
+     [
+      "dot",
+      215,
+      68,
+      ""
+     ],
+     [
+      "dot",
+      304,
+      106,
+      ""
+     ],
+     [
+      "dot",
+      324,
+      106,
+      ""
+     ],
+     [
+      "dot",
+      344,
+      106,
+      ""
+     ],
+     [
+      "dot",
+      364,
+      106,
+      ""
+     ],
+     [
+      "note",
+      66,
+      222,
+      "insulator"
+     ],
+     [
+      "note",
+      200,
+      222,
+      "semiconductor"
+     ],
+     [
+      "note",
+      334,
+      222,
+      "conductor"
+     ]
+    ]
+   },
+   {
+    "id": "fd",
+    "lecture": "2",
+    "height": 210,
+    "title": "Fermi-Dirac function",
+    "ar": "عند Ef الاحتمالية نص. جواه أكبر من نص، وفوگاه أقل.",
+    "on": [
+     "Fermi-Dirac function",
+     "Above or below"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 160H360M50 170V30"
+     ],
+     [
+      "dash",
+      "M205 160V40M50 100H205"
+     ],
+     [
+      "curve",
+      "M50 40.3L55.2 40.4L60.3 40.4L65.5 40.5L70.7 40.7L75.8 40.8L81 41L86.2 41.2L91.3 41.5L96.5 41.8L101.7 42.2L106.8 42.6L112 43.2L117.2 43.9L122.3 44.7L127.5 45.7L132.7 46.9L137.8 48.3L143 50L148.2 52L153.3 54.3L158.5 57L163.7 60.2L168.8 63.7L174 67.8L179.2 72.3L184.3 77.2L189.5 82.5L194.7 88.2L199.8 94L205 100L210.2 106L215.3 111.8L220.5 117.5L225.7 122.8L230.8 127.7L236 132.2L241.2 136.3L246.3 139.8L251.5 143L256.7 145.7L261.8 148L267 150L272.2 151.7L277.3 153.1L282.5 154.3L287.7 155.3L292.8 156.1L298 156.8L303.2 157.4L308.3 157.8L313.5 158.2L318.7 158.5L323.8 158.8L329 159L334.2 159.2L339.3 159.3L344.5 159.5L349.7 159.6L354.8 159.6L360 159.7"
+     ],
+     [
+      "text",
+      32,
+      45,
+      "1"
+     ],
+     [
+      "text",
+      28,
+      105,
+      "0.5"
+     ],
+     [
+      "text",
+      205,
+      182,
+      "E_F"
+     ],
+     [
+      "note",
+      116,
+      196,
+      "below: f > 0.5"
+     ],
+     [
+      "note",
+      300,
+      196,
+      "above: f < 0.5"
+     ],
+     [
+      "note",
+      372,
+      165,
+      "E"
+     ],
+     [
+      "note",
+      72,
+      24,
+      "f(E)"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "si",
+    "lecture": "2",
+    "height": 190,
+    "title": "Silicon shares its electrons",
+    "ar": "كل ذرة سليكون تتشارك بـ 4 إلكترونات ويا جاراتها.",
+    "on": [
+     "Four outer electrons",
+     "Intrinsic"
+    ],
+    "shapes": [
+     [
+      "circle",
+      200,
+      95,
+      18
+     ],
+     [
+      "text",
+      200,
+      100,
+      "Si"
+     ],
+     [
+      "circle",
+      104,
+      95,
+      18
+     ],
+     [
+      "text",
+      104,
+      100,
+      "Si"
+     ],
+     [
+      "circle",
+      296,
+      95,
+      18
+     ],
+     [
+      "text",
+      296,
+      100,
+      "Si"
+     ],
+     [
+      "circle",
+      200,
+      25,
+      18
+     ],
+     [
+      "text",
+      200,
+      30,
+      "Si"
+     ],
+     [
+      "circle",
+      200,
+      165,
+      18
+     ],
+     [
+      "text",
+      200,
+      170,
+      "Si"
+     ],
+     [
+      "line",
+      "M122 90H182M122 100H182M218 90H278M218 100H278M195 43V77M205 43V77M195 113V147M205 113V147"
+     ],
+     [
+      "dot",
+      152,
+      90,
+      ""
+     ],
+     [
+      "dot",
+      152,
+      100,
+      ""
+     ],
+     [
+      "dot",
+      248,
+      90,
+      ""
+     ],
+     [
+      "dot",
+      248,
+      100,
+      ""
+     ],
+     [
+      "dot",
+      195,
+      60,
+      ""
+     ],
+     [
+      "dot",
+      205,
+      60,
+      ""
+     ],
+     [
+      "dot",
+      195,
+      130,
+      ""
+     ],
+     [
+      "dot",
+      205,
+      130,
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "dop",
+    "lecture": "2",
+    "height": 210,
+    "title": "Donor and acceptor",
+    "ar": "المانح عنده إلكترون زايد حر. المستقبل ناقصه إلكترون، فيترك فجوة.",
+    "on": [
+     "Donor",
+     "Acceptor"
+    ],
+    "shapes": [
+     [
+      "circle",
+      100,
+      85,
+      20
+     ],
+     [
+      "text",
+      100,
+      90,
+      "As"
+     ],
+     [
+      "dot",
+      140,
+      85,
+      ""
+     ],
+     [
+      "dot",
+      100,
+      45,
+      ""
+     ],
+     [
+      "dot",
+      60,
+      85,
+      ""
+     ],
+     [
+      "dot",
+      100,
+      125,
+      ""
+     ],
+     [
+      "circle",
+      300,
+      85,
+      20
+     ],
+     [
+      "text",
+      300,
+      90,
+      "3 e"
+     ],
+     [
+      "dot",
+      340,
+      85,
+      ""
+     ],
+     [
+      "dot",
+      300,
+      45,
+      ""
+     ],
+     [
+      "dot",
+      260,
+      85,
+      ""
+     ],
+     [
+      "dot",
+      152,
+      36,
+      ""
+     ],
+     [
+      "arrow",
+      "M158 34H190"
+     ],
+     [
+      "circle",
+      300,
+      125,
+      6
+     ],
+     [
+      "note",
+      100,
+      164,
+      "donor: 5 outer"
+     ],
+     [
+      "note",
+      100,
+      184,
+      "one free electron"
+     ],
+     [
+      "note",
+      300,
+      164,
+      "acceptor: 3 outer"
+     ],
+     [
+      "note",
+      300,
+      184,
+      "one hole"
+     ]
+    ]
+   },
+   {
+    "id": "two",
+    "lecture": "2",
+    "height": 130,
+    "title": "Two currents",
+    "ar": "الإلكترونات تمشي باتجاه، والفجوات بالاتجاه المعاكس.",
+    "on": [
+     "Two currents"
+    ],
+    "shapes": [
+     [
+      "dot",
+      120,
+      45,
+      ""
+     ],
+     [
+      "arrow",
+      "M130 45H250"
+     ],
+     [
+      "note",
+      320,
+      50,
+      "electrons"
+     ],
+     [
+      "circle",
+      280,
+      90,
+      6
+     ],
+     [
+      "sum",
+      270,
+      90,
+      150,
+      90
+     ],
+     [
+      "note",
+      90,
+      95,
+      "holes"
+     ]
+    ]
+   },
+   {
+    "id": "pn",
+    "lecture": "3",
+    "height": 200,
+    "title": "Before and after joining",
+    "ar": "على اليسار: الشحنات تنتشر. على اليمين: بقت أيونات ثابتة بالوسط، وهاي طبقة الاستنزاف.",
+    "on": [
+     "Diffusion"
+    ],
+    "shapes": [
+     [
+      "cell",
+      20,
+      36,
+      150,
+      100
+     ],
+     [
+      "line",
+      "M95 36V136"
+     ],
+     [
+      "text",
+      40,
+      66,
+      "+"
+     ],
+     [
+      "text",
+      66,
+      66,
+      "+"
+     ],
+     [
+      "text",
+      40,
+      94,
+      "+"
+     ],
+     [
+      "text",
+      66,
+      94,
+      "+"
+     ],
+     [
+      "text",
+      40,
+      122,
+      "+"
+     ],
+     [
+      "text",
+      66,
+      122,
+      "+"
+     ],
+     [
+      "text",
+      116,
+      66,
+      "−"
+     ],
+     [
+      "text",
+      142,
+      66,
+      "−"
+     ],
+     [
+      "text",
+      116,
+      94,
+      "−"
+     ],
+     [
+      "text",
+      142,
+      94,
+      "−"
+     ],
+     [
+      "text",
+      116,
+      122,
+      "−"
+     ],
+     [
+      "text",
+      142,
+      122,
+      "−"
+     ],
+     [
+      "arrow",
+      "M80 74H112"
+     ],
+     [
+      "sum",
+      112,
+      104,
+      80,
+      104
+     ],
+     [
+      "text",
+      56,
+      26,
+      "P"
+     ],
+     [
+      "text",
+      134,
+      26,
+      "N"
+     ],
+     [
+      "note",
+      95,
+      168,
+      "diffusion"
+     ],
+     [
+      "cell",
+      230,
+      36,
+      150,
+      100
+     ],
+     [
+      "line",
+      "M280 36V136M305 36V136M330 36V136"
+     ],
+     [
+      "text",
+      244,
+      66,
+      "+"
+     ],
+     [
+      "text",
+      264,
+      66,
+      "+"
+     ],
+     [
+      "text",
+      244,
+      94,
+      "+"
+     ],
+     [
+      "text",
+      264,
+      94,
+      "+"
+     ],
+     [
+      "text",
+      244,
+      122,
+      "+"
+     ],
+     [
+      "text",
+      264,
+      122,
+      "+"
+     ],
+     [
+      "circle",
+      292,
+      60,
+      9
+     ],
+     [
+      "text",
+      292,
+      60,
+      "−"
+     ],
+     [
+      "circle",
+      318,
+      60,
+      9
+     ],
+     [
+      "text",
+      318,
+      60,
+      "+"
+     ],
+     [
+      "circle",
+      292,
+      88,
+      9
+     ],
+     [
+      "text",
+      292,
+      88,
+      "−"
+     ],
+     [
+      "circle",
+      318,
+      88,
+      9
+     ],
+     [
+      "text",
+      318,
+      88,
+      "+"
+     ],
+     [
+      "circle",
+      292,
+      116,
+      9
+     ],
+     [
+      "text",
+      292,
+      116,
+      "−"
+     ],
+     [
+      "circle",
+      318,
+      116,
+      9
+     ],
+     [
+      "text",
+      318,
+      116,
+      "+"
+     ],
+     [
+      "text",
+      346,
+      66,
+      "−"
+     ],
+     [
+      "text",
+      366,
+      66,
+      "−"
+     ],
+     [
+      "text",
+      346,
+      94,
+      "−"
+     ],
+     [
+      "text",
+      366,
+      94,
+      "−"
+     ],
+     [
+      "text",
+      346,
+      122,
+      "−"
+     ],
+     [
+      "text",
+      366,
+      122,
+      "−"
+     ],
+     [
+      "note",
+      305,
+      168,
+      "depletion layer"
+     ]
+    ]
+   },
+   {
+    "id": "ion",
+    "lecture": "3",
+    "height": 170,
+    "title": "Why it stops",
+    "ar": "الانتشار يدفع باتجاه، ومجال الأيونات يدفع بالعكس. متساويات، فالتيار صفر.",
+    "on": [
+     "Why it stops"
+    ],
+    "shapes": [
+     [
+      "cell",
+      60,
+      30,
+      280,
+      56
+     ],
+     [
+      "line",
+      "M180 30V86M220 30V86"
+     ],
+     [
+      "text",
+      110,
+      64,
+      "P"
+     ],
+     [
+      "text",
+      290,
+      64,
+      "N"
+     ],
+     [
+      "circle",
+      190,
+      58,
+      9
+     ],
+     [
+      "text",
+      190,
+      58,
+      "−"
+     ],
+     [
+      "circle",
+      210,
+      58,
+      9
+     ],
+     [
+      "text",
+      210,
+      58,
+      "+"
+     ],
+     [
+      "arrow",
+      "M130 116H270"
+     ],
+     [
+      "note",
+      200,
+      108,
+      "diffusion"
+     ],
+     [
+      "sum",
+      270,
+      146,
+      130,
+      146
+     ],
+     [
+      "note",
+      200,
+      140,
+      "drift"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "bar",
+    "lecture": "3",
+    "height": 180,
+    "title": "Barrier voltage",
+    "ar": "لازم الشحنة تصعد هذا الحاجز حتى تعبر. ارتفاعه VB.",
+    "on": [
+     "Typical values",
+     "Barrier voltage equation"
+    ],
+    "shapes": [
+     [
+      "curve",
+      "M40 140H160C190 140 200 50 230 50H360"
+     ],
+     [
+      "both",
+      "M262 54V136"
+     ],
+     [
+      "dash",
+      "M160 140H360"
+     ],
+     [
+      "text",
+      290,
+      100,
+      "V_B"
+     ],
+     [
+      "note",
+      90,
+      164,
+      "P side"
+     ],
+     [
+      "note",
+      320,
+      40,
+      "N side"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "fwd",
+    "lecture": "3",
+    "height": 210,
+    "title": "Forward bias",
+    "ar": "الموجب على P: الشحنات تندفع للوصلة ويمر التيار.",
+    "on": [
+     "Connection"
+    ],
+    "shapes": [
+     [
+      "cell",
+      110,
+      30,
+      180,
+      60
+     ],
+     [
+      "line",
+      "M194 30V90M206 30V90M110 60H50V160H170M230 160H350V60H290"
+     ],
+     [
+      "line",
+      "M170 160H195M195 145V175M205 153V167M205 160H230"
+     ],
+     [
+      "text",
+      134,
+      65,
+      "P"
+     ],
+     [
+      "text",
+      266,
+      65,
+      "N"
+     ],
+     [
+      "arrow",
+      "M148 60H186"
+     ],
+     [
+      "sum",
+      252,
+      60,
+      214,
+      60
+     ],
+     [
+      "text",
+      230,
+      142,
+      "−"
+     ],
+     [
+      "text",
+      170,
+      142,
+      "+"
+     ],
+     [
+      "note",
+      200,
+      200,
+      "thin layer, large current"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "rev",
+    "lecture": "3",
+    "height": 210,
+    "title": "Reverse bias",
+    "ar": "السالب على P: الشحنات تبتعد وطبقة الاستنزاف تعرض، فما يمر تيار.",
+    "on": [
+     "Reverse connection",
+     "What happens in reverse"
+    ],
+    "shapes": [
+     [
+      "cell",
+      110,
+      30,
+      180,
+      60
+     ],
+     [
+      "line",
+      "M170 30V90M230 30V90M110 60H50V160H170M230 160H350V60H290M170 160H195M195 153V167M205 145V175M205 160H230"
+     ],
+     [
+      "text",
+      154,
+      82,
+      "P"
+     ],
+     [
+      "text",
+      246,
+      82,
+      "N"
+     ],
+     [
+      "sum",
+      164,
+      52,
+      120,
+      52
+     ],
+     [
+      "arrow",
+      "M236 52H280"
+     ],
+     [
+      "text",
+      170,
+      142,
+      "−"
+     ],
+     [
+      "text",
+      230,
+      142,
+      "+"
+     ],
+     [
+      "note",
+      200,
+      65,
+      "wide"
+     ],
+     [
+      "note",
+      200,
+      200,
+      "wide layer, almost no current"
+     ]
+    ]
+   },
+   {
+    "id": "vi",
+    "lecture": "3",
+    "height": 250,
+    "title": "V-I curve of the diode",
+    "ar": "أمامي: بعد Vth يصعد التيار بسرعة. عكسي: تيار صغير ثابت، وبعد VBR ينهار.",
+    "on": [
+     "Threshold voltage",
+     "Boltzmann’s diode equation",
+     "Breakdown voltage"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M30 130H380M210 230V20"
+     ],
+     [
+      "curve",
+      "M210 130H250C272 130 280 90 290 26"
+     ],
+     [
+      "curve",
+      "M210 130C200 142 190 142 180 142H92C78 142 74 170 72 226"
+     ],
+     [
+      "text",
+      210,
+      14,
+      "I"
+     ],
+     [
+      "note",
+      388,
+      122,
+      "V"
+     ],
+     [
+      "dash",
+      "M256 130V160"
+     ],
+     [
+      "text",
+      260,
+      176,
+      "V_th"
+     ],
+     [
+      "dash",
+      "M78 142V112"
+     ],
+     [
+      "text",
+      74,
+      104,
+      "V_BR"
+     ],
+     [
+      "note",
+      146,
+      162,
+      "I₀ (small)"
+     ],
+     [
+      "note",
+      330,
+      60,
+      "forward"
+     ],
+     [
+      "note",
+      120,
+      206,
+      "breakdown"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "ge",
+    "lecture": "3",
+    "height": 210,
+    "title": "Ge and Si",
+    "ar": "الجرمانيوم يبدي يوصل قبل السليكون.",
+    "on": [
+     "Forward resistance"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 170H370M50 180V24"
+     ],
+     [
+      "curve",
+      "M50 170H128C142 168 150 100 158 34"
+     ],
+     [
+      "curve",
+      "M50 170H246C262 168 272 100 280 34"
+     ],
+     [
+      "dash",
+      "M50 130H267M146 130V170M263 130V170"
+     ],
+     [
+      "text",
+      28,
+      135,
+      "20"
+     ],
+     [
+      "note",
+      70,
+      20,
+      "mA"
+     ],
+     [
+      "text",
+      158,
+      24,
+      "Ge"
+     ],
+     [
+      "text",
+      282,
+      24,
+      "Si"
+     ],
+     [
+      "note",
+      144,
+      190,
+      "0.36 V"
+     ],
+     [
+      "note",
+      264,
+      190,
+      "0.8 V"
+     ],
+     [
+      "note",
+      384,
+      175,
+      "V"
+     ],
+     [
+      "dot",
+      146,
+      130,
+      ""
+     ],
+     [
+      "dot",
+      263,
+      130,
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "sy",
+    "lecture": "4",
+    "height": 130,
+    "title": "Symbol",
+    "ar": "التيار يمر ويا اتجاه السهم بس.",
+    "on": [
+     "Symbol"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M90 60H170M230 60H310"
+     ],
+     [
+      "line",
+      "M170 60L190 60M210 60L230 60"
+     ],
+     [
+      "poly",
+      "M190 49L190 71L210 60Z"
+     ],
+     [
+      "line",
+      "M210 48L210 72"
+     ],
+     [
+      "text",
+      66,
+      65,
+      "+"
+     ],
+     [
+      "text",
+      334,
+      65,
+      "−"
+     ],
+     [
+      "note",
+      100,
+      100,
+      "anode"
+     ],
+     [
+      "note",
+      300,
+      100,
+      "cathode"
+     ]
+    ]
+   },
+   {
+    "id": "idl",
+    "lecture": "4",
+    "height": 190,
+    "title": "Ideal diode: wire or cut",
+    "ar": "أمامي يصير سلك، وعكسي يصير قطع.",
+    "on": [
+     "Forward: short circuit",
+     "Reverse: open circuit"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 46L70 46M90 46L110 46"
+     ],
+     [
+      "poly",
+      "M70 35L70 57L90 46Z"
+     ],
+     [
+      "line",
+      "M90 34L90 58"
+     ],
+     [
+      "arrow",
+      "M50 80H110"
+     ],
+     [
+      "both",
+      "M140 46H200"
+     ],
+     [
+      "line",
+      "M240 46H340"
+     ],
+     [
+      "note",
+      80,
+      24,
+      "forward"
+     ],
+     [
+      "note",
+      290,
+      30,
+      "short circuit, 0 V"
+     ],
+     [
+      "line",
+      "M110 140L90 140M70 140L50 140"
+     ],
+     [
+      "poly",
+      "M90 151L90 129L70 140Z"
+     ],
+     [
+      "line",
+      "M70 152L70 128"
+     ],
+     [
+      "arrow",
+      "M50 174H110"
+     ],
+     [
+      "both",
+      "M140 140H200"
+     ],
+     [
+      "line",
+      "M240 140H274M306 140H340"
+     ],
+     [
+      "note",
+      80,
+      118,
+      "reverse"
+     ],
+     [
+      "note",
+      290,
+      122,
+      "open circuit, 0 A"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "real",
+    "lecture": "4",
+    "height": 200,
+    "title": "Real diode, forward",
+    "ar": "ما يمر تيار لحد VK، وبعدها يصعد بخط مايل ميله ينطيك المقاومة.",
+    "on": [
+     "Forward model",
+     "Dynamic resistance"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M30 150H190M60 160V24"
+     ],
+     [
+      "curve",
+      "M30 150H120L160 34"
+     ],
+     [
+      "text",
+      120,
+      172,
+      "V_K"
+     ],
+     [
+      "note",
+      60,
+      18,
+      "I"
+     ],
+     [
+      "note",
+      198,
+      155,
+      "V"
+     ],
+     [
+      "line",
+      "M210 90L230 90M250 90L270 90"
+     ],
+     [
+      "poly",
+      "M230 79L230 101L250 90Z"
+     ],
+     [
+      "line",
+      "M250 78L250 102"
+     ],
+     [
+      "line",
+      "M270 90H288M288 78V102M296 84V96M296 90H310"
+     ],
+     [
+      "res",
+      340,
+      90,
+      ""
+     ],
+     [
+      "note",
+      240,
+      64,
+      "ideal"
+     ],
+     [
+      "note",
+      292,
+      64,
+      "V_K"
+     ],
+     [
+      "note",
+      340,
+      64,
+      "r_ac"
+     ]
+    ]
+   },
+   {
+    "id": "clp",
+    "lecture": "4",
+    "height": 190,
+    "title": "Clipper at +10 V",
+    "ar": "كل شي فوگ 10 ينقص ويصير خط مستوي، والباقي ما يتغير.",
+    "on": [
+     "What a clipper does",
+     "Parts of a clipper"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 95h130M40 31v128"
+     ],
+     [
+      "note",
+      40,
+      23,
+      "V_in"
+     ],
+     [
+      "note",
+      178,
+      100,
+      "t"
+     ],
+     [
+      "curve",
+      "M40 95L41.3 91.3L42.5 87.7L43.8 84.1L45 80.5L46.3 77L47.5 73.6L48.8 70.2L50 67L51.3 63.9L52.5 60.9L53.8 58.1L55 55.4L56.3 52.9L57.5 50.6L58.8 48.4L60 46.5L61.3 44.8L62.5 43.3L63.8 42L65 40.9L66.3 40.1L67.5 39.5L68.8 39.1L70 39L71.3 39.1L72.5 39.5L73.8 40.1L75 40.9L76.3 42L77.5 43.3L78.8 44.8L80 46.5L81.3 48.4L82.5 50.6L83.8 52.9L85 55.4L86.3 58.1L87.5 60.9L88.8 63.9L90 67L91.3 70.2L92.5 73.6L93.8 77L95 80.5L96.3 84.1L97.5 87.7L98.8 91.3L100 95L101.3 98.7L102.5 102.3L103.8 105.9L105 109.5L106.3 113L107.5 116.4L108.8 119.8L110 123L111.3 126.1L112.5 129.1L113.8 131.9L115 134.6L116.3 137.1L117.5 139.4L118.8 141.6L120 143.5L121.3 145.2L122.5 146.7L123.8 148L125 149.1L126.3 149.9L127.5 150.5L128.8 150.9L130 151L131.3 150.9L132.5 150.5L133.8 149.9L135 149.1L136.3 148L137.5 146.7L138.8 145.2L140 143.5L141.3 141.6L142.5 139.4L143.8 137.1L145 134.6L146.3 131.9L147.5 129.1L148.8 126.1L150 123L151.3 119.8L152.5 116.4L153.8 113L155 109.5L156.3 105.9L157.5 102.3L158.8 98.7L160 95"
+     ],
+     [
+      "arrow",
+      "M190 95H216"
+     ],
+     [
+      "line",
+      "M246 95h130M246 31v128"
+     ],
+     [
+      "note",
+      246,
+      23,
+      "V_o"
+     ],
+     [
+      "note",
+      384,
+      100,
+      "t"
+     ],
+     [
+      "curve",
+      "M246 95L247.3 91.3L248.5 87.7L249.8 84.1L251 83.8L252.3 83.8L253.5 83.8L254.8 83.8L256 83.8L257.3 83.8L258.5 83.8L259.8 83.8L261 83.8L262.3 83.8L263.5 83.8L264.8 83.8L266 83.8L267.3 83.8L268.5 83.8L269.8 83.8L271 83.8L272.3 83.8L273.5 83.8L274.8 83.8L276 83.8L277.3 83.8L278.5 83.8L279.8 83.8L281 83.8L282.3 83.8L283.5 83.8L284.8 83.8L286 83.8L287.3 83.8L288.5 83.8L289.8 83.8L291 83.8L292.3 83.8L293.5 83.8L294.8 83.8L296 83.8L297.3 83.8L298.5 83.8L299.8 83.8L301 83.8L302.3 84.1L303.5 87.7L304.8 91.3L306 95L307.3 98.7L308.5 102.3L309.8 105.9L311 109.5L312.3 113L313.5 116.4L314.8 119.8L316 123L317.3 126.1L318.5 129.1L319.8 131.9L321 134.6L322.3 137.1L323.5 139.4L324.8 141.6L326 143.5L327.3 145.2L328.5 146.7L329.8 148L331 149.1L332.3 149.9L333.5 150.5L334.8 150.9L336 151L337.3 150.9L338.5 150.5L339.8 149.9L341 149.1L342.3 148L343.5 146.7L344.8 145.2L346 143.5L347.3 141.6L348.5 139.4L349.8 137.1L351 134.6L352.3 131.9L353.5 129.1L354.8 126.1L356 123L357.3 119.8L358.5 116.4L359.8 113L361 109.5L362.3 105.9L363.5 102.3L364.8 98.7L366 95"
+     ],
+     [
+      "dash",
+      "M246 83.800H366"
+     ],
+     [
+      "note",
+      228,
+      82,
+      "10"
+     ],
+     [
+      "note",
+      18,
+      44,
+      "50"
+     ],
+     [
+      "note",
+      20,
+      156,
+      "−50"
+     ],
+     [
+      "note",
+      226,
+      156,
+      "−50"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "hwr",
+    "lecture": "4",
+    "height": 180,
+    "title": "Output across D or across R",
+    "ar": "نفس الدائرة: على الدايود يبقى النص الموجب، وعلى المقاومة يبقى النص السالب.",
+    "on": [
+     "Half wave rectifier"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M36 85h140M36 29v112"
+     ],
+     [
+      "note",
+      36,
+      21,
+      "V_o"
+     ],
+     [
+      "note",
+      184,
+      90,
+      "t"
+     ],
+     [
+      "curve",
+      "M36 85L37.4 79L38.7 73.1L40.1 67.4L41.4 62L42.8 57L44.1 52.5L45.5 48.5L46.8 45.2L48.2 42.5L49.5 40.6L50.9 39.4L52.3 39L53.6 39.4L55 40.6L56.3 42.5L57.7 45.2L59 48.5L60.4 52.5L61.7 57L63.1 62L64.4 67.4L65.8 73.1L67.1 79L68.5 85L69.9 85L71.2 85L72.6 85L73.9 85L75.3 85L76.6 85L78 85L79.3 85L80.7 85L82 85L83.4 85L84.8 85L86.1 85L87.5 85L88.8 85L90.2 85L91.5 85L92.9 85L94.2 85L95.6 85L96.9 85L98.3 85L99.6 85L101 85L102.4 79L103.7 73.1L105.1 67.4L106.4 62L107.8 57L109.1 52.5L110.5 48.5L111.8 45.2L113.2 42.5L114.5 40.6L115.9 39.4L117.3 39L118.6 39.4L120 40.6L121.3 42.5L122.7 45.2L124 48.5L125.4 52.5L126.7 57L128.1 62L129.4 67.4L130.8 73.1L132.1 79L133.5 85L134.9 85L136.2 85L137.6 85L138.9 85L140.3 85L141.6 85L143 85L144.3 85L145.7 85L147 85L148.4 85L149.8 85L151.1 85L152.5 85L153.8 85L155.2 85L156.5 85L157.9 85L159.2 85L160.6 85L161.9 85L163.3 85L164.6 85L166 85"
+     ],
+     [
+      "note",
+      100,
+      166,
+      "across the diode"
+     ],
+     [
+      "line",
+      "M236 85h140M236 29v112"
+     ],
+     [
+      "note",
+      236,
+      21,
+      "V_o"
+     ],
+     [
+      "note",
+      384,
+      90,
+      "t"
+     ],
+     [
+      "curve",
+      "M236 85L237.4 85L238.7 85L240.1 85L241.4 85L242.8 85L244.1 85L245.5 85L246.8 85L248.2 85L249.5 85L250.9 85L252.3 85L253.6 85L255 85L256.3 85L257.7 85L259 85L260.4 85L261.7 85L263.1 85L264.4 85L265.8 85L267.1 85L268.5 85L269.9 91L271.2 96.9L272.6 102.6L273.9 108L275.3 113L276.6 117.5L278 121.5L279.3 124.8L280.7 127.5L282 129.4L283.4 130.6L284.8 131L286.1 130.6L287.5 129.4L288.8 127.5L290.2 124.8L291.5 121.5L292.9 117.5L294.2 113L295.6 108L296.9 102.6L298.3 96.9L299.6 91L301 85L302.4 85L303.7 85L305.1 85L306.4 85L307.8 85L309.1 85L310.5 85L311.8 85L313.2 85L314.5 85L315.9 85L317.3 85L318.6 85L320 85L321.3 85L322.7 85L324 85L325.4 85L326.7 85L328.1 85L329.4 85L330.8 85L332.1 85L333.5 85L334.9 91L336.2 96.9L337.6 102.6L338.9 108L340.3 113L341.6 117.5L343 121.5L344.3 124.8L345.7 127.5L347 129.4L348.4 130.6L349.8 131L351.1 130.6L352.5 129.4L353.8 127.5L355.2 124.8L356.5 121.5L357.9 117.5L359.2 113L360.6 108L361.9 102.6L363.3 96.9L364.6 91L366 85"
+     ],
+     [
+      "note",
+      300,
+      166,
+      "across R"
+     ]
+    ]
+   },
+   {
+    "id": "cmp",
+    "lecture": "4",
+    "height": 190,
+    "title": "Clamper moves the wave",
+    "ar": "الشكل نفسه والارتفاع نفسه، بس الموجة كلها نزلت.",
+    "on": [
+     "What a clamper does",
+     "The swing stays the same"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 80h130M40 34v116"
+     ],
+     [
+      "note",
+      40,
+      26,
+      "V_in"
+     ],
+     [
+      "note",
+      178,
+      85,
+      "t"
+     ],
+     [
+      "curve",
+      "M40 60H70V120H100V60H130V120H160"
+     ],
+     [
+      "arrow",
+      "M190 80H216"
+     ],
+     [
+      "line",
+      "M246 80h130M246 34v126"
+     ],
+     [
+      "note",
+      246,
+      26,
+      "V_o"
+     ],
+     [
+      "note",
+      384,
+      85,
+      "t"
+     ],
+     [
+      "curve",
+      "M246 80H276V140H306V80H336V140H366"
+     ],
+     [
+      "note",
+      24,
+      64,
+      "5"
+     ],
+     [
+      "note",
+      20,
+      124,
+      "−10"
+     ],
+     [
+      "note",
+      226,
+      144,
+      "−15"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "cct",
+    "lecture": "4",
+    "height": 200,
+    "title": "Clamper circuit",
+    "ar": "المكثف بالتوالي، والدايود والمقاومة بالتوازي ويا الخارج.",
+    "on": [
+     "Parts of a clamper"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 40H100M160 40H340M200 40V75M200 135V170M280 40V75M280 135V170M40 170H340"
+     ],
+     [
+      "cap",
+      130,
+      40,
+      "C"
+     ],
+     [
+      "res",
+      200,
+      105,
+      "R",
+      1
+     ],
+     [
+      "line",
+      "M280 75L280 95M280 115L280 135"
+     ],
+     [
+      "poly",
+      "M291 95L269 95L280 115Z"
+     ],
+     [
+      "line",
+      "M292 115L268 115"
+     ],
+     [
+      "text",
+      308,
+      110,
+      "D"
+     ],
+     [
+      "both",
+      "M40 52V158"
+     ],
+     [
+      "text",
+      66,
+      110,
+      "V_in"
+     ],
+     [
+      "both",
+      "M340 52V158"
+     ],
+     [
+      "text",
+      364,
+      110,
+      "V_o"
+     ]
+    ]
+   },
+   {
+    "id": "or",
+    "lecture": "4",
+    "height": 200,
+    "title": "OR gate",
+    "ar": "أي مدخل 1 يعبر من الدايود مالته للخارج Y.",
+    "on": [
+     "OR gate"
+    ],
+    "shapes": [
+     [
+      "text",
+      40,
+      45,
+      "A"
+     ],
+     [
+      "text",
+      40,
+      105,
+      "B"
+     ],
+     [
+      "line",
+      "M56 40H90M56 100H90M150 40H190V100H150M190 70H330M250 70V85M250 145V160"
+     ],
+     [
+      "line",
+      "M90 40L110 40M130 40L150 40"
+     ],
+     [
+      "poly",
+      "M110 29L110 51L130 40Z"
+     ],
+     [
+      "line",
+      "M130 28L130 52"
+     ],
+     [
+      "line",
+      "M90 100L110 100M130 100L150 100"
+     ],
+     [
+      "poly",
+      "M110 89L110 111L130 100Z"
+     ],
+     [
+      "line",
+      "M130 88L130 112"
+     ],
+     [
+      "res",
+      250,
+      115,
+      "R",
+      1
+     ],
+     [
+      "gnd",
+      250,
+      160
+     ],
+     [
+      "dot",
+      330,
+      70,
+      ""
+     ],
+     [
+      "text",
+      350,
+      75,
+      "Y"
+     ]
+    ]
+   },
+   {
+    "id": "and",
+    "lecture": "4",
+    "height": 220,
+    "title": "AND gate",
+    "ar": "إذا أي مدخل 0، الدايود مالته يسحب الخارج للصفر.",
+    "on": [
+     "AND gate"
+    ],
+    "shapes": [
+     [
+      "text",
+      40,
+      45,
+      "A"
+     ],
+     [
+      "text",
+      40,
+      105,
+      "B"
+     ],
+     [
+      "line",
+      "M56 40H90M56 100H90M150 40H190V100H150M190 70H330M250 70V85M250 145V165"
+     ],
+     [
+      "line",
+      "M150 40L130 40M110 40L90 40"
+     ],
+     [
+      "poly",
+      "M130 51L130 29L110 40Z"
+     ],
+     [
+      "line",
+      "M110 52L110 28"
+     ],
+     [
+      "line",
+      "M150 100L130 100M110 100L90 100"
+     ],
+     [
+      "poly",
+      "M130 111L130 89L110 100Z"
+     ],
+     [
+      "line",
+      "M110 112L110 88"
+     ],
+     [
+      "res",
+      250,
+      115,
+      "R",
+      1
+     ],
+     [
+      "dot",
+      250,
+      168,
+      ""
+     ],
+     [
+      "note",
+      250,
+      194,
+      "+5 V"
+     ],
+     [
+      "dot",
+      330,
+      70,
+      ""
+     ],
+     [
+      "text",
+      350,
+      75,
+      "Y"
+     ]
+    ]
+   },
+   {
+    "id": "zn",
+    "lecture": "4",
+    "height": 230,
+    "title": "Zener curve",
+    "ar": "بالعكسي، الخط يصير عمودي عند VZ: الفولتية ثابتة والتيار يتغير.",
+    "on": [
+     "What is special"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M30 100H380M240 215V20"
+     ],
+     [
+      "curve",
+      "M240 100H284C300 100 306 70 312 28"
+     ],
+     [
+      "curve",
+      "M240 100C230 108 220 108 210 108H132C122 108 121 130 120 212"
+     ],
+     [
+      "dash",
+      "M121 108V84"
+     ],
+     [
+      "text",
+      116,
+      76,
+      "−V_Z"
+     ],
+     [
+      "note",
+      240,
+      14,
+      "I"
+     ],
+     [
+      "note",
+      388,
+      92,
+      "V"
+     ],
+     [
+      "note",
+      62,
+      170,
+      "constant"
+     ],
+     [
+      "note",
+      62,
+      188,
+      "voltage"
+     ],
+     [
+      "note",
+      346,
+      50,
+      "forward"
+     ]
+    ]
+   },
+   {
+    "id": "reg",
+    "lecture": "4",
+    "height": 230,
+    "title": "Zener regulator",
+    "ar": "RS تحدد التيار، والزينر يثبت الفولتية على الحمل.",
+    "on": [
+     "Regulator circuit"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 40H110M170 40H330V75M220 40V85M220 145V195M330 135V195M50 195H330"
+     ],
+     [
+      "res",
+      140,
+      40,
+      "R_S"
+     ],
+     [
+      "line",
+      "M220 145L220 125M220 105L220 85"
+     ],
+     [
+      "poly",
+      "M209 125L231 125L220 105Z"
+     ],
+     [
+      "line",
+      "M205 110L209 105L231 105L235 100"
+     ],
+     [
+      "text",
+      186,
+      120,
+      "V_Z"
+     ],
+     [
+      "res",
+      330,
+      105,
+      "R_L",
+      1
+     ],
+     [
+      "text",
+      30,
+      45,
+      "+"
+     ],
+     [
+      "text",
+      30,
+      200,
+      "−"
+     ],
+     [
+      "both",
+      "M50 52V184"
+     ],
+     [
+      "text",
+      76,
+      120,
+      "V_S"
+     ],
+     [
+      "arrow",
+      "M250 26H300"
+     ],
+     [
+      "text",
+      276,
+      18,
+      "I_L"
+     ],
+     [
+      "sum",
+      248,
+      92,
+      248,
+      140
+     ],
+     [
+      "text",
+      268,
+      122,
+      "I_Z"
+     ]
+    ],
+    "dup": 1
+   }
+  ]
+ },
+ "words": {
+  "note": "الكلمة اللي تحتها خط منقط بالمخطط، دوس عليها ويطلع معناها. وهنا كلهن سوا."
+ },
+ "abbr": {
+  "note": "الرموز والثوابت اللي تتكرر بالمادة.",
+  "find": "ابحث: Planck أو VB",
+  "groups": [
+   {
+    "h": "Constants",
+    "rows": [
+     [
+      "h",
+      "Planck’s constant = 6.62607 × 10⁻³⁴ J·s"
+     ],
+     [
+      "k",
+      "Boltzmann’s constant = 1.38 × 10⁻²³ J/K"
+     ],
+     [
+      "e",
+      "Electron charge = 1.6 × 10⁻¹⁹ C"
+     ],
+     [
+      "me",
+      "Electron mass = 9.1 × 10⁻³¹ kg"
+     ],
+     [
+      "ε₀",
+      "Permittivity = 8.85 × 10⁻¹² F/m"
+     ],
+     [
+      "R",
+      "Rydberg constant = 1.094779 × 10⁷ 1/m"
+     ],
+     [
+      "eV",
+      "1 eV = 1.6 × 10⁻¹⁹ J"
+     ]
+    ]
+   },
+   {
+    "h": "Symbols",
+    "rows": [
+     [
+      "A",
+      "Mass number"
+     ],
+     [
+      "Z",
+      "Atomic number, or 1/(4πε₀) in Bohr’s equations"
+     ],
+     [
+      "λ",
+      "Wavelength, or the time constant in clampers"
+     ],
+     [
+      "CB, VB",
+      "Conduction band, valence band. In lecture 3, VB is the barrier voltage"
+     ],
+     [
+      "Eg",
+      "Gap energy"
+     ],
+     [
+      "EF",
+      "Fermi level"
+     ],
+     [
+      "Na, Nd",
+      "Acceptor and donor densities"
+     ],
+     [
+      "ni",
+      "Intrinsic carrier density"
+     ],
+     [
+      "Vth, VK",
+      "Threshold (knee) voltage"
+     ],
+     [
+      "I₀",
+      "Reverse saturation (leakage) current"
+     ],
+     [
+      "VBR",
+      "Breakdown voltage"
+     ],
+     [
+      "VZ, PZ",
+      "Zener voltage and power"
+     ],
+     [
+      "HWR",
+      "Half wave rectifier"
+     ]
+    ]
+   }
+  ]
+ }
+}

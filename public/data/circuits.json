@@ -1,0 +1,8462 @@
+{
+ "id": "circuits",
+ "name": "الدوائر الكهربائية",
+ "en": "Electric Circuits I",
+ "also": [
+  "دوائر",
+  "دوائر كهربائية",
+  "دوائر كهربائية 1",
+  "الدوائر",
+  "circuits",
+  "electric circuits"
+ ],
+ "title": "مخططات الدوائر الكهربائية",
+ "neat": true,
+ "note": "من ملزمة د. أحمد محروس، المحاضرات 1 إلى 3، وورقة التمارين. الملزمة ملف واحد، فالتقسيم لثلاثة من عندي. **الأصفر** هو القوانين، والرسم يم كل موضوع. حل المثال بنفسك أول، وبعدها طلع الخطوات وحدة وحدة.",
+ "parts": [
+  {
+   "id": "a",
+   "lectures": [
+    "1",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "id": "1",
+   "n": "1",
+   "title": "Basics, sources and Ohm’s law",
+   "ar": "الأساسيات، المصادر، وقانون أوم",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "صفحات قواعد الدوام والدرجات، وجداول الوحدات الكاملة. تلگى الوحدات بصفحة الاختصارات.",
+   "words": [
+    [
+     "terminal",
+     "طرف العنصر"
+    ],
+    [
+     "passive",
+     "عنصر يستهلك بس، مثل المقاومة"
+    ],
+    [
+     "absorbed",
+     "ممتصة، مستهلكة"
+    ],
+    [
+     "supplied",
+     "مجهزة، منتجة"
+    ],
+    [
+     "polarity",
+     "القطبية، وين الموجب ووين السالب"
+    ],
+    [
+     "reference",
+     "اتجاه نفرضه إحنا"
+    ],
+    [
+     "independent",
+     "مستقل"
+    ],
+    [
+     "dependent",
+     "معتمد على فولتية أو تيار بمكان ثاني"
+    ],
+    [
+     "conductance",
+     "المواصلة، عكس المقاومة"
+    ],
+    [
+     "short circuit",
+     "سلك، مقاومته صفر"
+    ],
+    [
+     "open circuit",
+     "قطع، ما يمر تيار"
+    ]
+   ],
+   "hw": [
+    {
+     "t": "Tutorial sheet, Q1",
+     "q": "Find the power that is absorbed or supplied by the elements.",
+     "ar": "جد قدرة كل عنصر. الجواب النهائي مكتوب بورقة التمارين، فقارن وياه بعد ما تحل.",
+     "fig": {
+      "title": "Tutorial Q1",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M80 40H150"
+       ],
+       [
+        "line",
+        "M230 40H300"
+       ],
+       [
+        "line",
+        "M80 190H300"
+       ],
+       [
+        "line",
+        "M80 40V85M80 145V190"
+       ],
+       [
+        "line",
+        "M80 145L80 131M80 99L80 85"
+       ],
+       [
+        "circle",
+        80,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M80 124L80 106M75 112L80 106L85 112"
+       ],
+       [
+        "text",
+        45.7,
+        120,
+        "3 A"
+       ],
+       [
+        "frame",
+        165,
+        20,
+        50,
+        40
+       ],
+       [
+        "line",
+        "M80 40H165M215 40H300M300 40V95M300 135V190"
+       ],
+       [
+        "text",
+        190,
+        45,
+        "1"
+       ],
+       [
+        "note",
+        152,
+        30,
+        "+"
+       ],
+       [
+        "note",
+        228,
+        30,
+        "−"
+       ],
+       [
+        "text",
+        190,
+        12,
+        "18 V"
+       ],
+       [
+        "frame",
+        280,
+        95,
+        40,
+        40
+       ],
+       [
+        "text",
+        300,
+        120,
+        "2"
+       ],
+       [
+        "note",
+        290,
+        88,
+        "−"
+       ],
+       [
+        "note",
+        290,
+        152,
+        "+"
+       ],
+       [
+        "text",
+        344,
+        120,
+        "6 V"
+       ],
+       [
+        "text",
+        122,
+        120,
+        "12 V"
+       ],
+       [
+        "note",
+        98,
+        104,
+        "+"
+       ],
+       [
+        "note",
+        104,
+        142,
+        "−"
+       ],
+       [
+        "arrow",
+        "M96 30H132"
+       ],
+       [
+        "text",
+        114,
+        22,
+        "3 A"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tutorial sheet, Q3",
+     "q": "Find the power that is absorbed or supplied by the circuit elements. \\(I_x=4\\ \\text{A}\\).",
+     "ar": "جد القدرة لكل عنصر، وانتبه للمصدر المعتمد.",
+     "fig": {
+      "title": "Tutorial Q3",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M90 40H150"
+       ],
+       [
+        "line",
+        "M230 40H290"
+       ],
+       [
+        "line",
+        "M90 190H290"
+       ],
+       [
+        "line",
+        "M90 40V85M90 145V190"
+       ],
+       [
+        "line",
+        "M90 145L90 131M90 99L90 85"
+       ],
+       [
+        "circle",
+        90,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M86 107h8M90 103v8M86 123h8"
+       ],
+       [
+        "text",
+        51.6,
+        120,
+        "24 V"
+       ],
+       [
+        "line",
+        "M290 40V85M290 145V190"
+       ],
+       [
+        "line",
+        "M290 145L290 134M290 96L290 85"
+       ],
+       [
+        "poly",
+        "M290 96L307 115L290 134L273 115Z"
+       ],
+       [
+        "line",
+        "M286 107h8M290 103v8M286 123h8"
+       ],
+       [
+        "text",
+        328.4,
+        120,
+        "4 I_x"
+       ],
+       [
+        "frame",
+        165,
+        20,
+        50,
+        40
+       ],
+       [
+        "line",
+        "M90 40H165M215 40H290"
+       ],
+       [
+        "text",
+        190,
+        45,
+        "1"
+       ],
+       [
+        "note",
+        152,
+        30,
+        "+"
+       ],
+       [
+        "note",
+        228,
+        30,
+        "−"
+       ],
+       [
+        "text",
+        190,
+        12,
+        "8 V"
+       ],
+       [
+        "arrow",
+        "M220 178H160"
+       ],
+       [
+        "note",
+        190,
+        168,
+        "I_x = 4 A"
+       ]
+      ]
+     }
+    }
+   ],
+   "branches": [
+    {
+     "h": "Current and voltage",
+     "items": [
+      {
+       "n": "Two types of current",
+       "en": "DC is constant with time. AC changes with time",
+       "ar": "تيار DC ثابت ويا الزمن. تيار AC يتغير ويا الزمن مثل الموجة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Reference directions",
+       "en": "The arrow and the polarity you draw are only references. A negative result means the opposite direction",
+       "ar": "السهم والقطبية اللي ترسمهن فرض منك. إذا طلع الجواب سالب، يعني الاتجاه الحقيقي عكس اللي رسمته، والرقم صحيح.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 2
+      },
+      {
+       "n": "Voltage",
+       "en": "\\(v=v(+)-v(-)\\)",
+       "ar": "الفولتية: جهد الطرف الموجب ناقص جهد الطرف السالب.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Power and the sign",
+     "items": [
+      {
+       "n": "Passive sign convention",
+       "en": "Current enters the (+) terminal: \\(\\ou{p}=+\\gv{v}\\gv{i}\\). Current enters the (−) terminal: \\(\\ou{p}=-\\gv{v}\\gv{i}\\)",
+       "ar": "أهم قاعدة: شوف التيار منين يدخل. إذا دخل من الموجب، القدرة موجبة. إذا دخل من السالب، حط سالب.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Absorbed or supplied",
+       "en": "\\(p>0\\): absorbed. \\(p<0\\): supplied",
+       "ar": "إذا طلعت القدرة موجبة فالعنصر يستهلك، وإذا سالبة فهو يجهز.",
+       "key": 1,
+       "kind": "when",
+       "ex": 1
+      },
+      {
+       "n": "Resistor",
+       "en": "A resistor always absorbs: \\(p=i^2R\\ge0\\)",
+       "ar": "المقاومة دائماً تستهلك وما تنتج قدرة أبداً، حتى لو التيار بالسالب.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Source",
+       "en": "A source can supply or absorb power",
+       "ar": "المصدر ممكن يجهز وممكن يستهلك، فلا تفرض، احسب الإشارة.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Steps to find the power",
+       "en": "1) For each element, mark the (+) terminal 2) See whether the current enters at (+) or at (−) 3) Multiply v by i with that sign 4) Say absorbed or supplied 5) Check: the sum of all powers is zero",
+       "ar": "1) حدد الطرف الموجب لكل عنصر 2) شوف التيار يدخل من الموجب لو من السالب 3) اضرب الفولتية بالتيار ويا الإشارة 4) اكتب absorbed أو supplied 5) تأكد: مجموع كل القدرات صفر",
+       "key": 1,
+       "kind": "steps",
+       "ex": 1
+      }
+     ]
+    },
+    {
+     "h": "Sources",
+     "items": [
+      {
+       "n": "Independent voltage source",
+       "en": "Fixes the voltage across its terminals, whatever the current",
+       "ar": "مصدر الفولتية: فولتيته ثابتة مهما كان التيار. رمزه دائرة بيها موجب وسالب.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Independent current source",
+       "en": "Fixes the current through it, whatever the voltage",
+       "ar": "مصدر التيار: تياره ثابت مهما كانت الفولتية. رمزه دائرة بيها سهم.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Dependent sources",
+       "en": "A diamond. Its value depends on a voltage or a current somewhere else in the circuit",
+       "ar": "المصدر المعتمد: رمزه معين. قيمته تعتمد على فولتية أو تيار بمكان ثاني بالدائرة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Four types",
+       "en": "VCVS: \\(v_s=\\mu v_x\\), VCCS: \\(i_s=g v_x\\), CCVS: \\(v_s=r i_x\\), CCCS: \\(i_s=\\beta i_x\\)",
+       "ar": "أول حرفين: على شنو يعتمد (V فولتية، C تيار). آخر حرفين: شنو ينطي (VS فولتية، CS تيار).",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Connecting ideal sources",
+     "items": [
+      {
+       "n": "Voltage sources in parallel",
+       "en": "Allowed only if their voltages are equal",
+       "ar": "مصادر الفولتية بالتوازي مسموحة بس إذا متساويات. 10 ويا 10 صحيح، و10 ويا 5 ما يصير.",
+       "key": 1,
+       "kind": "when"
+      },
+      {
+       "n": "Current sources in series",
+       "en": "Allowed only if their currents are equal",
+       "ar": "مصادر التيار بالتوالي مسموحة بس إذا متساويات وبنفس الاتجاه.",
+       "key": 1,
+       "kind": "when"
+      },
+      {
+       "n": "Voltage with current source",
+       "en": "Always allowed",
+       "ar": "مصدر فولتية ويا مصدر تيار يصير دائماً، لأن كل واحد يثبت شي غير الثاني.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Ohm’s law",
+     "items": [
+      {
+       "n": "Ohm’s law",
+       "en": "\\(\\ou{V}=\\gv{I}\\gv{R}\\)",
+       "ar": "الفولتية تتناسب طردياً ويا التيار. وحدة المقاومة أوم Ω، وتساوي فولت على أمبير.",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      },
+      {
+       "n": "Power in a resistor",
+       "en": "\\(\\ou{P}=\\gv{V}\\gv{I}=\\gv{I}^2\\gv{R}=\\dfrac{\\gv{V}^2}{\\gv{R}}\\)",
+       "ar": "ثلاث صيغ لنفس الشي. اختار اللي بيها القيم المعلومة عندك.",
+       "key": 1,
+       "kind": "law",
+       "ex": 4
+      },
+      {
+       "n": "Conductance",
+       "en": "\\(\\ou{G}=\\dfrac{1}{\\gv{R}}\\), \\(I=GV\\), \\(P=GV^2=\\dfrac{I^2}{G}\\)",
+       "ar": "المواصلة: مقلوب المقاومة، ووحدتها سيمنز S.",
+       "key": 1,
+       "kind": "law",
+       "ex": 5
+      },
+      {
+       "n": "Units that match",
+       "en": "\\(\\text{mA}\\times\\text{k}\\Omega=\\text{V}\\), \\(\\text{V}\\times\\text{mA}=\\text{mW}\\)",
+       "ar": "إذا المقاومة بالكيلو والتيار بالملي، الناتج يطلع فولت مباشرة. هذا يوفر عليك وقت بالكويز.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Open circuit",
+       "en": "\\(R=\\infty\\), \\(G=0\\), \\(i=0\\)",
+       "ar": "القطع: ما يمر تيار، بس ممكن تكون عليه فولتية.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Short circuit",
+       "en": "\\(R=0\\), \\(G=\\infty\\), \\(v=0\\)",
+       "ar": "السلك: فولتيته صفر، بس ممكن يمر بيه تيار.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Resistance of a wire",
+     "items": [
+      {
+       "n": "Wire equation",
+       "en": "\\(\\ou{R}=\\dfrac{\\gv{\\rho}\\,\\gv{L}}{\\gv{A}}\\)",
+       "ar": "ρ مقاومية المادة بالـ Ω·m، وL الطول بالمتر، وA مساحة المقطع بالمتر المربع.",
+       "key": 1,
+       "kind": "law",
+       "ex": 7
+      },
+      {
+       "n": "What changes R",
+       "en": "Longer wire: larger R. Thicker wire: smaller R",
+       "ar": "السلك الأطول مقاومته أكبر، والسلك الأعرض مقاومته أقل.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Round wire",
+       "en": "\\(A=\\pi r^2=\\dfrac{\\pi d^2}{4}\\)",
+       "ar": "إذا تضاعف نصف القطر، المساحة تصير أربع مرات، والمقاومة تصير ربع.",
+       "key": 1,
+       "kind": "law",
+       "ex": 9
+      },
+      {
+       "n": "Square millimetres",
+       "en": "\\(1\\ \\text{mm}^2=10^{-6}\\ \\text{m}^2\\)",
+       "ar": "لا تنسى تحول المساحة للمتر المربع. أكثر غلط يصير هنا.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Power of any element",
+     "ar": "قدرة أي عنصر",
+     "t": "\\ou{p}=\\pm\\,\\gv{v}\\,\\gv{i}",
+     "w": "Plus when the current enters the (+) terminal, minus when it enters the (−)",
+     "wAr": "موجب إذا التيار يدخل من الطرف الموجب، وسالب إذا يدخل من السالب.",
+     "fig": "psc",
+     "ex": 1
+    },
+    {
+     "n": "Ohm’s law",
+     "ar": "قانون أوم",
+     "t": "\\ou{V}=\\gv{I}\\,\\gv{R}",
+     "w": "For one resistor, with its own current and its own voltage",
+     "wAr": "لمقاومة وحدة، بتيارها هي وفولتيتها هي.",
+     "fig": "ohm",
+     "ex": 3,
+     "also": [
+      "I=\\frac{V}{R}",
+      "R=\\frac{V}{I}"
+     ]
+    },
+    {
+     "n": "Power in a resistor",
+     "ar": "قدرة المقاومة",
+     "t": "\\ou{P}=\\gv{V}\\gv{I}=\\gv{I}^2\\gv{R}=\\frac{\\gv{V}^2}{\\gv{R}}",
+     "w": "Choose the form whose values you know",
+     "wAr": "اختار الصيغة اللي قيمها معلومة.",
+     "fig": "res1",
+     "ex": 4
+    },
+    {
+     "n": "Conductance",
+     "ar": "المواصلة",
+     "t": "\\ou{G}=\\frac{1}{\\gv{R}}",
+     "w": "When the resistor is given in siemens",
+     "wAr": "من تنطيك المقاومة بالسيمنز.",
+     "fig": "osc",
+     "ex": 5
+    },
+    {
+     "n": "Resistance of a wire",
+     "ar": "مقاومة السلك",
+     "t": "\\ou{R}=\\frac{\\gv{\\rho}\\,\\gv{L}}{\\gv{A}}",
+     "w": "When you have the length, the area and the material",
+     "wAr": "من تعرف الطول والمساحة ونوع المادة.",
+     "fig": "wire",
+     "ex": 7,
+     "also": [
+      "A=\\pi r^2"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "use": "القدرة والإشارة",
+     "q": "Compute the power absorbed or supplied by each element. \\(I_x=4\\ \\text{A}\\), \\(I_{R3}=2\\ \\text{A}\\).",
+     "ar": "جد قدرة كل عنصر، وكل واحد يستهلك لو يجهز.",
+     "fig": {
+      "title": "Power example",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M70 40H112.5M172.5 40H215"
+       ],
+       [
+        "res",
+        142.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        142.5,
+        20,
+        "R₁ 12 V"
+       ],
+       [
+        "note",
+        108.5,
+        56,
+        "+"
+       ],
+       [
+        "note",
+        176.5,
+        56,
+        "−"
+       ],
+       [
+        "line",
+        "M215 40H242.5M302.5 40H330"
+       ],
+       [
+        "line",
+        "M242.5 40L253.5 40M291.5 40L302.5 40"
+       ],
+       [
+        "poly",
+        "M291.5 40L272.5 57L253.5 40L272.5 23Z"
+       ],
+       [
+        "line",
+        "M276.5 40h8M280.5 36v8M260.5 40h8"
+       ],
+       [
+        "text",
+        272.5,
+        20,
+        "1 I_x"
+       ],
+       [
+        "line",
+        "M70 190H330"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 131M70 99L70 85"
+       ],
+       [
+        "circle",
+        70,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M66 107h8M70 103v8M66 123h8"
+       ],
+       [
+        "text",
+        31.6,
+        120,
+        "36 V"
+       ],
+       [
+        "line",
+        "M215 40V85M215 145V190"
+       ],
+       [
+        "res",
+        215,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        245.4,
+        120,
+        "24 V"
+       ],
+       [
+        "note",
+        199,
+        95,
+        "+"
+       ],
+       [
+        "note",
+        199,
+        143,
+        "−"
+       ],
+       [
+        "line",
+        "M330 40V85M330 145V190"
+       ],
+       [
+        "res",
+        330,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        360.4,
+        120,
+        "28 V"
+       ],
+       [
+        "note",
+        314,
+        95,
+        "+"
+       ],
+       [
+        "note",
+        314,
+        143,
+        "−"
+       ],
+       [
+        "dot",
+        215,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        215,
+        190,
+        ""
+       ],
+       [
+        "arrow",
+        "M74 56H112"
+       ],
+       [
+        "note",
+        92,
+        74,
+        "4 A"
+       ],
+       [
+        "note",
+        244,
+        96,
+        "R₂"
+       ],
+       [
+        "note",
+        358,
+        96,
+        "R₃"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(P_{Vs}=36(-4)=-144\\ \\text{W}\\)",
+       "ar": "التيار يطلع من موجب المصدر، يعني يدخل من السالب، فالإشارة سالبة ويجهز."
+      },
+      {
+       "t": "\\(P_{R1}=12(4)=48\\ \\text{W}\\)",
+       "ar": "التيار يدخل من الموجب، فيستهلك."
+      },
+      {
+       "t": "\\(P_{R2}=24(4-2)=48\\ \\text{W}\\)",
+       "ar": "تيار R2 هو الفرق بين 4 و2."
+      },
+      {
+       "t": "\\(P_{Ds}=(1\\times4)(-2)=-8\\ \\text{W}\\)",
+       "ar": "فولتية المصدر المعتمد 1 ضرب 4 تساوي 4 فولت، والتيار يدخل من السالب."
+      },
+      {
+       "t": "\\(P_{R3}=28(2)=56\\ \\text{W}\\)",
+       "ar": "يستهلك."
+      },
+      {
+       "t": "\\(-144+48+48-8+56=0\\)",
+       "ar": "المجموع صفر، فالحل صحيح."
+      }
+     ],
+     "answer": "Supplied: \\(V_s=144\\ \\text{W}\\), dependent source \\(=8\\ \\text{W}\\). Absorbed: \\(48, 48, 56\\ \\text{W}\\)"
+    },
+    {
+     "use": "إشارة التيار",
+     "q": "A \\(10\\ \\Omega\\) resistor is marked + on the left and − on the right. Its voltage is \\(-30\\ \\text{V}\\). Find the left-to-right current and the actual direction.",
+     "ar": "مقاومة 10 أوم، الموجب على اليسار، وفولتيتها سالب 30. جد التيار واتجاهه الحقيقي.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle i=\\frac{v}{R}=\\frac{-30}{10}=-3\\ \\text{A}\\)",
+       "ar": "قانون أوم ويا الإشارة."
+      },
+      {
+       "t": "Actual direction: 3 A from right to left",
+       "ar": "السالب معناه الاتجاه الحقيقي عكس المفروض."
+      },
+      {
+       "t": "\\(p=vi=(-30)(-3)=90\\ \\text{W}\\)",
+       "ar": "القدرة تبقى موجبة، لأن المقاومة دائماً تستهلك."
+      }
+     ],
+     "answer": "\\(i=-3\\ \\text{A}\\), so 3 A flows from right to left"
+    },
+    {
+     "use": "قانون أوم",
+     "q": "A 12 V source is connected to \\(R=2\\ \\text{k}\\Omega\\). Find the current and the power absorbed by the resistor.",
+     "ar": "مصدر 12 فولت ويا مقاومة 2 كيلو أوم. جد التيار والقدرة.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle I=\\frac{V}{R}=\\frac{12}{2\\ \\text{k}\\Omega}=6\\ \\text{mA}\\)",
+       "ar": "فولت على كيلو أوم يطلع ملي أمبير."
+      },
+      {
+       "t": "\\(P=VI=12(6)=72\\ \\text{mW}\\)",
+       "ar": "فولت ضرب ملي أمبير يطلع ملي واط."
+      }
+     ],
+     "answer": "\\(I=6\\ \\text{mA}\\), \\(P=72\\ \\text{mW}\\)"
+    },
+    {
+     "use": "القدرة معلومة",
+     "q": "The power absorbed by a \\(10\\ \\text{k}\\Omega\\) resistor is 3.6 mW. Find the current and the voltage.",
+     "ar": "قدرة مقاومة 10 كيلو أوم هي 3.6 ملي واط. جد التيار والفولتية.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle P=I^2R\\ \\Rightarrow\\ I=\\sqrt{\\frac{P}{R}}\\)",
+       "ar": "القدرة والمقاومة معلومات، فنختار الصيغة اللي بيها I وR."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\sqrt{\\frac{3.6\\times10^{-3}}{10\\times10^{3}}}=0.6\\ \\text{mA}\\)",
+       "ar": "حول للوحدات الأساسية قبل الجذر."
+      },
+      {
+       "t": "\\(V=IR=0.6(10)=6\\ \\text{V}\\)",
+       "ar": "ملي أمبير ضرب كيلو أوم."
+      }
+     ],
+     "answer": "\\(I=0.6\\ \\text{mA}\\), \\(V=6\\ \\text{V}\\)"
+    },
+    {
+     "use": "المواصلة",
+     "q": "A source feeds \\(G=50\\ \\mu\\text{S}\\) with \\(I=0.5\\ \\text{mA}\\). Find the source voltage and the power absorbed.",
+     "ar": "المواصلة 50 مايكرو سيمنز والتيار 0.5 ملي أمبير. جد فولتية المصدر والقدرة.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle R=\\frac1G=\\frac{1}{50\\times10^{-6}}=2\\times10^{4}\\ \\Omega=20\\ \\text{k}\\Omega\\)",
+       "ar": "حول المواصلة لمقاومة."
+      },
+      {
+       "t": "\\(V_s=IR=0.5(20)=10\\ \\text{V}\\)",
+       "ar": "قانون أوم."
+      },
+      {
+       "t": "\\(P=VI=10(0.5)=5\\ \\text{mW}\\)",
+       "ar": "القدرة من الفولتية والتيار."
+      }
+     ],
+     "answer": "\\(V_s=10\\ \\text{V}\\), \\(P=5\\ \\text{mW}\\)"
+    },
+    {
+     "use": "مصدر تيار",
+     "q": "A 4 mA current source feeds a resistor that absorbs 80 mW. Find R and the voltage across it.",
+     "ar": "مصدر تيار 4 ملي أمبير، والمقاومة تستهلك 80 ملي واط. جد المقاومة والفولتية.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle V=\\frac PI=\\frac{80}{4}=20\\ \\text{V}\\)",
+       "ar": "من القدرة والتيار."
+      },
+      {
+       "t": "\\(\\displaystyle R=\\frac VI=\\frac{20}{4\\ \\text{mA}}=5\\ \\text{k}\\Omega\\)",
+       "ar": "قانون أوم."
+      }
+     ],
+     "answer": "\\(V=20\\ \\text{V}\\), \\(R=5\\ \\text{k}\\Omega\\)"
+    },
+    {
+     "use": "مقاومة سلك",
+     "q": "A copper wire is 50 m long with an area of \\(1.0\\ \\text{mm}^2\\) and \\(\\rho=1.72\\times10^{-8}\\ \\Omega\\cdot\\text{m}\\). Find its resistance.",
+     "ar": "سلك نحاس طوله 50 متر ومساحته 1 ملم مربع. جد مقاومته.",
+     "steps": [
+      {
+       "t": "\\(A=1.0\\ \\text{mm}^2=1.0\\times10^{-6}\\ \\text{m}^2\\)",
+       "ar": "حول المساحة أول."
+      },
+      {
+       "t": "\\(\\displaystyle R=\\frac{\\rho L}{A}=\\frac{(1.72\\times10^{-8})(50)}{1.0\\times10^{-6}}=0.86\\ \\Omega\\)",
+       "ar": "عوض. لو تضاعف الطول تتضاعف المقاومة."
+      }
+     ],
+     "answer": "\\(R=0.86\\ \\Omega\\)"
+    },
+    {
+     "use": "ملف",
+     "q": "A coil has 2,000 turns, each 0.8 m long. \\(A=0.8\\ \\text{mm}^2\\) and \\(\\rho=0.02\\ \\mu\\Omega\\cdot\\text{m}\\). Find its resistance, and the current from a 110 V supply.",
+     "ar": "ملف 2000 لفة وكل لفة 0.8 متر. جد مقاومته وتياره من مصدر 110 فولت.",
+     "steps": [
+      {
+       "t": "\\(L=2000(0.8)=1600\\ \\text{m}\\)",
+       "ar": "الطول الكلي: عدد اللفات ضرب طول اللفة."
+      },
+      {
+       "t": "\\(\\displaystyle R=\\frac{(0.02\\times10^{-6})(1600)}{0.8\\times10^{-6}}=40\\ \\Omega\\)",
+       "ar": "عوض بقانون السلك."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac VR=\\frac{110}{40}=2.75\\ \\text{A}\\)",
+       "ar": "قانون أوم."
+      }
+     ],
+     "answer": "\\(R=40\\ \\Omega\\), \\(I=2.75\\ \\text{A}\\)"
+    },
+    {
+     "use": "نسبة",
+     "q": "Two wires have the same length and material. Wire B has twice the radius of wire A. If \\(R_A=16\\ \\Omega\\), find \\(R_B\\).",
+     "ar": "سلكين نفس الطول والمادة، ونصف قطر B ضعف A. جد مقاومة B.",
+     "steps": [
+      {
+       "t": "\\(A=\\pi r^2\\): twice the radius gives 4 times the area",
+       "ar": "المساحة ويا مربع نصف القطر."
+      },
+      {
+       "t": "\\(\\displaystyle R_B=\\frac{R_A}{4}=\\frac{16}{4}=4\\ \\Omega\\)",
+       "ar": "المقاومة عكس المساحة."
+      }
+     ],
+     "answer": "\\(R_B=4\\ \\Omega\\)"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "title": "Series, parallel and reduction",
+   "ar": "التوالي والتوازي والتبسيط",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "صفحة المصادر (Textbook sources)، والأمثلة المتكررة بنفس الفكرة. حطيت من كل فكرة مثال، والباقي بصفحة الأسئلة.",
+   "words": [
+    [
+     "equivalent",
+     "مكافئة، تعوض عن المجموعة كلها"
+    ],
+    [
+     "branch",
+     "فرع"
+    ],
+    [
+     "node",
+     "عقدة، نقطة التقاء"
+    ],
+    [
+     "drop",
+     "هبوط الفولتية على المقاومة"
+    ],
+    [
+     "reduce",
+     "تبسط"
+    ],
+    [
+     "ladder",
+     "دائرة مثل السلم"
+    ]
+   ],
+   "hw": [
+    {
+     "t": "Tutorial sheet, Q13",
+     "q": "Find the equivalent resistance at the terminals A-B.",
+     "ar": "جد المقاومة المكافئة بين A وB. ابدي من أبعد مجموعة عن الطرفين.",
+     "fig": {
+      "title": "Tutorial Q13",
+      "height": 250,
+      "shapes": [
+       [
+        "line",
+        "M50 40H75M135 40H175M235 40H290V60M290 120V140H155V120M155 60V40M220 140V150M220 210V225H50"
+       ],
+       [
+        "res",
+        105,
+        40,
+        ""
+       ],
+       [
+        "text",
+        105,
+        20,
+        "6 kΩ"
+       ],
+       [
+        "res",
+        205,
+        40,
+        ""
+       ],
+       [
+        "text",
+        205,
+        20,
+        "3 kΩ"
+       ],
+       [
+        "res",
+        155,
+        90,
+        "",
+        1
+       ],
+       [
+        "text",
+        120,
+        95,
+        "18 kΩ"
+       ],
+       [
+        "res",
+        290,
+        90,
+        "",
+        1
+       ],
+       [
+        "text",
+        324,
+        95,
+        "6 kΩ"
+       ],
+       [
+        "res",
+        220,
+        180,
+        "",
+        1
+       ],
+       [
+        "text",
+        258,
+        185,
+        "10 kΩ"
+       ],
+       [
+        "dot",
+        155,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        220,
+        140,
+        ""
+       ],
+       [
+        "dot",
+        50,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        50,
+        225,
+        ""
+       ],
+       [
+        "text",
+        34,
+        45,
+        "A"
+       ],
+       [
+        "text",
+        34,
+        230,
+        "B"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tutorial sheet, Q14",
+     "q": "Find \\(V_o\\) in the network.",
+     "ar": "جد Vo. تقدر تحلها بالتبسيط، أو بتقسيم الفولتية من المحاضرة الثالثة.",
+     "fig": {
+      "title": "Tutorial Q14",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M56 40H66"
+       ],
+       [
+        "line",
+        "M66 40H85.5M145.5 40H165"
+       ],
+       [
+        "res",
+        115.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        115.5,
+        20,
+        "20 k"
+       ],
+       [
+        "line",
+        "M165 40H185"
+       ],
+       [
+        "line",
+        "M185 40H202.5M262.5 40H280"
+       ],
+       [
+        "res",
+        232.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        232.5,
+        20,
+        "40 k"
+       ],
+       [
+        "line",
+        "M280 40H350"
+       ],
+       [
+        "line",
+        "M56 190H350"
+       ],
+       [
+        "line",
+        "M56 40V85M56 145V190"
+       ],
+       [
+        "line",
+        "M56 145L56 131M56 99L56 85"
+       ],
+       [
+        "circle",
+        56,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M52 107h8M56 103v8M52 123h8"
+       ],
+       [
+        "text",
+        17.6,
+        120,
+        "12 V"
+       ],
+       [
+        "line",
+        "M175 40V85M175 145V190"
+       ],
+       [
+        "res",
+        175,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        205.4,
+        120,
+        "30 k"
+       ],
+       [
+        "line",
+        "M290 40V85M290 145V190"
+       ],
+       [
+        "res",
+        290,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        259.6,
+        120,
+        "20 k"
+       ],
+       [
+        "circle",
+        350,
+        40,
+        3.5
+       ],
+       [
+        "circle",
+        350,
+        190,
+        3.5
+       ],
+       [
+        "text",
+        368,
+        120,
+        "V_o"
+       ],
+       [
+        "note",
+        368,
+        66,
+        "+"
+       ],
+       [
+        "note",
+        368,
+        176,
+        "−"
+       ],
+       [
+        "dot",
+        175,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        175,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        290,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        290,
+        190,
+        ""
+       ]
+      ]
+     }
+    }
+   ],
+   "branches": [
+    {
+     "h": "Series",
+     "items": [
+      {
+       "n": "When is it series",
+       "en": "The same current passes through them, and no other branch joins between them",
+       "ar": "توالي: نفس التيار يمر بيهن كلهن. شرطها: النقطة اللي بين المقاومتين ما بيها أي فرع ثالث.",
+       "key": 1,
+       "kind": "when"
+      },
+      {
+       "n": "Series resistance",
+       "en": "\\(\\ou{R_{eq}}=\\gv{R_1}+\\gv{R_2}+\\gv{R_3}+\\dots\\)",
+       "ar": "بالتوالي اجمع عادي. المكافئة تطلع أكبر من أكبر وحدة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Series voltages",
+       "en": "\\(V=V_1+V_2+V_3\\)",
+       "ar": "مجموع هبوط الفولتيات يساوي فولتية المصدر. استعملها حتى تتأكد من حلك.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      }
+     ]
+    },
+    {
+     "h": "Parallel",
+     "items": [
+      {
+       "n": "When is it parallel",
+       "en": "They connect across the same two nodes",
+       "ar": "توازي: الطرفين مالتهن على نفس العقدتين بالضبط. إذا يتشاركن بعقدة وحدة بس، مو توازي.",
+       "key": 1,
+       "kind": "when",
+       "ex": 3
+      },
+      {
+       "n": "Parallel resistance",
+       "en": "\\[\\frac{1}{\\ou{R_{eq}}}=\\frac{1}{\\gv{R_1}}+\\frac{1}{\\gv{R_2}}+\\frac{1}{\\gv{R_3}}+\\dots\\]",
+       "ar": "بالتوازي اجمع المقلوبات، وبالأخير اقلب الناتج. لا تنسى القلب.",
+       "key": 1,
+       "kind": "law",
+       "ex": 4
+      },
+      {
+       "n": "Two resistors only",
+       "en": "\\[\\ou{R_{eq}}=\\frac{\\gv{R_1}\\gv{R_2}}{\\gv{R_1}+\\gv{R_2}}\\]",
+       "ar": "لمقاومتين بس: الضرب على الجمع. أسرع من المقلوبات.",
+       "key": 1,
+       "kind": "law",
+       "ex": 7
+      },
+      {
+       "n": "Two equal resistors",
+       "en": "\\(R\\parallel R=\\dfrac R2\\)",
+       "ar": "متساويتين توازي يطلعن النص. 6 ويا 6 تطلع 3.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 6
+      },
+      {
+       "n": "Quick check",
+       "en": "\\(R_{eq}\\) in parallel is always smaller than the smallest resistor",
+       "ar": "إذا طلعت المكافئة أكبر من أصغر مقاومة، حلك غلط.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 5
+      },
+      {
+       "n": "Parallel voltage and current",
+       "en": "Same voltage on every branch. The smallest R takes the most current",
+       "ar": "نفس الفولتية على كل فرع، والمقاومة الأصغر تاخذ تيار أكثر.",
+       "key": 1,
+       "kind": "",
+       "ex": 4
+      },
+      {
+       "n": "Resistor with a wire across it",
+       "en": "\\(v=0\\) and \\(i=0\\) in the resistor",
+       "ar": "إذا أكو سلك موصل بالتوازي ويا المقاومة، كل التيار يمر بالسلك، فاشطب المقاومة.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Mixed circuits",
+     "items": [
+      {
+       "n": "Steps to reduce",
+       "en": "1) Start from the side far from the source 2) Find one group that is clearly series or parallel 3) Replace only that group with its equivalent 4) Redraw with the same end nodes 5) Repeat until one resistor is left",
+       "ar": "1) ابدي من الجهة البعيدة عن المصدر 2) دور مجموعة وحدة واضحة توالي أو توازي 3) بدلها هي بس بمكافئتها 4) ارسم الدائرة من جديد بنفس العقد 5) عيد لحد ما تبقى مقاومة وحدة",
+       "key": 1,
+       "kind": "steps",
+       "ex": 8
+      },
+      {
+       "n": "Steps to find the branch currents",
+       "en": "1) Find \\(R_{eq}\\), then \\(I_s=\\dfrac{V_s}{R_{eq}}\\) 2) Find the voltage of the parallel part: \\(V=I_s R_{\\parallel}\\) 3) Current of each branch: \\(I=\\dfrac{V}{R_{branch}}\\) 4) Check that the branch currents add up to \\(I_s\\)",
+       "ar": "1) جد المكافئة وبعدها تيار المصدر 2) جد فولتية جزء التوازي 3) قسم الفولتية على مقاومة كل فرع 4) تأكد مجموع تيارات الفروع يساوي تيار المصدر",
+       "key": 1,
+       "kind": "steps",
+       "ex": 7
+      },
+      {
+       "n": "Power check",
+       "en": "\\(P_{source}=\\sum P_{resistors}\\)",
+       "ar": "القدرة اللي يجهزها المصدر تساوي مجموع قدرات المقاومات.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 9
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Series resistance",
+     "ar": "مقاومة التوالي",
+     "t": "\\ou{R_{eq}}=\\gv{R_1}+\\gv{R_2}+\\dots",
+     "w": "Same current through all of them",
+     "wAr": "من يمر نفس التيار بيهن كلهن.",
+     "fig": "ser",
+     "ex": 1
+    },
+    {
+     "n": "Parallel resistance",
+     "ar": "مقاومة التوازي",
+     "t": "\\frac{1}{\\ou{R_{eq}}}=\\frac{1}{\\gv{R_1}}+\\frac{1}{\\gv{R_2}}+\\dots",
+     "w": "All of them between the same two nodes",
+     "wAr": "من يكونن كلهن بين نفس العقدتين.",
+     "fig": "par",
+     "ex": 4
+    },
+    {
+     "n": "Two in parallel",
+     "ar": "مقاومتين توازي",
+     "t": "\\ou{R_{eq}}=\\frac{\\gv{R_1}\\gv{R_2}}{\\gv{R_1}+\\gv{R_2}}",
+     "w": "Two resistors only, not three",
+     "wAr": "لمقاومتين بس، مو لثلاثة.",
+     "fig": "two",
+     "ex": 7
+    },
+    {
+     "n": "Source current",
+     "ar": "تيار المصدر",
+     "t": "\\ou{I_s}=\\frac{\\gv{V_s}}{\\gv{R_{eq}}}",
+     "w": "After the whole circuit is reduced",
+     "wAr": "بعد ما تبسط الدائرة كلها.",
+     "fig": "red",
+     "ex": 8
+    }
+   ],
+   "problems": [
+    {
+     "use": "توالي",
+     "q": "A 24 V source is connected to \\(2\\ \\Omega\\), \\(4\\ \\Omega\\) and \\(6\\ \\Omega\\) in series. Find \\(R_{eq}\\), the current and each voltage drop.",
+     "ar": "ثلاث مقاومات توالي ويا 24 فولت. جد المكافئة والتيار وفولتية كل وحدة.",
+     "fig": {
+      "title": "Series circuit",
+      "height": 235,
+      "shapes": [
+       [
+        "line",
+        "M70 40H100"
+       ],
+       [
+        "line",
+        "M100 40H160M220 40H280"
+       ],
+       [
+        "res",
+        190,
+        40,
+        ""
+       ],
+       [
+        "text",
+        190,
+        20,
+        "2 Ω"
+       ],
+       [
+        "line",
+        "M280 40H310"
+       ],
+       [
+        "line",
+        "M70 190H100"
+       ],
+       [
+        "line",
+        "M100 190H160M220 190H280"
+       ],
+       [
+        "res",
+        190,
+        190,
+        ""
+       ],
+       [
+        "text",
+        190,
+        222,
+        "6 Ω"
+       ],
+       [
+        "line",
+        "M280 190H310"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 131M70 99L70 85"
+       ],
+       [
+        "circle",
+        70,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M66 107h8M70 103v8M66 123h8"
+       ],
+       [
+        "text",
+        31.6,
+        120,
+        "24 V"
+       ],
+       [
+        "line",
+        "M310 40V85M310 145V190"
+       ],
+       [
+        "res",
+        310,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        336.3,
+        120,
+        "4 Ω"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(R_{eq}=2+4+6=12\\ \\Omega\\)",
+       "ar": "توالي، فنجمع."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac{24}{12}=2\\ \\text{A}\\)",
+       "ar": "نفس التيار بالثلاثة."
+      },
+      {
+       "t": "\\(V_1=2(2)=4\\), \\(V_2=2(4)=8\\), \\(V_3=2(6)=12\\ \\text{V}\\)",
+       "ar": "قانون أوم لكل وحدة."
+      },
+      {
+       "t": "\\(4+8+12=24\\ \\text{V}\\)",
+       "ar": "المجموع يساوي المصدر، فالحل صحيح."
+      }
+     ],
+     "answer": "\\(R_{eq}=12\\ \\Omega\\), \\(I=2\\ \\text{A}\\), drops: \\(4, 8, 12\\ \\text{V}\\)"
+    },
+    {
+     "use": "توالي بالمقلوب",
+     "q": "A 24 V source, a \\(4\\ \\Omega\\) resistor and an unknown R are in series. The current must be 2 A. Find R. What happens to the current if R increases by 50%?",
+     "ar": "التيار لازم يصير 2 أمبير. جد R، وشنو يصير بالتيار إذا زادت R بنسبة 50%.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle R_{total}=\\frac{24}{2}=12\\ \\Omega\\)",
+       "ar": "من الفولتية والتيار."
+      },
+      {
+       "t": "\\(R=12-4=8\\ \\Omega\\)",
+       "ar": "اطرح المقاومة المعلومة."
+      },
+      {
+       "t": "New \\(R=8(1.5)=12\\ \\Omega\\), total \\(=16\\ \\Omega\\)",
+       "ar": "زيادة 50%."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac{24}{16}=1.5\\ \\text{A}\\)",
+       "ar": "التيار قل، لأن المقاومة زادت."
+      }
+     ],
+     "answer": "\\(R=8\\ \\Omega\\). The current falls to \\(1.5\\ \\text{A}\\)"
+    },
+    {
+     "use": "توازي لو لا",
+     "q": "\\(4\\ \\Omega\\) joins nodes A and B, \\(12\\ \\Omega\\) joins B and C, and a third branch is connected at B. Are \\(4\\ \\Omega\\) and \\(12\\ \\Omega\\) in parallel?",
+     "ar": "هل الـ 4 والـ 12 توازي؟",
+     "fig": {
+      "title": "False parallel",
+      "height": 150,
+      "shapes": [
+       [
+        "line",
+        "M50 40H90M150 40H250M310 40H350M200 40V60M200 120V135"
+       ],
+       [
+        "res",
+        120,
+        40,
+        ""
+       ],
+       [
+        "text",
+        120,
+        20,
+        "4 Ω"
+       ],
+       [
+        "res",
+        280,
+        40,
+        ""
+       ],
+       [
+        "text",
+        280,
+        20,
+        "12 Ω"
+       ],
+       [
+        "res",
+        200,
+        90,
+        "",
+        1
+       ],
+       [
+        "dot",
+        50,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        200,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        350,
+        40,
+        ""
+       ],
+       [
+        "text",
+        36,
+        45,
+        "A"
+       ],
+       [
+        "text",
+        200,
+        26,
+        "B"
+       ],
+       [
+        "text",
+        366,
+        45,
+        "C"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Not parallel: they share only node B",
+       "ar": "التوازي يحتاج نفس العقدتين، وهذني يتشاركن بـ B بس."
+      },
+      {
+       "t": "Not series either: the third branch at B lets the current split",
+       "ar": "ولا توالي، لأن الفرع الثالث ياخذ جزء من التيار."
+      }
+     ],
+     "answer": "Neither parallel nor series. This pair cannot be reduced directly"
+    },
+    {
+     "use": "توازي",
+     "q": "\\(6\\ \\Omega\\), \\(3\\ \\Omega\\) and \\(2\\ \\Omega\\) are connected across a 12 V source. Find \\(R_{eq}\\), each branch current and the total current.",
+     "ar": "ثلاث مقاومات توازي على 12 فولت. جد المكافئة والتيارات.",
+     "fig": {
+      "title": "Parallel circuit",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M60 40H310"
+       ],
+       [
+        "line",
+        "M60 190H310"
+       ],
+       [
+        "line",
+        "M60 40V85M60 145V190"
+       ],
+       [
+        "line",
+        "M60 145L60 131M60 99L60 85"
+       ],
+       [
+        "circle",
+        60,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M56 107h8M60 103v8M56 123h8"
+       ],
+       [
+        "text",
+        21.6,
+        120,
+        "12 V"
+       ],
+       [
+        "line",
+        "M150 40V85M150 145V190"
+       ],
+       [
+        "res",
+        150,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        176.3,
+        120,
+        "6 Ω"
+       ],
+       [
+        "line",
+        "M230 40V85M230 145V190"
+       ],
+       [
+        "res",
+        230,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        256.3,
+        120,
+        "3 Ω"
+       ],
+       [
+        "line",
+        "M310 40V85M310 145V190"
+       ],
+       [
+        "res",
+        310,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        336.3,
+        120,
+        "2 Ω"
+       ],
+       [
+        "dot",
+        150,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        150,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        230,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        230,
+        190,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\frac{1}{R_{eq}}=\\frac16+\\frac13+\\frac12=1\\ \\Rightarrow\\ R_{eq}=1\\ \\Omega\\)",
+       "ar": "اجمع المقلوبات واقلب."
+      },
+      {
+       "t": "\\(\\displaystyle I_6=\\frac{12}{6}=2,\\quad I_3=\\frac{12}{3}=4,\\quad I_2=\\frac{12}{2}=6\\ \\text{A}\\)",
+       "ar": "نفس الفولتية على كل فرع."
+      },
+      {
+       "t": "\\(I=2+4+6=12\\ \\text{A}\\)",
+       "ar": "فرع 2 أوم أخذ أكثر تيار لأن مقاومته أصغر."
+      }
+     ],
+     "answer": "\\(R_{eq}=1\\ \\Omega\\), currents \\(2, 4, 6\\ \\text{A}\\), total \\(12\\ \\text{A}\\)"
+    },
+    {
+     "use": "فحص سريع",
+     "q": "A student says \\(5\\ \\Omega\\), \\(10\\ \\Omega\\) and \\(20\\ \\Omega\\) in parallel give \\(7\\ \\Omega\\). Is it possible? Find the correct value.",
+     "ar": "هل ممكن المكافئة تطلع 7؟ جد الصحيح.",
+     "steps": [
+      {
+       "t": "Impossible: \\(R_{eq}\\) must be less than \\(5\\ \\Omega\\)",
+       "ar": "لازم تكون أصغر من أصغر وحدة."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac1R=\\frac15+\\frac1{10}+\\frac1{20}=\\frac7{20}\\)",
+       "ar": "اجمع المقلوبات."
+      },
+      {
+       "t": "\\(\\displaystyle R=\\frac{20}{7}\\approx2.857\\ \\Omega\\)",
+       "ar": "اقلب."
+      }
+     ],
+     "answer": "Not possible. \\(R_{eq}\\approx2.857\\ \\Omega\\)"
+    },
+    {
+     "use": "مختلطة",
+     "q": "A 30 V source drives \\(2\\ \\Omega\\) in series with two parallel branches: \\(6\\ \\Omega\\), and \\(3\\ \\Omega+3\\ \\Omega\\). Find the total resistance and all currents.",
+     "ar": "2 أوم توالي ويا فرعين توازي. جد المقاومة الكلية وكل التيارات.",
+     "fig": {
+      "title": "Mixed reduction I",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M60 40H80"
+       ],
+       [
+        "line",
+        "M80 40H110M170 40H200"
+       ],
+       [
+        "res",
+        140,
+        40,
+        ""
+       ],
+       [
+        "text",
+        140,
+        20,
+        "2 Ω"
+       ],
+       [
+        "line",
+        "M200 40H310"
+       ],
+       [
+        "line",
+        "M60 190H310"
+       ],
+       [
+        "line",
+        "M60 40V85M60 145V190"
+       ],
+       [
+        "line",
+        "M60 145L60 131M60 99L60 85"
+       ],
+       [
+        "circle",
+        60,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M56 107h8M60 103v8M56 123h8"
+       ],
+       [
+        "text",
+        21.6,
+        120,
+        "30 V"
+       ],
+       [
+        "line",
+        "M210 40V85M210 145V190"
+       ],
+       [
+        "res",
+        210,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        236.3,
+        120,
+        "6 Ω"
+       ],
+       [
+        "line",
+        "M310 40V45M310 105V125M310 185V190"
+       ],
+       [
+        "res",
+        310,
+        75,
+        "",
+        1
+       ],
+       [
+        "text",
+        336.3,
+        80,
+        "3 Ω"
+       ],
+       [
+        "res",
+        310,
+        155,
+        "",
+        1
+       ],
+       [
+        "text",
+        336.3,
+        160,
+        "3 Ω"
+       ],
+       [
+        "dot",
+        210,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        210,
+        190,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(3+3=6\\ \\Omega\\)",
+       "ar": "هذني توالي."
+      },
+      {
+       "t": "\\(6\\parallel6=3\\ \\Omega\\)",
+       "ar": "متساويتين، فالنص."
+      },
+      {
+       "t": "\\(R=2+3=5\\ \\Omega\\)",
+       "ar": "هسه توالي."
+      },
+      {
+       "t": "\\(\\displaystyle I_s=\\frac{30}{5}=6\\ \\text{A}\\)",
+       "ar": "تيار المصدر."
+      },
+      {
+       "t": "\\(V_\\parallel=6(3)=18\\ \\text{V}\\)",
+       "ar": "فولتية جزء التوازي."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac{18}{6}=3\\ \\text{A}\\)",
+       "ar": "لكل فرع، والمجموع 6 مثل المصدر."
+      }
+     ],
+     "answer": "\\(R=5\\ \\Omega\\), \\(I_s=6\\ \\text{A}\\), 3 A in each branch"
+    },
+    {
+     "use": "سلم",
+     "q": "A 120 V source feeds \\(4\\ \\Omega\\), then \\(18\\ \\Omega\\) in parallel with \\(3\\ \\Omega+6\\ \\Omega\\). Find \\(R_{eq}\\), the source current and the branch currents.",
+     "ar": "جد المكافئة وتيار المصدر وتيار كل فرع.",
+     "fig": {
+      "title": "Ladder on 120 V",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M68 40H75"
+       ],
+       [
+        "line",
+        "M75 40H100M160 40H185"
+       ],
+       [
+        "res",
+        130,
+        40,
+        ""
+       ],
+       [
+        "text",
+        130,
+        20,
+        "4 Ω"
+       ],
+       [
+        "line",
+        "M185 40H205"
+       ],
+       [
+        "line",
+        "M205 40H230M290 40H315"
+       ],
+       [
+        "res",
+        260,
+        40,
+        ""
+       ],
+       [
+        "text",
+        260,
+        20,
+        "3 Ω"
+       ],
+       [
+        "line",
+        "M315 40H325"
+       ],
+       [
+        "line",
+        "M68 190H325"
+       ],
+       [
+        "line",
+        "M68 40V85M68 145V190"
+       ],
+       [
+        "line",
+        "M68 145L68 131M68 99L68 85"
+       ],
+       [
+        "circle",
+        68,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M64 107h8M68 103v8M64 123h8"
+       ],
+       [
+        "text",
+        25.5,
+        120,
+        "120 V"
+       ],
+       [
+        "line",
+        "M195 40V85M195 145V190"
+       ],
+       [
+        "res",
+        195,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        225.4,
+        120,
+        "18 Ω"
+       ],
+       [
+        "line",
+        "M325 40V85M325 145V190"
+       ],
+       [
+        "res",
+        325,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        298.7,
+        120,
+        "6 Ω"
+       ],
+       [
+        "dot",
+        195,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        195,
+        190,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(3+6=9\\ \\Omega\\)",
+       "ar": "أبعد جزء عن المصدر، وهو توالي."
+      },
+      {
+       "t": "\\(\\displaystyle 9\\parallel18=\\frac{9(18)}{9+18}=6\\ \\Omega\\)",
+       "ar": "الضرب على الجمع."
+      },
+      {
+       "t": "\\(R_{eq}=4+6=10\\ \\Omega\\)",
+       "ar": "توالي."
+      },
+      {
+       "t": "\\(\\displaystyle I_s=\\frac{120}{10}=12\\ \\text{A}\\)",
+       "ar": "تيار المصدر."
+      },
+      {
+       "t": "\\(V=12(6)=72\\ \\text{V}\\)",
+       "ar": "فولتية جزء التوازي."
+      },
+      {
+       "t": "\\(\\displaystyle I_{18}=\\frac{72}{18}=4\\ \\text{A},\\quad I_{9}=\\frac{72}{9}=8\\ \\text{A}\\)",
+       "ar": "4 زائد 8 تساوي 12، صحيح."
+      }
+     ],
+     "answer": "\\(R_{eq}=10\\ \\Omega\\), \\(I_s=12\\ \\text{A}\\), branches 4 A and 8 A"
+    },
+    {
+     "use": "خطوات التبسيط",
+     "q": "A 50 mA source drives this network. Find \\(R_{eq}\\), the voltage and the power of the source.",
+     "ar": "بسط الدائرة، وجد فولتية المصدر وقدرته.",
+     "fig": {
+      "title": "Reduce from the right",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M46 40H170"
+       ],
+       [
+        "line",
+        "M170 40H183.5M243.5 40H257"
+       ],
+       [
+        "res",
+        213.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        213.5,
+        20,
+        "4 k"
+       ],
+       [
+        "line",
+        "M257 40H268"
+       ],
+       [
+        "line",
+        "M268 40H281.5M341.5 40H355"
+       ],
+       [
+        "res",
+        311.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        311.5,
+        20,
+        "2 k"
+       ],
+       [
+        "line",
+        "M355 40H360"
+       ],
+       [
+        "line",
+        "M46 190H360"
+       ],
+       [
+        "line",
+        "M46 40V85M46 145V190"
+       ],
+       [
+        "line",
+        "M46 145L46 131M46 99L46 85"
+       ],
+       [
+        "circle",
+        46,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M46 124L46 106M41 112L46 106L51 112"
+       ],
+       [
+        "line",
+        "M110 40V85M110 145V190"
+       ],
+       [
+        "res",
+        110,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        136.3,
+        120,
+        "6 k"
+       ],
+       [
+        "line",
+        "M165 40V85M165 145V190"
+       ],
+       [
+        "res",
+        165,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        195.4,
+        120,
+        "24 k"
+       ],
+       [
+        "line",
+        "M262 40V85M262 145V190"
+       ],
+       [
+        "res",
+        262,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        292.4,
+        120,
+        "20 k"
+       ],
+       [
+        "line",
+        "M360 40V85M360 145V190"
+       ],
+       [
+        "res",
+        360,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        333.7,
+        120,
+        "3 k"
+       ],
+       [
+        "dot",
+        110,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        110,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        165,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        165,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        262,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        262,
+        190,
+        ""
+       ],
+       [
+        "text",
+        22,
+        76,
+        "50 mA"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(2+3=5\\ \\text{k}\\Omega\\)",
+       "ar": "من أقصى اليمين، توالي."
+      },
+      {
+       "t": "\\(20\\parallel5=4\\ \\text{k}\\Omega\\)",
+       "ar": "مية على خمسة وعشرين."
+      },
+      {
+       "t": "\\(4+4=8\\ \\text{k}\\Omega\\)",
+       "ar": "توالي ويا الـ 4 اللي فوگ."
+      },
+      {
+       "t": "\\(6\\parallel24\\parallel8=3\\ \\text{k}\\Omega\\)",
+       "ar": "كلهن بين نفس العقدتين هسه."
+      },
+      {
+       "t": "\\(V=IR=0.05(3000)=150\\ \\text{V}\\)",
+       "ar": "قانون أوم على المكافئة."
+      },
+      {
+       "t": "\\(P=I^2R=(0.05)^2(3000)=7.5\\ \\text{W}\\)",
+       "ar": "المصدر يجهزها والمقاومات تستهلكها."
+      }
+     ],
+     "answer": "\\(R_{eq}=3\\ \\text{k}\\Omega\\), \\(V=150\\ \\text{V}\\), \\(P=7.5\\ \\text{W}\\)"
+    },
+    {
+     "use": "القدرة",
+     "q": "A 24 V source drives \\(4\\ \\Omega\\) in series with two parallel \\(6\\ \\Omega\\) resistors. Find the power of every resistor and check with the source.",
+     "ar": "جد قدرة كل مقاومة، وتأكد ويا قدرة المصدر.",
+     "steps": [
+      {
+       "t": "\\(6\\parallel6=3\\), \\(R=4+3=7\\ \\Omega\\)",
+       "ar": "المكافئة."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac{24}{7}\\ \\text{A}\\)",
+       "ar": "خليها كسر حتى تبقى دقيقة."
+      },
+      {
+       "t": "\\(\\displaystyle P_4=\\left(\\frac{24}{7}\\right)^2(4)\\approx47.02\\ \\text{W}\\)",
+       "ar": "كل التيار يمر بالـ 4."
+      },
+      {
+       "t": "\\(\\displaystyle P_6=\\left(\\frac{12}{7}\\right)^2(6)\\approx17.63\\ \\text{W}\\)",
+       "ar": "نص التيار بكل 6."
+      },
+      {
+       "t": "\\(\\displaystyle P_s=24\\left(\\frac{24}{7}\\right)\\approx82.29\\ \\text{W}\\)",
+       "ar": "47.02 زائد 17.63 مرتين تطلع نفسها."
+      }
+     ],
+     "answer": "\\(47.02\\ \\text{W}\\), \\(17.63\\ \\text{W}\\) each, source \\(82.29\\ \\text{W}\\)"
+    },
+    {
+     "use": "ثلاث مراحل",
+     "q": "A 60 V source feeds \\(8\\ \\Omega\\) in series with [\\(5\\ \\Omega\\) in parallel with (\\(18\\ \\Omega\\) in series with \\(6\\ \\Omega\\parallel3\\ \\Omega\\))]. Find the total resistance, the source current and the branch currents.",
+     "ar": "ابدي من جوه لبره. جد المكافئة والتيارات.",
+     "fig": {
+      "title": "Three nested stages",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M56 40H66"
+       ],
+       [
+        "line",
+        "M66 40H83M143 40H160"
+       ],
+       [
+        "res",
+        113,
+        40,
+        ""
+       ],
+       [
+        "text",
+        113,
+        20,
+        "8 Ω"
+       ],
+       [
+        "line",
+        "M160 40H180"
+       ],
+       [
+        "line",
+        "M180 40H197.5M257.5 40H275"
+       ],
+       [
+        "res",
+        227.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        227.5,
+        20,
+        "18 Ω"
+       ],
+       [
+        "line",
+        "M275 40H345"
+       ],
+       [
+        "line",
+        "M56 190H345"
+       ],
+       [
+        "line",
+        "M56 40V85M56 145V190"
+       ],
+       [
+        "line",
+        "M56 145L56 131M56 99L56 85"
+       ],
+       [
+        "circle",
+        56,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M52 107h8M56 103v8M52 123h8"
+       ],
+       [
+        "text",
+        17.6,
+        120,
+        "60 V"
+       ],
+       [
+        "line",
+        "M170 40V85M170 145V190"
+       ],
+       [
+        "res",
+        170,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        196.3,
+        120,
+        "5 Ω"
+       ],
+       [
+        "line",
+        "M285 40V85M285 145V190"
+       ],
+       [
+        "res",
+        285,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        311.3,
+        120,
+        "6 Ω"
+       ],
+       [
+        "line",
+        "M345 40V85M345 145V190"
+       ],
+       [
+        "res",
+        345,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        371.3,
+        120,
+        "3 Ω"
+       ],
+       [
+        "dot",
+        170,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        170,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        285,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        285,
+        190,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(6\\parallel3=2\\ \\Omega\\)",
+       "ar": "أبعد مجموعة."
+      },
+      {
+       "t": "\\(18+2=20\\ \\Omega\\)",
+       "ar": "توالي."
+      },
+      {
+       "t": "\\(5\\parallel20=4\\ \\Omega\\)",
+       "ar": "توازي."
+      },
+      {
+       "t": "\\(R=8+4=12\\ \\Omega,\\quad I_s=\\dfrac{60}{12}=5\\ \\text{A}\\)",
+       "ar": "المكافئة وتيار المصدر."
+      },
+      {
+       "t": "\\(V_8=5(8)=40\\), so \\(20\\ \\text{V}\\) is left",
+       "ar": "60 ناقص 40."
+      },
+      {
+       "t": "\\(I_5=\\dfrac{20}{5}=4\\ \\text{A},\\quad I_{18}=\\dfrac{20}{20}=1\\ \\text{A}\\)",
+       "ar": "المجموع 5، صحيح."
+      }
+     ],
+     "answer": "\\(R=12\\ \\Omega\\), \\(I_s=5\\ \\text{A}\\), 4 A in \\(5\\ \\Omega\\), 1 A in \\(18\\ \\Omega\\)"
+    },
+    {
+     "use": "مقاومة مجهولة",
+     "q": "The voltage across the \\(500\\ \\Omega\\) resistor is 2.5 V. Find R.",
+     "ar": "فولتية الـ 500 أوم هي 2.5 فولت. جد R.",
+     "fig": {
+      "title": "Unknown resistor",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M60 40H75"
+       ],
+       [
+        "line",
+        "M75 40H105M165 40H195"
+       ],
+       [
+        "res",
+        135,
+        40,
+        ""
+       ],
+       [
+        "text",
+        135,
+        20,
+        "550 Ω"
+       ],
+       [
+        "line",
+        "M195 40H215"
+       ],
+       [
+        "line",
+        "M215 40H235M295 40H315"
+       ],
+       [
+        "res",
+        265,
+        40,
+        ""
+       ],
+       [
+        "text",
+        265,
+        20,
+        "50 Ω"
+       ],
+       [
+        "line",
+        "M315 40H325"
+       ],
+       [
+        "line",
+        "M60 190H325"
+       ],
+       [
+        "line",
+        "M60 40V85M60 145V190"
+       ],
+       [
+        "line",
+        "M60 145L60 131M60 99L60 85"
+       ],
+       [
+        "circle",
+        60,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M56 107h8M60 103v8M56 123h8"
+       ],
+       [
+        "text",
+        21.6,
+        120,
+        "12 V"
+       ],
+       [
+        "line",
+        "M205 40V85M205 145V190"
+       ],
+       [
+        "res",
+        205,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        223.1,
+        120,
+        "R"
+       ],
+       [
+        "line",
+        "M325 40V85M325 145V190"
+       ],
+       [
+        "res",
+        325,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        290.5,
+        120,
+        "500 Ω"
+       ],
+       [
+        "dot",
+        205,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        205,
+        190,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\displaystyle I_2=\\frac{2.5}{500}=5\\ \\text{mA}\\)",
+       "ar": "تيار فرع الـ 500، ونفسه يمر بالـ 50."
+      },
+      {
+       "t": "\\(V_{50}=0.25\\ \\text{V}\\), so \\(V_R=2.5+0.25=2.75\\ \\text{V}\\)",
+       "ar": "R توازي ويا الفرع كله."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac{12-2.75}{550}=16.82\\ \\text{mA}\\)",
+       "ar": "الباقي من الفولتية ينزل على الـ 550."
+      },
+      {
+       "t": "\\(I_1=16.82-5=11.82\\ \\text{mA}\\)",
+       "ar": "تيار R هو الفرق."
+      },
+      {
+       "t": "\\(\\displaystyle R=\\frac{2.75}{0.01182}\\approx233\\ \\Omega\\)",
+       "ar": "قانون أوم على R."
+      }
+     ],
+     "answer": "\\(R\\approx233\\ \\Omega\\)"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "title": "Kirchhoff’s laws and dividers",
+   "ar": "قوانين كيرشوف والتقسيم",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "أمثلة المسارات الكثيرة بالتعاريف. المهم تميز بين node وessential node، وبين loop وmesh.",
+   "words": [
+    [
+     "leaving",
+     "طالع من العقدة"
+    ],
+    [
+     "loop",
+     "حلقة، مسار يرجع لبدايته"
+    ],
+    [
+     "mesh",
+     "حلقة ما بيها حلقة جواها"
+    ],
+    [
+     "divider",
+     "مقسم"
+    ],
+    [
+     "in terms of",
+     "بدلالة"
+    ],
+    [
+     "essential",
+     "أساسية"
+    ],
+    [
+     "path",
+     "مسار"
+    ]
+   ],
+   "hw": [
+    {
+     "t": "Tutorial sheet, Q5",
+     "q": "Using KCL equations, calculate \\(i_x\\).",
+     "ar": "جد ix باستعمال KCL. الجواب النهائي مكتوب بورقة التمارين، قارن وياه بعد ما تحل.",
+     "fig": {
+      "title": "Tutorial Q5",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M70 40H345"
+       ],
+       [
+        "line",
+        "M70 190H345"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "res",
+        70,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        92.2,
+        120,
+        "R₁"
+       ],
+       [
+        "sum",
+        54,
+        98,
+        54,
+        132
+       ],
+       [
+        "text",
+        36.8,
+        120,
+        "i_x"
+       ],
+       [
+        "line",
+        "M145 40V85M145 145V190"
+       ],
+       [
+        "line",
+        "M145 145L145 134M145 96L145 85"
+       ],
+       [
+        "poly",
+        "M145 96L162 115L145 134L128 115Z"
+       ],
+       [
+        "line",
+        "M145 124L145 106M140 112L145 106L150 112"
+       ],
+       [
+        "text",
+        187.5,
+        120,
+        "10 i_x"
+       ],
+       [
+        "line",
+        "M245 40V85M245 145V190"
+       ],
+       [
+        "line",
+        "M245 85L245 99M245 131L245 145"
+       ],
+       [
+        "circle",
+        245,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M245 106L245 124M250 118L245 124L240 118"
+       ],
+       [
+        "line",
+        "M345 40V85M345 145V190"
+       ],
+       [
+        "res",
+        345,
+        115,
+        "",
+        1
+       ],
+       [
+        "dot",
+        145,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        145,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        245,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        245,
+        190,
+        ""
+       ],
+       [
+        "sum",
+        361,
+        132,
+        361,
+        98
+       ],
+       [
+        "text",
+        372,
+        90,
+        "12 mA"
+       ],
+       [
+        "text",
+        326,
+        120,
+        "R₂"
+       ],
+       [
+        "text",
+        276,
+        84,
+        "120 mA"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tutorial sheet, Q8",
+     "q": "Find \\(V_{bd}\\) in the circuit. \\(V_{R2}=1\\ \\text{V}\\).",
+     "ar": "جد الفولتية بين b وd. ابدي بـ KVL حول الحلقة كلها حتى تطلع VR1.",
+     "fig": {
+      "title": "Tutorial Q8",
+      "height": 225,
+      "shapes": [
+       [
+        "line",
+        "M70 40H80"
+       ],
+       [
+        "line",
+        "M80 40H105M165 40H190"
+       ],
+       [
+        "res",
+        135,
+        40,
+        ""
+       ],
+       [
+        "text",
+        135,
+        20,
+        "V_R1"
+       ],
+       [
+        "note",
+        101,
+        56,
+        "+"
+       ],
+       [
+        "note",
+        169,
+        56,
+        "−"
+       ],
+       [
+        "line",
+        "M190 40H215M275 40H300"
+       ],
+       [
+        "res",
+        245,
+        40,
+        ""
+       ],
+       [
+        "text",
+        245,
+        20,
+        "V_R2 = 1 V"
+       ],
+       [
+        "note",
+        211,
+        56,
+        "+"
+       ],
+       [
+        "note",
+        279,
+        56,
+        "−"
+       ],
+       [
+        "line",
+        "M300 40H310"
+       ],
+       [
+        "line",
+        "M70 190H310"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 131M70 99L70 85"
+       ],
+       [
+        "circle",
+        70,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M66 107h8M70 103v8M66 123h8"
+       ],
+       [
+        "text",
+        31.6,
+        120,
+        "12 V"
+       ],
+       [
+        "line",
+        "M310 40V85M310 145V190"
+       ],
+       [
+        "line",
+        "M310 145L310 134M310 96L310 85"
+       ],
+       [
+        "poly",
+        "M310 96L327 115L310 134L293 115Z"
+       ],
+       [
+        "line",
+        "M306 107h8M310 103v8M306 123h8"
+       ],
+       [
+        "dot",
+        190,
+        40,
+        ""
+       ],
+       [
+        "text",
+        190,
+        28,
+        "b"
+       ],
+       [
+        "dot",
+        190,
+        190,
+        ""
+       ],
+       [
+        "text",
+        190,
+        212,
+        "d"
+       ],
+       [
+        "text",
+        358,
+        120,
+        "10 V_R1"
+       ],
+       [
+        "note",
+        190,
+        84,
+        "+"
+       ],
+       [
+        "text",
+        190,
+        120,
+        "V_bd"
+       ],
+       [
+        "note",
+        190,
+        156,
+        "−"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tutorial sheet, Q9",
+     "q": "Find I, \\(V_{bd}\\), and the power absorbed by the \\(30\\ \\text{k}\\Omega\\) resistor.",
+     "ar": "انتبه للمصدرين: كل واحد يدفع باتجاه. إذا طلع I سالب فهذا عادي.",
+     "fig": {
+      "title": "Tutorial Q9",
+      "height": 240,
+      "shapes": [
+       [
+        "line",
+        "M70 40H80"
+       ],
+       [
+        "line",
+        "M80 40H105M165 40H190"
+       ],
+       [
+        "res",
+        135,
+        40,
+        ""
+       ],
+       [
+        "text",
+        135,
+        20,
+        "10 k"
+       ],
+       [
+        "line",
+        "M190 40H215M275 40H300"
+       ],
+       [
+        "res",
+        245,
+        40,
+        ""
+       ],
+       [
+        "text",
+        245,
+        20,
+        "20 k"
+       ],
+       [
+        "line",
+        "M300 40H310"
+       ],
+       [
+        "line",
+        "M70 190H80"
+       ],
+       [
+        "line",
+        "M80 190H110M170 190H200"
+       ],
+       [
+        "res",
+        140,
+        190,
+        ""
+       ],
+       [
+        "text",
+        140,
+        222,
+        "30 k"
+       ],
+       [
+        "line",
+        "M200 190H310"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 131M70 99L70 85"
+       ],
+       [
+        "circle",
+        70,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M66 107h8M70 103v8M66 123h8"
+       ],
+       [
+        "text",
+        35.7,
+        120,
+        "6 V"
+       ],
+       [
+        "sum",
+        98,
+        132,
+        98,
+        98
+       ],
+       [
+        "text",
+        111.1,
+        120,
+        "I"
+       ],
+       [
+        "line",
+        "M310 40V85M310 145V190"
+       ],
+       [
+        "line",
+        "M310 145L310 131M310 99L310 85"
+       ],
+       [
+        "circle",
+        310,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M306 107h8M310 103v8M306 123h8"
+       ],
+       [
+        "text",
+        348.4,
+        120,
+        "12 V"
+       ],
+       [
+        "text",
+        66,
+        28,
+        "a"
+       ],
+       [
+        "text",
+        190,
+        28,
+        "b"
+       ],
+       [
+        "text",
+        314,
+        28,
+        "c"
+       ],
+       [
+        "text",
+        318,
+        212,
+        "d"
+       ],
+       [
+        "text",
+        62,
+        212,
+        "e"
+       ],
+       [
+        "dot",
+        190,
+        40,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tutorial sheet, Q11",
+     "q": "Find \\(I_1\\), \\(I_2\\) and the power absorbed by the \\(40\\ \\text{k}\\Omega\\) resistor.",
+     "ar": "استعمل تقسيم التيار، وانتبه لاتجاه كل سهم.",
+     "fig": {
+      "title": "Tutorial Q11",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M90 40H330"
+       ],
+       [
+        "line",
+        "M90 190H330"
+       ],
+       [
+        "line",
+        "M90 40V85M90 145V190"
+       ],
+       [
+        "res",
+        90,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        120.4,
+        120,
+        "40 k"
+       ],
+       [
+        "sum",
+        74,
+        132,
+        74,
+        98
+       ],
+       [
+        "text",
+        56.8,
+        120,
+        "I₁"
+       ],
+       [
+        "line",
+        "M200 40V85M200 145V190"
+       ],
+       [
+        "line",
+        "M200 85L200 99M200 131L200 145"
+       ],
+       [
+        "circle",
+        200,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M200 106L200 124M205 118L200 124L195 118"
+       ],
+       [
+        "text",
+        242.5,
+        120,
+        "16 mA"
+       ],
+       [
+        "line",
+        "M330 40V85M330 145V190"
+       ],
+       [
+        "res",
+        330,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        295.5,
+        120,
+        "120 k"
+       ],
+       [
+        "sum",
+        346,
+        98,
+        346,
+        132
+       ],
+       [
+        "text",
+        363.2,
+        120,
+        "I₂"
+       ],
+       [
+        "dot",
+        200,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        200,
+        190,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tutorial sheet, Q15",
+     "q": "Find \\(V_1\\).",
+     "ar": "اجمع مصادر التيار أول، وبعدها جد الفولتية، وبعدها تقسيم الفولتية.",
+     "fig": {
+      "title": "Tutorial Q15",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M70 40H335"
+       ],
+       [
+        "line",
+        "M70 190H335"
+       ],
+       [
+        "line",
+        "M70 40V45M70 105V125M70 185V190"
+       ],
+       [
+        "res",
+        70,
+        75,
+        "",
+        1
+       ],
+       [
+        "text",
+        96.3,
+        80,
+        "3 k"
+       ],
+       [
+        "note",
+        54,
+        55,
+        "+"
+       ],
+       [
+        "note",
+        54,
+        103,
+        "−"
+       ],
+       [
+        "res",
+        70,
+        155,
+        "",
+        1
+       ],
+       [
+        "text",
+        96.3,
+        160,
+        "6 k"
+       ],
+       [
+        "line",
+        "M165 40V85M165 145V190"
+       ],
+       [
+        "line",
+        "M165 145L165 131M165 99L165 85"
+       ],
+       [
+        "circle",
+        165,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M165 124L165 106M160 112L165 106L170 112"
+       ],
+       [
+        "text",
+        207.5,
+        120,
+        "25 mA"
+       ],
+       [
+        "line",
+        "M255 40V85M255 145V190"
+       ],
+       [
+        "res",
+        255,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        281.3,
+        120,
+        "6 k"
+       ],
+       [
+        "line",
+        "M335 40V85M335 145V190"
+       ],
+       [
+        "line",
+        "M335 85L335 99M335 131L335 145"
+       ],
+       [
+        "circle",
+        335,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M335 106L335 124M340 118L335 124L330 118"
+       ],
+       [
+        "dot",
+        165,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        165,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        255,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        255,
+        190,
+        ""
+       ],
+       [
+        "text",
+        34,
+        80,
+        "V₁"
+       ],
+       [
+        "text",
+        374,
+        120,
+        "15 mA"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tutorial sheet, Q18",
+     "q": "Find \\(V_o\\) in the circuit.",
+     "ar": "KVL ويا مصدر معتمد. اكتب VA بدلالة I.",
+     "fig": {
+      "title": "Tutorial Q18",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M70 40H85"
+       ],
+       [
+        "line",
+        "M85 40H102.5M162.5 40H180"
+       ],
+       [
+        "res",
+        132.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        132.5,
+        20,
+        "4 k"
+       ],
+       [
+        "note",
+        98.5,
+        56,
+        "+"
+       ],
+       [
+        "note",
+        166.5,
+        56,
+        "−"
+       ],
+       [
+        "line",
+        "M180 40H185"
+       ],
+       [
+        "line",
+        "M185 40H202.5M262.5 40H280"
+       ],
+       [
+        "line",
+        "M202.5 40L213.5 40M251.5 40L262.5 40"
+       ],
+       [
+        "poly",
+        "M251.5 40L232.5 57L213.5 40L232.5 23Z"
+       ],
+       [
+        "line",
+        "M236.5 40h8M240.5 36v8M220.5 40h8"
+       ],
+       [
+        "text",
+        232.5,
+        20,
+        "2 V_A"
+       ],
+       [
+        "line",
+        "M280 40H345"
+       ],
+       [
+        "line",
+        "M70 190H345"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 131M70 99L70 85"
+       ],
+       [
+        "circle",
+        70,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M66 107h8M70 103v8M66 123h8"
+       ],
+       [
+        "text",
+        35.7,
+        120,
+        "6 V"
+       ],
+       [
+        "line",
+        "M285 40V85M285 145V190"
+       ],
+       [
+        "res",
+        285,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        311.3,
+        120,
+        "8 k"
+       ],
+       [
+        "circle",
+        345,
+        40,
+        3.5
+       ],
+       [
+        "circle",
+        345,
+        190,
+        3.5
+       ],
+       [
+        "text",
+        363,
+        120,
+        "V_o"
+       ],
+       [
+        "note",
+        363,
+        66,
+        "+"
+       ],
+       [
+        "note",
+        363,
+        176,
+        "−"
+       ],
+       [
+        "dot",
+        285,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        285,
+        190,
+        ""
+       ],
+       [
+        "note",
+        132,
+        72,
+        "V_A"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tutorial sheet, Q20",
+     "q": "Find \\(V_o\\) in the network.",
+     "ar": "KCL بعقدة وحدة. اكتب كل التيارات بدلالة Vo.",
+     "fig": {
+      "title": "Tutorial Q20",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M50 40H352"
+       ],
+       [
+        "line",
+        "M50 190H352"
+       ],
+       [
+        "line",
+        "M50 40V85M50 145V190"
+       ],
+       [
+        "res",
+        50,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        76.3,
+        120,
+        "4 k"
+       ],
+       [
+        "sum",
+        34,
+        98,
+        34,
+        132
+       ],
+       [
+        "text",
+        16.8,
+        120,
+        "I_x"
+       ],
+       [
+        "line",
+        "M125 40V85M125 145V190"
+       ],
+       [
+        "line",
+        "M125 145L125 131M125 99L125 85"
+       ],
+       [
+        "circle",
+        125,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M125 124L125 106M120 112L125 106L130 112"
+       ],
+       [
+        "text",
+        163.4,
+        120,
+        "6 mA"
+       ],
+       [
+        "line",
+        "M205 40V85M205 145V190"
+       ],
+       [
+        "res",
+        205,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        231.3,
+        120,
+        "6 k"
+       ],
+       [
+        "line",
+        "M270 40V85M270 145V190"
+       ],
+       [
+        "line",
+        "M270 145L270 134M270 96L270 85"
+       ],
+       [
+        "poly",
+        "M270 96L287 115L270 134L253 115Z"
+       ],
+       [
+        "line",
+        "M270 124L270 106M265 112L270 106L275 112"
+       ],
+       [
+        "text",
+        316.6,
+        120,
+        "0.5 I_x"
+       ],
+       [
+        "line",
+        "M352 40V85M352 145V190"
+       ],
+       [
+        "res",
+        352,
+        115,
+        "",
+        1
+       ],
+       [
+        "dot",
+        125,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        125,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        205,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        205,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        270,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        270,
+        190,
+        ""
+       ],
+       [
+        "text",
+        376,
+        96,
+        "12 k"
+       ],
+       [
+        "note",
+        376,
+        122,
+        "V_o"
+       ]
+      ]
+     }
+    }
+   ],
+   "branches": [
+    {
+     "h": "KCL: currents at a node",
+     "items": [
+      {
+       "n": "KCL",
+       "en": "\\[\\sum \\gv{i_{in}}=\\sum \\gv{i_{out}}\\]",
+       "ar": "قانون التيار: كل تيار يدخل للعقدة لازم يطلع منها. مجموع الداخل يساوي مجموع الطالع.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Steps of KCL",
+       "en": "1) Choose a node 2) Draw an arrow for each current, guess the direction if it is unknown 3) Write: sum in = sum out 4) Solve. A negative answer means the opposite direction",
+       "ar": "1) اختار عقدة 2) ارسم سهم لكل تيار، وإذا ما تعرف اتجاهه افرضه 3) اكتب مجموع الداخل يساوي مجموع الطالع 4) حل، وإذا طلع سالب فالاتجاه عكس فرضك",
+       "key": 1,
+       "kind": "steps",
+       "ex": 1
+      }
+     ]
+    },
+    {
+     "h": "KVL: voltages around a loop",
+     "items": [
+      {
+       "n": "KVL",
+       "en": "\\[\\sum \\gv{v}=0\\ \\text{around a closed loop}\\]",
+       "ar": "قانون الفولتية: إذا درت دورة كاملة ورجعت لنفس النقطة، مجموع الفولتيات صفر.",
+       "key": 1,
+       "kind": "law",
+       "ex": 2
+      },
+      {
+       "n": "Sign rule",
+       "en": "Write the sign of the terminal you meet first",
+       "ar": "الإشارة: امشي ويا عقرب الساعة، واكتب إشارة الطرف اللي توصله أول. وصلت للسالب أول؟ اكتب سالب.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 2
+      },
+      {
+       "n": "Steps of KVL",
+       "en": "1) Mark + and − on every resistor: the current enters at + 2) Choose a loop and go clockwise 3) Write each voltage with the sign you meet first 4) Make the sum zero 5) Replace each resistor voltage with IR and solve",
+       "ar": "1) حط الموجب والسالب على كل مقاومة، والتيار يدخل من الموجب 2) اختار حلقة وامشي ويا عقرب الساعة 3) اكتب كل فولتية بالإشارة اللي توصلها أول 4) خلي المجموع صفر 5) عوض فولتية المقاومة بـ IR وحل",
+       "key": 1,
+       "kind": "steps",
+       "ex": 7
+      },
+      {
+       "n": "KCL or KVL",
+       "en": "One loop: use KVL. One pair of nodes: use KCL",
+       "ar": "حلقة وحدة استعمل KVL. وإذا كل العناصر بين نفس العقدتين استعمل KCL.",
+       "key": 1,
+       "kind": "when"
+      }
+     ]
+    },
+    {
+     "h": "Dividers",
+     "items": [
+      {
+       "n": "Voltage divider",
+       "en": "\\[\\ou{v_1}=\\gv{v}\\,\\frac{\\gv{R_1}}{\\gv{R_1}+\\gv{R_2}}\\]",
+       "ar": "تقسيم الفولتية للتوالي: فوگ نفس المقاومة اللي تريد فولتيتها. المقاومة الأكبر تاخذ فولتية أكثر.",
+       "key": 1,
+       "kind": "law",
+       "ex": 8
+      },
+      {
+       "n": "Current divider",
+       "en": "\\[\\ou{i_1}=\\gv{i}\\,\\frac{\\gv{R_2}}{\\gv{R_1}+\\gv{R_2}}\\]",
+       "ar": "تقسيم التيار للتوازي: فوگ المقاومة الثانية، مو نفسها. المقاومة الأصغر تاخذ تيار أكثر.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Do not mix them",
+       "en": "Voltage divider: same R on top. Current divider: the other R on top",
+       "ar": "هذا أكثر غلط يصير: بالفولتية نفس المقاومة فوگ، وبالتيار المقاومة الثانية فوگ.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Add voltage sources in series",
+       "en": "\\(v=v_1+v_2\\)",
+       "ar": "مصادر الفولتية بالتوالي تنجمع، وإذا وحدة معاكسة تنطرح.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Add current sources in parallel",
+       "en": "\\(i=i_1+i_2\\)",
+       "ar": "مصادر التيار بالتوازي تنجمع ويا إشاراتها. اللي سهمه معاكس ينطرح.",
+       "key": 1,
+       "kind": "law"
+      }
+     ]
+    },
+    {
+     "h": "Circuits with dependent sources",
+     "items": [
+      {
+       "n": "Steps with a dependent source",
+       "en": "1) Treat it like a normal source and write KVL or KCL 2) Write the control variable in terms of the unknown 3) Substitute it 4) Solve one equation with one unknown",
+       "ar": "1) عامله مثل المصدر العادي واكتب KVL أو KCL 2) اكتب المتغير اللي يعتمد عليه بدلالة المجهول 3) عوضه 4) تبقى معادلة وحدة بمجهول واحد، حلها",
+       "key": 1,
+       "kind": "steps",
+       "ex": 9
+      },
+      {
+       "n": "Do not forget the control",
+       "en": "You need one more equation for the control variable",
+       "ar": "إذا بقى عندك مجهولين، فالمعادلة الناقصة هي معادلة المتغير المتحكم، وهي عادة قانون أوم على مقاومة.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Words before nodal analysis",
+     "d": "The quiz covers up to here",
+     "dAr": "الكويز لحد بداية Nodal Analysis، فهاي التعاريف داخلة.",
+     "items": [
+      {
+       "n": "Node",
+       "en": "A point where two or more elements join",
+       "ar": "العقدة: نقطة يلتقون بيها عنصرين أو أكثر.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Essential node",
+       "en": "A node where three or more elements join",
+       "ar": "العقدة الأساسية: يلتقون بيها ثلاثة أو أكثر.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Path and branch",
+       "en": "Path: elements one after another, none repeated. Branch: a path that connects two nodes",
+       "ar": "المسار: عناصر ورا بعض بدون تكرار. الفرع: مسار يربط عقدتين.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Essential branch",
+       "en": "Connects two essential nodes without passing through another one",
+       "ar": "الفرع الأساسي: يربط عقدتين أساسيتين بدون ما يمر بثالثة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Loop",
+       "en": "A path that ends at the node where it started",
+       "ar": "الحلقة: مسار يرجع لنفس العقدة اللي بدا منها.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Mesh",
+       "en": "A loop with no other loop inside it",
+       "ar": "الـ mesh: حلقة ما بيها أي حلقة جواها.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "KCL",
+     "ar": "قانون كيرشوف للتيار",
+     "t": "\\sum \\gv{i_{in}}=\\sum \\gv{i_{out}}",
+     "w": "At one node, usually when elements are in parallel",
+     "wAr": "عند عقدة، وعادة من تكون العناصر توازي.",
+     "fig": "kcl",
+     "ex": 1
+    },
+    {
+     "n": "KVL",
+     "ar": "قانون كيرشوف للفولتية",
+     "t": "\\sum \\gv{v}=0",
+     "w": "Around one closed loop, usually when elements are in series",
+     "wAr": "حول حلقة مغلقة، وعادة من تكون العناصر توالي.",
+     "fig": "kvl",
+     "ex": 2
+    },
+    {
+     "n": "Voltage divider",
+     "ar": "تقسيم الفولتية",
+     "t": "\\ou{v_1}=\\gv{v}\\,\\frac{\\gv{R_1}}{\\gv{R_1}+\\gv{R_2}}",
+     "w": "Resistors in series, and the total voltage is known",
+     "wAr": "مقاومات توالي والفولتية الكلية معلومة.",
+     "fig": "vd",
+     "ex": 8
+    },
+    {
+     "n": "Current divider",
+     "ar": "تقسيم التيار",
+     "t": "\\ou{i_1}=\\gv{i}\\,\\frac{\\gv{R_2}}{\\gv{R_1}+\\gv{R_2}}",
+     "w": "Two resistors in parallel, and the total current is known",
+     "wAr": "مقاومتين توازي والتيار الكلي معلوم.",
+     "fig": "cd",
+     "also": [
+      "\\ou{i_2}=\\gv{i}\\,\\frac{\\gv{R_1}}{\\gv{R_1}+\\gv{R_2}}"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "use": "KCL",
+     "q": "Write the KCL equation at each of the four nodes.",
+     "ar": "اكتب معادلة KCL لكل عقدة من الأربعة.",
+     "fig": {
+      "title": "Four nodes",
+      "height": 250,
+      "shapes": [
+       [
+        "line",
+        "M70 110V30H170M230 30H330V110M70 110H90M150 110H200M200 110H230M290 110H330M330 110V120M330 180V215H70M200 110V120M200 180V215M70 110V130M70 190V215"
+       ],
+       [
+        "res",
+        200,
+        30,
+        ""
+       ],
+       [
+        "text",
+        200,
+        14,
+        "R₁"
+       ],
+       [
+        "res",
+        120,
+        110,
+        ""
+       ],
+       [
+        "text",
+        120,
+        134,
+        "R₂"
+       ],
+       [
+        "line",
+        "M290 110L279 110M241 110L230 110"
+       ],
+       [
+        "poly",
+        "M241 110L260 93L279 110L260 127Z"
+       ],
+       [
+        "line",
+        "M269 110L251 110M257 115L251 110L257 105"
+       ],
+       [
+        "text",
+        262,
+        146,
+        "50 i₂"
+       ],
+       [
+        "res",
+        200,
+        150,
+        "",
+        1
+       ],
+       [
+        "text",
+        224,
+        155,
+        "R₃"
+       ],
+       [
+        "res",
+        330,
+        150,
+        "",
+        1
+       ],
+       [
+        "text",
+        354,
+        155,
+        "R₄"
+       ],
+       [
+        "line",
+        "M70 190L70 176M70 144L70 130"
+       ],
+       [
+        "circle",
+        70,
+        160,
+        16
+       ],
+       [
+        "line",
+        "M66 152h8M70 148v8M66 168h8"
+       ],
+       [
+        "text",
+        38,
+        165,
+        "V_s"
+       ],
+       [
+        "dot",
+        70,
+        110,
+        ""
+       ],
+       [
+        "dot",
+        200,
+        110,
+        ""
+       ],
+       [
+        "dot",
+        330,
+        110,
+        ""
+       ],
+       [
+        "dot",
+        200,
+        215,
+        ""
+       ],
+       [
+        "text",
+        52,
+        108,
+        "1"
+       ],
+       [
+        "text",
+        200,
+        98,
+        "2"
+       ],
+       [
+        "text",
+        348,
+        108,
+        "3"
+       ],
+       [
+        "text",
+        200,
+        240,
+        "4"
+       ],
+       [
+        "sum",
+        95,
+        42,
+        135,
+        42
+       ],
+       [
+        "note",
+        115,
+        58,
+        "i₁"
+       ],
+       [
+        "sum",
+        88,
+        98,
+        116,
+        98
+       ],
+       [
+        "note",
+        102,
+        90,
+        "i₂"
+       ],
+       [
+        "sum",
+        184,
+        130,
+        184,
+        170
+       ],
+       [
+        "note",
+        170,
+        154,
+        "i₃"
+       ],
+       [
+        "sum",
+        314,
+        130,
+        314,
+        170
+       ],
+       [
+        "note",
+        300,
+        154,
+        "i₄"
+       ],
+       [
+        "sum",
+        170,
+        204,
+        120,
+        204
+       ],
+       [
+        "note",
+        145,
+        196,
+        "i₅"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Node 1: \\(i_5=i_1+i_2\\)",
+       "ar": "الـ i5 داخل، والـ i1 والـ i2 طالعات."
+      },
+      {
+       "t": "Node 2: \\(i_2+50i_2=i_3\\)",
+       "ar": "المصدر المعتمد سهمه للعقدة 2، فهو داخل."
+      },
+      {
+       "t": "Node 3: \\(i_1=50i_2+i_4\\)",
+       "ar": "الـ i1 يدخل، والباقي يطلع."
+      },
+      {
+       "t": "Node 4: \\(i_3+i_4=i_5\\)",
+       "ar": "يلتقون ويرجعون للمصدر."
+      }
+     ],
+     "answer": "\\(i_5=i_1+i_2\\), \\(i_3=51\\,i_2\\), \\(i_1=50i_2+i_4\\), \\(i_5=i_3+i_4\\)"
+    },
+    {
+     "use": "KVL",
+     "q": "Find \\(V_{R3}\\) using KVL. \\(V_{s1}=30\\), \\(V_{R1}=18\\), \\(V_{s2}=5\\), \\(V_{R2}=12\\), \\(V_{s3}=15\\ \\text{V}\\).",
+     "ar": "جد فولتية R3 باستعمال KVL.",
+     "fig": {
+      "title": "One loop",
+      "height": 240,
+      "shapes": [
+       [
+        "line",
+        "M70 40H80"
+       ],
+       [
+        "line",
+        "M80 40H105M165 40H190"
+       ],
+       [
+        "res",
+        135,
+        40,
+        ""
+       ],
+       [
+        "text",
+        135,
+        20,
+        "R₁ 18 V"
+       ],
+       [
+        "note",
+        101,
+        56,
+        "+"
+       ],
+       [
+        "note",
+        169,
+        56,
+        "−"
+       ],
+       [
+        "line",
+        "M190 40H205"
+       ],
+       [
+        "line",
+        "M205 40H230M290 40H315"
+       ],
+       [
+        "line",
+        "M230 40L244 40M276 40L290 40"
+       ],
+       [
+        "circle",
+        260,
+        40,
+        16
+       ],
+       [
+        "line",
+        "M264 40h8M268 36v8M248 40h8"
+       ],
+       [
+        "text",
+        260,
+        20,
+        "5 V"
+       ],
+       [
+        "line",
+        "M315 40H330"
+       ],
+       [
+        "line",
+        "M70 190H80"
+       ],
+       [
+        "line",
+        "M80 190H105M165 190H190"
+       ],
+       [
+        "res",
+        135,
+        190,
+        ""
+       ],
+       [
+        "text",
+        135,
+        222,
+        "R₃"
+       ],
+       [
+        "line",
+        "M190 190H205"
+       ],
+       [
+        "line",
+        "M205 190H230M290 190H315"
+       ],
+       [
+        "line",
+        "M290 190L276 190M244 190L230 190"
+       ],
+       [
+        "circle",
+        260,
+        190,
+        16
+       ],
+       [
+        "line",
+        "M248 190h8M252 186v8M264 190h8"
+       ],
+       [
+        "text",
+        260,
+        222,
+        "15 V"
+       ],
+       [
+        "line",
+        "M315 190H330"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 131M70 99L70 85"
+       ],
+       [
+        "circle",
+        70,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M66 107h8M70 103v8M66 123h8"
+       ],
+       [
+        "text",
+        31.6,
+        120,
+        "30 V"
+       ],
+       [
+        "line",
+        "M330 40V85M330 145V190"
+       ],
+       [
+        "res",
+        330,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        299.6,
+        120,
+        "12 V"
+       ],
+       [
+        "note",
+        346,
+        95,
+        "+"
+       ],
+       [
+        "note",
+        346,
+        143,
+        "−"
+       ],
+       [
+        "note",
+        100,
+        178,
+        "−"
+       ],
+       [
+        "note",
+        172,
+        178,
+        "+"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Start at the source and go clockwise",
+       "ar": "ابدي من المصدر وامشي ويا عقرب الساعة."
+      },
+      {
+       "t": "\\(-30+18-5+12-15+V_{R3}=0\\)",
+       "ar": "اكتب كل فولتية بإشارة الطرف اللي توصله أول. المصادر الثلاثة نوصل لسالبها أول."
+      },
+      {
+       "t": "\\(V_{R3}=30-18+5-12+15=20\\ \\text{V}\\)",
+       "ar": "انقل الباقي للطرف الثاني."
+      }
+     ],
+     "answer": "\\(V_{R3}=20\\ \\text{V}\\)"
+    },
+    {
+     "use": "KVL ومصدر معتمد",
+     "q": "Find the KVL equation for the two paths abda and bcdb.",
+     "ar": "اكتب معادلة KVL للحلقتين.",
+     "fig": {
+      "title": "Two loops",
+      "height": 235,
+      "shapes": [
+       [
+        "line",
+        "M60 40H75"
+       ],
+       [
+        "line",
+        "M75 40H100M160 40H185"
+       ],
+       [
+        "res",
+        130,
+        40,
+        ""
+       ],
+       [
+        "text",
+        130,
+        20,
+        "R₁"
+       ],
+       [
+        "note",
+        96,
+        56,
+        "+"
+       ],
+       [
+        "note",
+        164,
+        56,
+        "−"
+       ],
+       [
+        "line",
+        "M185 40H205"
+       ],
+       [
+        "line",
+        "M205 40H232.5M292.5 40H320"
+       ],
+       [
+        "line",
+        "M292.5 40L281.5 40M243.5 40L232.5 40"
+       ],
+       [
+        "poly",
+        "M243.5 40L262.5 23L281.5 40L262.5 57Z"
+       ],
+       [
+        "line",
+        "M250.5 40h8M254.5 36v8M266.5 40h8"
+       ],
+       [
+        "text",
+        262.5,
+        20,
+        "20 V_R1"
+       ],
+       [
+        "line",
+        "M320 40H330"
+       ],
+       [
+        "line",
+        "M60 190H330"
+       ],
+       [
+        "line",
+        "M60 40V85M60 145V190"
+       ],
+       [
+        "line",
+        "M60 145L60 131M60 99L60 85"
+       ],
+       [
+        "circle",
+        60,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M56 107h8M60 103v8M56 123h8"
+       ],
+       [
+        "text",
+        29.8,
+        120,
+        "V_s"
+       ],
+       [
+        "line",
+        "M195 40V85M195 145V190"
+       ],
+       [
+        "res",
+        195,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        217.2,
+        120,
+        "R₂"
+       ],
+       [
+        "note",
+        179,
+        95,
+        "+"
+       ],
+       [
+        "note",
+        179,
+        143,
+        "−"
+       ],
+       [
+        "line",
+        "M330 40V85M330 145V190"
+       ],
+       [
+        "res",
+        330,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        307.8,
+        120,
+        "R₃"
+       ],
+       [
+        "note",
+        346,
+        95,
+        "+"
+       ],
+       [
+        "note",
+        346,
+        143,
+        "−"
+       ],
+       [
+        "dot",
+        195,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        195,
+        190,
+        ""
+       ],
+       [
+        "text",
+        56,
+        28,
+        "a"
+       ],
+       [
+        "text",
+        195,
+        28,
+        "b"
+       ],
+       [
+        "text",
+        336,
+        28,
+        "c"
+       ],
+       [
+        "text",
+        195,
+        212,
+        "d"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "abda: \\(v_{R1}+v_{R2}-v_s=0\\)",
+       "ar": "من a إلى b إلى d ونرجع لـ a."
+      },
+      {
+       "t": "bcdb: \\(20v_{R1}+v_{R3}-v_{R2}=0\\)",
+       "ar": "المصدر المعتمد نوصل لموجبه أول، والـ R2 نصعد بيها من السالب."
+      }
+     ],
+     "answer": "\\(v_{R1}+v_{R2}=v_s\\) and \\(20v_{R1}+v_{R3}=v_{R2}\\)"
+    },
+    {
+     "use": "مقاومة مكافئة",
+     "q": "Find the equivalent resistance seen from the two terminals.",
+     "ar": "جد المقاومة المكافئة من الطرفين.",
+     "fig": {
+      "title": "Equivalent resistance",
+      "height": 235,
+      "shapes": [
+       [
+        "line",
+        "M30 40H40M100 40H120M120 40H140M200 40H215M215 40H240M300 40H330V65M330 125V190H310M250 190H215M120 40V85M120 145V190M215 40V85M215 145V190M215 190H190M130 190H30M120 40L146.400 81.700M188.500 148.200L215 190M330 40L303 75.500M242 154.900L215 190"
+       ],
+       [
+        "res",
+        70,
+        40,
+        ""
+       ],
+       [
+        "text",
+        70,
+        20,
+        "2 k"
+       ],
+       [
+        "res",
+        170,
+        40,
+        ""
+       ],
+       [
+        "text",
+        170,
+        20,
+        "2 k"
+       ],
+       [
+        "res",
+        270,
+        40,
+        ""
+       ],
+       [
+        "text",
+        270,
+        20,
+        "10 k"
+       ],
+       [
+        "res",
+        120,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        94,
+        120,
+        "4 k"
+       ],
+       [
+        "res",
+        215,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        236,
+        100,
+        "6 k"
+       ],
+       [
+        "res",
+        330,
+        95,
+        "",
+        1
+       ],
+       [
+        "text",
+        356,
+        100,
+        "1 k"
+       ],
+       [
+        "res",
+        280,
+        190,
+        ""
+       ],
+       [
+        "text",
+        280,
+        222,
+        "2 k"
+       ],
+       [
+        "res",
+        160,
+        190,
+        ""
+       ],
+       [
+        "text",
+        160,
+        222,
+        "9 k"
+       ],
+       [
+        "line",
+        "M146.400 81.700l6 2l-1 9l12 0l-3 11l13-1l-4 11l12 0l-3 11l12 0l-1.900 23.500"
+       ],
+       [
+        "text",
+        156,
+        140,
+        "6 k"
+       ],
+       [
+        "line",
+        "M303 75.500l-3 5l-13-2l3 11l-14-1l4 12l-15-1l4 12l-14-1l3 12l-13 0l-3 32.400"
+       ],
+       [
+        "text",
+        294,
+        140,
+        "6 k"
+       ],
+       [
+        "dot",
+        120,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        215,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        330,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        215,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        120,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        30,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        30,
+        190,
+        ""
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(1+2=3\\), \\(3\\parallel6=2\\), \\(2+10=12\\ \\text{k}\\Omega\\)",
+       "ar": "ابدي من اليمين: توالي، بعدها توازي ويا الـ 6 المايلة، بعدها توالي ويا الـ 10."
+      },
+      {
+       "t": "\\(12\\parallel6=4\\), \\(4+2=6\\ \\text{k}\\Omega\\)",
+       "ar": "توازي ويا الـ 6 العمودية، وبعدها توالي ويا الـ 2."
+      },
+      {
+       "t": "\\(6\\parallel6=3\\ \\text{k}\\Omega\\)",
+       "ar": "توازي ويا الـ 6 المايلة الثانية."
+      },
+      {
+       "t": "\\(3+9=12\\ \\text{k}\\Omega\\)",
+       "ar": "توالي ويا الـ 9 اللي جوه."
+      },
+      {
+       "t": "\\(12\\parallel4=3\\), \\(3+2=5\\ \\text{k}\\Omega\\)",
+       "ar": "آخر توازي ويا الـ 4، وبعدها الـ 2 الأولى."
+      }
+     ],
+     "answer": "\\(R_{eq}=5\\ \\text{k}\\Omega\\)"
+    },
+    {
+     "use": "كل التيارات",
+     "q": "Find all the currents and voltages.",
+     "ar": "جد كل التيارات والفولتيات.",
+     "fig": {
+      "title": "Find everything",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M50 40H58"
+       ],
+       [
+        "line",
+        "M58 40H70M130 40H142"
+       ],
+       [
+        "res",
+        100,
+        40,
+        ""
+       ],
+       [
+        "text",
+        100,
+        20,
+        "9 k"
+       ],
+       [
+        "line",
+        "M142 40H156"
+       ],
+       [
+        "line",
+        "M156 40H167.5M227.5 40H239"
+       ],
+       [
+        "res",
+        197.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        197.5,
+        20,
+        "3 k"
+       ],
+       [
+        "line",
+        "M239 40H252"
+       ],
+       [
+        "line",
+        "M252 40H265M325 40H338"
+       ],
+       [
+        "res",
+        295,
+        40,
+        ""
+       ],
+       [
+        "text",
+        295,
+        20,
+        "9 k"
+       ],
+       [
+        "line",
+        "M338 40H345"
+       ],
+       [
+        "line",
+        "M50 190H345"
+       ],
+       [
+        "line",
+        "M50 40V85M50 145V190"
+       ],
+       [
+        "line",
+        "M50 145L50 131M50 99L50 85"
+       ],
+       [
+        "circle",
+        50,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M46 107h8M50 103v8M46 123h8"
+       ],
+       [
+        "line",
+        "M150 40V85M150 145V190"
+       ],
+       [
+        "res",
+        150,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        176.3,
+        120,
+        "6 k"
+       ],
+       [
+        "line",
+        "M245 40V85M245 145V190"
+       ],
+       [
+        "res",
+        245,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        271.3,
+        120,
+        "4 k"
+       ],
+       [
+        "line",
+        "M345 40V85M345 145V190"
+       ],
+       [
+        "res",
+        345,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        318.7,
+        120,
+        "3 k"
+       ],
+       [
+        "dot",
+        150,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        150,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        245,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        245,
+        190,
+        ""
+       ],
+       [
+        "text",
+        24,
+        88,
+        "12 V"
+       ],
+       [
+        "note",
+        138,
+        60,
+        "V_a"
+       ],
+       [
+        "note",
+        232,
+        60,
+        "V_b"
+       ],
+       [
+        "note",
+        362,
+        60,
+        "V_c"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(R=[((3+9)\\parallel4)+3]\\parallel6=3\\ \\text{k}\\Omega\\)",
+       "ar": "من اليمين: 12 توازي 4 تطلع 3، زائد 3 تطلع 6، توازي 6 تطلع 3."
+      },
+      {
+       "t": "\\(\\displaystyle I_1=\\frac{12}{9+3}=1\\ \\text{mA},\\quad V_a=3(1)=3\\ \\text{V}\\)",
+       "ar": "هسه الدائرة 9 ويا 3 توالي."
+      },
+      {
+       "t": "\\(\\displaystyle I_2=\\frac{3}{6}=0.5\\ \\text{mA},\\quad I_3=1-0.5=0.5\\ \\text{mA}\\)",
+       "ar": "KCL عند العقدة الأولى."
+      },
+      {
+       "t": "\\(V_b=3-0.5(3)=1.5\\ \\text{V}\\)",
+       "ar": "نطرح الهبوط على الـ 3 كيلو."
+      },
+      {
+       "t": "\\(\\displaystyle I_5=\\frac{1.5}{9+3}=\\frac18\\ \\text{mA},\\quad I_4=\\frac{1.5}{4}=\\frac38\\ \\text{mA}\\)",
+       "ar": "مجموعهن 0.5، صحيح. (I4 ما مكتوبة بالملزمة، حسبتها للتأكد.)"
+      },
+      {
+       "t": "\\(V_c=\\dfrac18(3)=\\dfrac38\\ \\text{V}\\)",
+       "ar": "قانون أوم على آخر مقاومة."
+      }
+     ],
+     "answer": "\\(I_1=1\\), \\(I_2=I_3=\\frac12\\), \\(I_5=\\frac18\\ \\text{mA}\\), \\(V_a=3\\), \\(V_b=1.5\\), \\(V_c=\\frac38\\ \\text{V}\\)"
+    },
+    {
+     "use": "من الآخر للمصدر",
+     "q": "Find the source voltage \\(V_o\\) if \\(I_4=\\frac12\\ \\text{mA}\\) flows in the \\(6\\ \\text{k}\\Omega\\) resistor of the bottom pair.",
+     "ar": "تيار آخر مقاومة معلوم. ارجع خطوة خطوة لحد المصدر.",
+     "fig": {
+      "title": "Work backwards",
+      "height": 270,
+      "shapes": [
+       [
+        "line",
+        "M50 100V30H75M135 30H200M200 30H225M285 30H340V85M340 145V250H200M200 30V45M200 105V130M170 130H230M170 130V145M230 130V145M170 205V230M230 205V230M170 230H230M200 230V250M200 250H150M90 250H50V160"
+       ],
+       [
+        "line",
+        "M50 160L50 146M50 114L50 100"
+       ],
+       [
+        "circle",
+        50,
+        130,
+        16
+       ],
+       [
+        "line",
+        "M46 122h8M50 118v8M46 138h8"
+       ],
+       [
+        "text",
+        22,
+        135,
+        "V_o"
+       ],
+       [
+        "res",
+        105,
+        30,
+        ""
+       ],
+       [
+        "text",
+        105,
+        14,
+        "6 k"
+       ],
+       [
+        "res",
+        255,
+        30,
+        ""
+       ],
+       [
+        "text",
+        255,
+        14,
+        "3 k"
+       ],
+       [
+        "res",
+        200,
+        75,
+        "",
+        1
+       ],
+       [
+        "text",
+        222,
+        80,
+        "2 k"
+       ],
+       [
+        "res",
+        170,
+        175,
+        "",
+        1
+       ],
+       [
+        "text",
+        148,
+        180,
+        "3 k"
+       ],
+       [
+        "res",
+        230,
+        175,
+        "",
+        1
+       ],
+       [
+        "text",
+        252,
+        180,
+        "6 k"
+       ],
+       [
+        "res",
+        340,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        362,
+        120,
+        "1 k"
+       ],
+       [
+        "res",
+        120,
+        250,
+        ""
+       ],
+       [
+        "text",
+        120,
+        236,
+        "4 k"
+       ],
+       [
+        "dot",
+        200,
+        30,
+        ""
+       ],
+       [
+        "dot",
+        200,
+        250,
+        ""
+       ],
+       [
+        "dot",
+        200,
+        130,
+        ""
+       ],
+       [
+        "dot",
+        200,
+        230,
+        ""
+       ],
+       [
+        "note",
+        184,
+        80,
+        "V_a"
+       ],
+       [
+        "note",
+        200,
+        180,
+        "V_b"
+       ],
+       [
+        "sum",
+        268,
+        150,
+        268,
+        190
+       ],
+       [
+        "text",
+        286,
+        175,
+        "I₄"
+       ],
+       [
+        "arrow",
+        "M54 18H82"
+       ],
+       [
+        "note",
+        68,
+        10,
+        "I₁"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(V_b=0.5(6)=3\\ \\text{V}\\)",
+       "ar": "قانون أوم على الـ 6."
+      },
+      {
+       "t": "\\(\\displaystyle I_3=\\frac33=1\\ \\text{mA},\\quad I_2=1+0.5=1.5\\ \\text{mA}\\)",
+       "ar": "نفس الفولتية على الـ 3، وبعدها KCL."
+      },
+      {
+       "t": "\\(V_a=1.5(2)=3\\ \\text{V}\\)",
+       "ar": "الـ 2 كيلو يمر بيها I2."
+      },
+      {
+       "t": "\\(\\displaystyle I_5=\\frac{V_a+V_b}{3+1}=\\frac{6}{4}=1.5\\ \\text{mA}\\)",
+       "ar": "الفرع اليمين توازي ويا الاثنين سوا."
+      },
+      {
+       "t": "\\(I_1=1.5+1.5=3\\ \\text{mA}\\)",
+       "ar": "KCL."
+      },
+      {
+       "t": "\\(V_o=6(3)+3+3+4(3)=36\\ \\text{V}\\)",
+       "ar": "KVL حول الحلقة."
+      }
+     ],
+     "answer": "\\(V_o=36\\ \\text{V}\\)"
+    },
+    {
+     "use": "KVL ومصدر معتمد",
+     "q": "Find \\(V_o\\) using KVL.",
+     "ar": "جد Vo باستعمال KVL. المصدر المعتمد يعتمد على I1.",
+     "fig": {
+      "title": "Dependent source, KVL",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M70 40H85"
+       ],
+       [
+        "line",
+        "M85 40H105M165 40H185"
+       ],
+       [
+        "res",
+        135,
+        40,
+        ""
+       ],
+       [
+        "text",
+        135,
+        20,
+        "3 k"
+       ],
+       [
+        "line",
+        "M185 40H195"
+       ],
+       [
+        "line",
+        "M195 40H217.5M277.5 40H300"
+       ],
+       [
+        "line",
+        "M217.5 40L228.5 40M266.5 40L277.5 40"
+       ],
+       [
+        "poly",
+        "M266.5 40L247.5 57L228.5 40L247.5 23Z"
+       ],
+       [
+        "line",
+        "M251.5 40h8M255.5 36v8M235.5 40h8"
+       ],
+       [
+        "text",
+        247.5,
+        20,
+        "2000 I₁"
+       ],
+       [
+        "line",
+        "M300 40H310"
+       ],
+       [
+        "line",
+        "M70 190H310"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 131M70 99L70 85"
+       ],
+       [
+        "circle",
+        70,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M66 107h8M70 103v8M66 123h8"
+       ],
+       [
+        "text",
+        31.6,
+        120,
+        "12 V"
+       ],
+       [
+        "line",
+        "M310 40V85M310 145V190"
+       ],
+       [
+        "res",
+        310,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        336.3,
+        120,
+        "5 k"
+       ],
+       [
+        "note",
+        294,
+        95,
+        "+"
+       ],
+       [
+        "note",
+        294,
+        143,
+        "−"
+       ],
+       [
+        "sum",
+        100,
+        56,
+        160,
+        56
+       ],
+       [
+        "note",
+        130,
+        72,
+        "I₁"
+       ],
+       [
+        "text",
+        264,
+        120,
+        "V_o"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(-12+3I_1-2I_1+5I_1=0\\)",
+       "ar": "بالملي والكيلو. المصدر المعتمد نوصل لسالبه أول، فهو سالب."
+      },
+      {
+       "t": "\\(6I_1=12\\ \\Rightarrow\\ I_1=2\\ \\text{mA}\\)",
+       "ar": "3 ناقص 2 زائد 5 تساوي 6."
+      },
+      {
+       "t": "\\(V_o=5(2)=10\\ \\text{V}\\)",
+       "ar": "قانون أوم على الـ 5."
+      }
+     ],
+     "answer": "\\(V_o=10\\ \\text{V}\\)"
+    },
+    {
+     "use": "KCL وتقسيم فولتية",
+     "q": "Find \\(V_o\\) using KCL. The dependent source is \\(4I_o\\), and \\(I_o\\) flows in the \\(3\\ \\text{k}\\Omega\\) resistor.",
+     "ar": "جد Vo باستعمال KCL، وبعدها تقسيم الفولتية.",
+     "fig": {
+      "title": "Dependent source, KCL",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M60 40H330"
+       ],
+       [
+        "line",
+        "M60 190H330"
+       ],
+       [
+        "line",
+        "M60 40V85M60 145V190"
+       ],
+       [
+        "line",
+        "M60 85L60 99M60 131L60 145"
+       ],
+       [
+        "circle",
+        60,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M60 106L60 124M65 118L60 124L55 118"
+       ],
+       [
+        "line",
+        "M155 40V45M155 105V125M155 185V190"
+       ],
+       [
+        "res",
+        155,
+        75,
+        "",
+        1
+       ],
+       [
+        "text",
+        181.3,
+        80,
+        "2 k"
+       ],
+       [
+        "res",
+        155,
+        155,
+        "",
+        1
+       ],
+       [
+        "text",
+        181.3,
+        160,
+        "4 k"
+       ],
+       [
+        "note",
+        139,
+        135,
+        "+"
+       ],
+       [
+        "note",
+        139,
+        183,
+        "−"
+       ],
+       [
+        "line",
+        "M250 40V85M250 145V190"
+       ],
+       [
+        "res",
+        250,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        276.3,
+        120,
+        "3 k"
+       ],
+       [
+        "sum",
+        234,
+        98,
+        234,
+        132
+       ],
+       [
+        "text",
+        216.8,
+        120,
+        "I_o"
+       ],
+       [
+        "line",
+        "M330 40V85M330 145V190"
+       ],
+       [
+        "line",
+        "M330 145L330 134M330 96L330 85"
+       ],
+       [
+        "poly",
+        "M330 96L347 115L330 134L313 115Z"
+       ],
+       [
+        "line",
+        "M330 124L330 106M325 112L330 106L335 112"
+       ],
+       [
+        "text",
+        368.4,
+        120,
+        "4 I_o"
+       ],
+       [
+        "dot",
+        155,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        155,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        250,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        250,
+        190,
+        ""
+       ],
+       [
+        "text",
+        30,
+        88,
+        "10 mA"
+       ],
+       [
+        "text",
+        124,
+        160,
+        "V_o"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "Let \\(V_s\\) be the voltage between the two rails. Currents leaving the top node: \\(10+\\dfrac{V_s}{6}+\\dfrac{V_s}{3}-4I_o=0\\)",
+       "ar": "كل العناصر بين نفس العقدتين، فمجهول واحد Vs. الـ 2 والـ 4 توالي تساوي 6."
+      },
+      {
+       "t": "\\(\\displaystyle I_o=\\frac{V_s}{3}\\)",
+       "ar": "المتغير المتحكم بدلالة Vs."
+      },
+      {
+       "t": "\\(\\displaystyle V_s\\left(\\frac16+\\frac13-\\frac43\\right)=-10\\ \\Rightarrow\\ V_s=12\\ \\text{V}\\)",
+       "ar": "عوض وحل. القوس يساوي سالب 5 على 6."
+      },
+      {
+       "t": "\\(\\displaystyle V_o=12\\left(\\frac{4}{2+4}\\right)=8\\ \\text{V}\\)",
+       "ar": "تقسيم الفولتية."
+      }
+     ],
+     "answer": "\\(V_o=8\\ \\text{V}\\)"
+    },
+    {
+     "use": "المصدر يعتمد على Vo",
+     "q": "Find \\(V_o\\) using KVL.",
+     "ar": "المصدر المعتمد هنا يعتمد على Vo نفسها.",
+     "fig": {
+      "title": "Source that depends on Vo",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M70 40H85"
+       ],
+       [
+        "line",
+        "M85 40H102.5M162.5 40H180"
+       ],
+       [
+        "res",
+        132.5,
+        40,
+        ""
+       ],
+       [
+        "text",
+        132.5,
+        20,
+        "3 k"
+       ],
+       [
+        "line",
+        "M180 40H185"
+       ],
+       [
+        "line",
+        "M185 40H202.5M262.5 40H280"
+       ],
+       [
+        "line",
+        "M202.5 40L213.5 40M251.5 40L262.5 40"
+       ],
+       [
+        "poly",
+        "M251.5 40L232.5 57L213.5 40L232.5 23Z"
+       ],
+       [
+        "line",
+        "M236.5 40h8M240.5 36v8M220.5 40h8"
+       ],
+       [
+        "text",
+        232.5,
+        20,
+        "2 V_o"
+       ],
+       [
+        "line",
+        "M280 40H290"
+       ],
+       [
+        "line",
+        "M70 190H290"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 131M70 99L70 85"
+       ],
+       [
+        "circle",
+        70,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M66 107h8M70 103v8M66 123h8"
+       ],
+       [
+        "text",
+        31.6,
+        120,
+        "12 V"
+       ],
+       [
+        "line",
+        "M290 40V85M290 145V190"
+       ],
+       [
+        "res",
+        290,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        316.3,
+        120,
+        "1 k"
+       ],
+       [
+        "note",
+        274,
+        95,
+        "+"
+       ],
+       [
+        "note",
+        274,
+        143,
+        "−"
+       ],
+       [
+        "sum",
+        100,
+        56,
+        150,
+        56
+       ],
+       [
+        "note",
+        126,
+        72,
+        "I"
+       ],
+       [
+        "text",
+        248,
+        120,
+        "V_o"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(-12+3I-2V_o+V_o=0\\)",
+       "ar": "KVL ويا عقرب الساعة."
+      },
+      {
+       "t": "\\(\\displaystyle I=\\frac{V_o}{1\\ \\text{k}\\Omega}=V_o\\ \\text{mA}\\)",
+       "ar": "قانون أوم على الـ 1 كيلو. هاي المعادلة الثانية."
+      },
+      {
+       "t": "\\(-V_o+3V_o=12\\ \\Rightarrow\\ V_o=6\\ \\text{V}\\)",
+       "ar": "عوض، وبقى مجهول واحد."
+      }
+     ],
+     "answer": "\\(V_o=6\\ \\text{V}\\)"
+    },
+    {
+     "use": "مصدر تيار معتمد",
+     "q": "Find \\(V_o\\) across the \\(2\\ \\text{k}\\Omega\\) resistor.",
+     "ar": "مصدرين تيار، واحد منهن يعتمد على Vo.",
+     "fig": {
+      "title": "Dependent current source",
+      "height": 215,
+      "shapes": [
+       [
+        "line",
+        "M70 40H335"
+       ],
+       [
+        "line",
+        "M70 190H335"
+       ],
+       [
+        "line",
+        "M70 40V85M70 145V190"
+       ],
+       [
+        "line",
+        "M70 145L70 134M70 96L70 85"
+       ],
+       [
+        "poly",
+        "M70 96L87 115L70 134L53 115Z"
+       ],
+       [
+        "line",
+        "M70 124L70 106M65 112L70 106L75 112"
+       ],
+       [
+        "line",
+        "M165 40V85M165 145V190"
+       ],
+       [
+        "res",
+        165,
+        115,
+        "",
+        1
+       ],
+       [
+        "text",
+        191.3,
+        120,
+        "6 k"
+       ],
+       [
+        "sum",
+        149,
+        98,
+        149,
+        132
+       ],
+       [
+        "text",
+        131.8,
+        120,
+        "i₁"
+       ],
+       [
+        "line",
+        "M250 40V45M250 105V125M250 185V190"
+       ],
+       [
+        "res",
+        250,
+        75,
+        "",
+        1
+       ],
+       [
+        "text",
+        276.3,
+        80,
+        "1 k"
+       ],
+       [
+        "res",
+        250,
+        155,
+        "",
+        1
+       ],
+       [
+        "text",
+        276.3,
+        160,
+        "2 k"
+       ],
+       [
+        "note",
+        234,
+        135,
+        "+"
+       ],
+       [
+        "note",
+        234,
+        183,
+        "−"
+       ],
+       [
+        "line",
+        "M335 40V85M335 145V190"
+       ],
+       [
+        "line",
+        "M335 145L335 131M335 99L335 85"
+       ],
+       [
+        "circle",
+        335,
+        115,
+        16
+       ],
+       [
+        "line",
+        "M335 124L335 106M330 112L335 106L340 112"
+       ],
+       [
+        "text",
+        373.4,
+        120,
+        "2 mA"
+       ],
+       [
+        "dot",
+        165,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        165,
+        190,
+        ""
+       ],
+       [
+        "dot",
+        250,
+        40,
+        ""
+       ],
+       [
+        "dot",
+        250,
+        190,
+        ""
+       ],
+       [
+        "text",
+        34,
+        86,
+        "V_o"
+       ],
+       [
+        "line",
+        "M18 92H50"
+       ],
+       [
+        "text",
+        34,
+        108,
+        "2000"
+       ],
+       [
+        "text",
+        220,
+        160,
+        "V_o"
+       ],
+       [
+        "note",
+        238,
+        62,
+        "i₂"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\frac{V_o}{2}+2=i_1+i_2\\)",
+       "ar": "KCL بالعقدة الفوگ، بالملي أمبير. المصدرين داخلات."
+      },
+      {
+       "t": "\\(6i_1=(1+2)i_2\\ \\Rightarrow\\ i_1=\\dfrac12i_2\\)",
+       "ar": "الفرعين توازي، فنفس الفولتية."
+      },
+      {
+       "t": "\\(\\displaystyle i_2=\\frac{V_o}{2}\\)",
+       "ar": "قانون أوم على الـ 2 كيلو."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{V_o}{2}+2=\\frac32\\left(\\frac{V_o}{2}\\right)\\)",
+       "ar": "عوض كلشي بدلالة Vo."
+      },
+      {
+       "t": "\\(V_o=8\\ \\text{V}\\)",
+       "ar": "حل المعادلة."
+      }
+     ],
+     "answer": "\\(V_o=8\\ \\text{V}\\)"
+    }
+   ]
+  }
+ ],
+ "laws": {
+  "note": "كل قوانين المادة سوا، ويا شوكت تستعمل كل واحد."
+ },
+ "gallery": {
+  "note": "كل الرسوم التوضيحية سوا."
+ },
+ "compare": {
+  "note": "أهم مقارنات قبل الكويز.",
+  "tables": [
+   {
+    "a": "Series",
+    "b": "Parallel",
+    "rows": [
+     [
+      "Same",
+      "Current",
+      "Voltage",
+      "نفسه للكل",
+      "التيار",
+      "الفولتية"
+     ],
+     [
+      "Connection",
+      "One after another, no branch between",
+      "Across the same two nodes",
+      "التوصيل",
+      "ورا بعض بدون فرع بينهن",
+      "على نفس العقدتين"
+     ],
+     [
+      "R equivalent",
+      "Add them",
+      "Add the reciprocals, then invert",
+      "المكافئة",
+      "اجمع",
+      "اجمع المقلوبات واقلب"
+     ],
+     [
+      "Compared with one R",
+      "Larger than the largest",
+      "Smaller than the smallest",
+      "مقارنة ويا وحدة",
+      "أكبر من أكبر وحدة",
+      "أصغر من أصغر وحدة"
+     ],
+     [
+      "Divider",
+      "Voltage divider",
+      "Current divider",
+      "التقسيم",
+      "تقسيم الفولتية",
+      "تقسيم التيار"
+     ]
+    ]
+   },
+   {
+    "a": "KCL",
+    "b": "KVL",
+    "rows": [
+     [
+      "About",
+      "Currents at a node",
+      "Voltages around a loop",
+      "عن شنو",
+      "تيارات عند عقدة",
+      "فولتيات حول حلقة"
+     ],
+     [
+      "Rule",
+      "In = out",
+      "Sum = 0",
+      "القاعدة",
+      "الداخل يساوي الطالع",
+      "المجموع صفر"
+     ],
+     [
+      "Best when",
+      "All elements share two nodes",
+      "There is one loop",
+      "الأفضل من",
+      "كل العناصر بين عقدتين",
+      "أكو حلقة وحدة"
+     ]
+    ]
+   },
+   {
+    "a": "Voltage divider",
+    "b": "Current divider",
+    "rows": [
+     [
+      "Used for",
+      "Series",
+      "Parallel, two resistors",
+      "يستعمل لـ",
+      "توالي",
+      "توازي، مقاومتين"
+     ],
+     [
+      "On top",
+      "The same R",
+      "The other R",
+      "فوگ بالكسر",
+      "نفس المقاومة",
+      "المقاومة الثانية"
+     ],
+     [
+      "Larger R takes",
+      "More voltage",
+      "Less current",
+      "المقاومة الأكبر تاخذ",
+      "فولتية أكثر",
+      "تيار أقل"
+     ]
+    ]
+   },
+   {
+    "a": "Open circuit",
+    "b": "Short circuit",
+    "rows": [
+     [
+      "R",
+      "Infinite",
+      "Zero",
+      "المقاومة",
+      "لا نهائية",
+      "صفر"
+     ],
+     [
+      "Zero quantity",
+      "Current",
+      "Voltage",
+      "اللي يصير صفر",
+      "التيار",
+      "الفولتية"
+     ]
+    ]
+   },
+   {
+    "a": "Node",
+    "b": "Essential node",
+    "rows": [
+     [
+      "Elements joined",
+      "Two or more",
+      "Three or more",
+      "عدد العناصر",
+      "اثنين أو أكثر",
+      "ثلاثة أو أكثر"
+     ]
+    ]
+   },
+   {
+    "a": "Loop",
+    "b": "Mesh",
+    "rows": [
+     [
+      "Definition",
+      "Returns to its starting node",
+      "A loop with no loop inside",
+      "التعريف",
+      "يرجع لبدايته",
+      "حلقة ما بيها حلقة جواها"
+     ]
+    ]
+   }
+  ]
+ },
+ "draw": {
+  "note": "",
+  "figures": [
+   {
+    "id": "dcac",
+    "lecture": "1",
+    "height": 160,
+    "title": "DC and AC",
+    "ar": "DC خط ثابت، وAC موجة تصعد وتنزل.",
+    "on": [
+     "Two types of current"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 110H170M40 120V24M230 80H370M230 130V24"
+     ],
+     [
+      "curve",
+      "M40 60H165"
+     ],
+     [
+      "curve",
+      "M230 80L230 80L232.7 70.7L235.4 62L238.1 54.5L240.8 48.8L243.5 45.2L246.2 44L248.9 45.2L251.6 48.8L254.3 54.5L257 62L259.7 70.7L262.4 80L265.1 89.3L267.8 98L270.5 105.5L273.2 111.2L275.9 114.8L278.6 116L281.3 114.8L284 111.2L286.7 105.5L289.4 98L292.1 89.3L294.8 80L297.5 70.7L300.2 62L302.9 54.5L305.6 48.8L308.3 45.2L311 44L313.7 45.2L316.4 48.8L319.1 54.5L321.8 62L324.5 70.7L327.2 80L329.9 89.3L332.6 98L335.3 105.5L338 111.2L340.7 114.8L343.4 116L346.1 114.8L348.8 111.2L351.5 105.5L354.2 98L356.9 89.3L359.6 80"
+     ],
+     [
+      "note",
+      40,
+      16,
+      "i"
+     ],
+     [
+      "note",
+      230,
+      16,
+      "i"
+     ],
+     [
+      "note",
+      180,
+      115,
+      "t"
+     ],
+     [
+      "note",
+      380,
+      85,
+      "t"
+     ],
+     [
+      "note",
+      104,
+      148,
+      "DC"
+     ],
+     [
+      "note",
+      300,
+      148,
+      "AC"
+     ]
+    ]
+   },
+   {
+    "id": "psc",
+    "lecture": "1",
+    "height": 210,
+    "title": "Where does the current enter?",
+    "ar": "يدخل من الموجب: يستهلك. يدخل من السالب: يجهز.",
+    "on": [
+     "Passive sign convention",
+     "Absorbed or supplied"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M110 20V60M110 120V150"
+     ],
+     [
+      "frame",
+      86,
+      60,
+      48,
+      60
+     ],
+     [
+      "arrow",
+      "M96 22V54"
+     ],
+     [
+      "text",
+      82,
+      42,
+      "i"
+     ],
+     [
+      "text",
+      110,
+      80,
+      "+"
+     ],
+     [
+      "text",
+      110,
+      112,
+      "−"
+     ],
+     [
+      "text",
+      110,
+      174,
+      "p = + v i"
+     ],
+     [
+      "note",
+      110,
+      196,
+      "absorbs"
+     ],
+     [
+      "line",
+      "M290 20V60M290 120V150"
+     ],
+     [
+      "frame",
+      266,
+      60,
+      48,
+      60
+     ],
+     [
+      "arrow",
+      "M276 22V54"
+     ],
+     [
+      "text",
+      262,
+      42,
+      "i"
+     ],
+     [
+      "text",
+      290,
+      80,
+      "−"
+     ],
+     [
+      "text",
+      290,
+      112,
+      "+"
+     ],
+     [
+      "text",
+      290,
+      174,
+      "p = − v i"
+     ],
+     [
+      "note",
+      290,
+      196,
+      "supplies"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "srcs",
+    "lecture": "1",
+    "height": 190,
+    "title": "Four source symbols",
+    "ar": "الدائرة مستقل، والمعين معتمد. الموجب والسالب فولتية، والسهم تيار.",
+    "on": [
+     "Independent voltage source",
+     "Independent current source",
+     "Dependent sources"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M60 100L60 86M60 54L60 40"
+     ],
+     [
+      "circle",
+      60,
+      70,
+      16
+     ],
+     [
+      "line",
+      "M56 62h8M60 58v8M56 78h8"
+     ],
+     [
+      "line",
+      "M150 100L150 86M150 54L150 40"
+     ],
+     [
+      "circle",
+      150,
+      70,
+      16
+     ],
+     [
+      "line",
+      "M150 79L150 61M145 67L150 61L155 67"
+     ],
+     [
+      "line",
+      "M250 100L250 89M250 51L250 40"
+     ],
+     [
+      "poly",
+      "M250 51L267 70L250 89L233 70Z"
+     ],
+     [
+      "line",
+      "M246 62h8M250 58v8M246 78h8"
+     ],
+     [
+      "line",
+      "M340 100L340 89M340 51L340 40"
+     ],
+     [
+      "poly",
+      "M340 51L357 70L340 89L323 70Z"
+     ],
+     [
+      "line",
+      "M340 79L340 61M335 67L340 61L345 67"
+     ],
+     [
+      "note",
+      60,
+      124,
+      "voltage"
+     ],
+     [
+      "note",
+      150,
+      124,
+      "current"
+     ],
+     [
+      "note",
+      250,
+      124,
+      "voltage"
+     ],
+     [
+      "note",
+      340,
+      124,
+      "current"
+     ],
+     [
+      "line",
+      "M30 140H180M220 140H370"
+     ],
+     [
+      "text",
+      105,
+      164,
+      "independent"
+     ],
+     [
+      "text",
+      295,
+      164,
+      "dependent"
+     ]
+    ]
+   },
+   {
+    "id": "conn",
+    "lecture": "1",
+    "height": 210,
+    "title": "Allowed or not",
+    "ar": "فولتية ويا فولتية توازي: لازم متساويات. تيار ويا تيار توالي: لازم متساويات.",
+    "on": [
+     "Voltage sources in parallel",
+     "Current sources in series"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 60V30H140V60M50 120V150H140V120"
+     ],
+     [
+      "line",
+      "M50 120L50 106M50 74L50 60"
+     ],
+     [
+      "circle",
+      50,
+      90,
+      16
+     ],
+     [
+      "line",
+      "M46 82h8M50 78v8M46 98h8"
+     ],
+     [
+      "line",
+      "M140 120L140 106M140 74L140 60"
+     ],
+     [
+      "circle",
+      140,
+      90,
+      16
+     ],
+     [
+      "line",
+      "M136 82h8M140 78v8M136 98h8"
+     ],
+     [
+      "text",
+      82,
+      64,
+      "10 V"
+     ],
+     [
+      "text",
+      110,
+      120,
+      "10 V"
+     ],
+     [
+      "note",
+      95,
+      178,
+      "allowed"
+     ],
+     [
+      "line",
+      "M240 60V30H330V60M240 120V150H330V120"
+     ],
+     [
+      "line",
+      "M240 120L240 106M240 74L240 60"
+     ],
+     [
+      "circle",
+      240,
+      90,
+      16
+     ],
+     [
+      "line",
+      "M236 82h8M240 78v8M236 98h8"
+     ],
+     [
+      "line",
+      "M330 120L330 106M330 74L330 60"
+     ],
+     [
+      "circle",
+      330,
+      90,
+      16
+     ],
+     [
+      "line",
+      "M326 82h8M330 78v8M326 98h8"
+     ],
+     [
+      "text",
+      272,
+      64,
+      "10 V"
+     ],
+     [
+      "text",
+      300,
+      120,
+      "5 V"
+     ],
+     [
+      "note",
+      285,
+      178,
+      "not allowed"
+     ],
+     [
+      "line",
+      "M352 172l-8-8m0 8l8-8"
+     ],
+     [
+      "line",
+      "M136 168l5 6l9-12"
+     ]
+    ]
+   },
+   {
+    "id": "ohm",
+    "lecture": "1",
+    "height": 180,
+    "title": "Ohm’s law",
+    "ar": "الخط مستقيم: إذا تضاعف التيار تتضاعف الفولتية. ميل الخط هو المقاومة.",
+    "on": [
+     "Ohm’s law"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M60 150H230M70 160V24"
+     ],
+     [
+      "curve",
+      "M70 150L210 40"
+     ],
+     [
+      "line",
+      "M130 103H178V65"
+     ],
+     [
+      "note",
+      70,
+      16,
+      "v"
+     ],
+     [
+      "note",
+      240,
+      155,
+      "i"
+     ],
+     [
+      "text",
+      192,
+      90,
+      "R"
+     ],
+     [
+      "note",
+      154,
+      120,
+      "1"
+     ],
+     [
+      "text",
+      320,
+      80,
+      "v = R i"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "res1",
+    "lecture": "1",
+    "height": 150,
+    "title": "Current and voltage on R",
+    "ar": "التيار يدخل من الطرف الموجب للمقاومة.",
+    "on": [
+     "Power in a resistor"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M60 70H170M230 70H340"
+     ],
+     [
+      "res",
+      200,
+      70,
+      "R"
+     ],
+     [
+      "arrow",
+      "M80 70H128"
+     ],
+     [
+      "text",
+      104,
+      58,
+      "I"
+     ],
+     [
+      "note",
+      160,
+      98,
+      "+"
+     ],
+     [
+      "note",
+      240,
+      98,
+      "−"
+     ],
+     [
+      "text",
+      200,
+      102,
+      "V"
+     ],
+     [
+      "note",
+      200,
+      134,
+      "P = V I"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "osc",
+    "lecture": "1",
+    "height": 190,
+    "title": "Open and short circuit",
+    "ar": "القطع: ما يمر تيار. السلك: ماكو فولتية.",
+    "on": [
+     "Open circuit",
+     "Short circuit"
+    ],
+    "shapes": [
+     [
+      "frame",
+      30,
+      40,
+      70,
+      90
+     ],
+     [
+      "frame",
+      220,
+      40,
+      70,
+      90
+     ],
+     [
+      "line",
+      "M100 60H160M100 110H160M290 60H350V110H290"
+     ],
+     [
+      "dot",
+      160,
+      60,
+      ""
+     ],
+     [
+      "dot",
+      160,
+      110,
+      ""
+     ],
+     [
+      "dot",
+      350,
+      60,
+      ""
+     ],
+     [
+      "dot",
+      350,
+      110,
+      ""
+     ],
+     [
+      "note",
+      65,
+      90,
+      "circuit"
+     ],
+     [
+      "note",
+      255,
+      90,
+      "circuit"
+     ],
+     [
+      "note",
+      100,
+      158,
+      "open: i = 0"
+     ],
+     [
+      "note",
+      290,
+      158,
+      "short: v = 0"
+     ],
+     [
+      "text",
+      180,
+      90,
+      "∞"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "wire",
+    "lecture": "1",
+    "height": 170,
+    "title": "Length and area",
+    "ar": "الطويل الرفيع مقاومته أكبر من القصير العريض.",
+    "on": [
+     "What changes R",
+     "Wire equation"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 46H160M40 94H160"
+     ],
+     [
+      "line",
+      "M40 46a7 24 0 1 0 .1 0zM160 46a7 24 0 0 1 0 48"
+     ],
+     [
+      "line",
+      "M230 58H370M230 82H370"
+     ],
+     [
+      "line",
+      "M230 58a7 12 0 1 0 .1 0zM370 58a7 12 0 0 1 0 24"
+     ],
+     [
+      "dim",
+      40,
+      108,
+      120,
+      "L"
+     ],
+     [
+      "dim",
+      230,
+      108,
+      140,
+      "L"
+     ],
+     [
+      "text",
+      20,
+      75,
+      "A"
+     ],
+     [
+      "text",
+      212,
+      75,
+      "A"
+     ],
+     [
+      "note",
+      100,
+      156,
+      "smaller R"
+     ],
+     [
+      "note",
+      300,
+      156,
+      "larger R"
+     ]
+    ]
+   },
+   {
+    "id": "ser",
+    "lecture": "2",
+    "height": 150,
+    "title": "Series",
+    "ar": "تيار واحد يمر بيهن كلهن، وماكو فرع بينهن.",
+    "on": [
+     "When is it series",
+     "Series resistance"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M30 60H50M110 60H150M210 60H250M310 60H370"
+     ],
+     [
+      "res",
+      80,
+      60,
+      "R₁"
+     ],
+     [
+      "res",
+      180,
+      60,
+      "R₂"
+     ],
+     [
+      "res",
+      280,
+      60,
+      "R₃"
+     ],
+     [
+      "arrow",
+      "M320 60H362"
+     ],
+     [
+      "text",
+      342,
+      48,
+      "i"
+     ],
+     [
+      "note",
+      200,
+      116,
+      "same current"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "sv",
+    "lecture": "2",
+    "height": 160,
+    "title": "The drops add up",
+    "ar": "4 زائد 8 زائد 12 تساوي 24.",
+    "on": [
+     "Series voltages"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M30 80H45M105 80H145M205 80H245M305 80H330"
+     ],
+     [
+      "res",
+      75,
+      80,
+      ""
+     ],
+     [
+      "res",
+      175,
+      80,
+      ""
+     ],
+     [
+      "res",
+      275,
+      80,
+      ""
+     ],
+     [
+      "text",
+      75,
+      58,
+      "2 Ω"
+     ],
+     [
+      "text",
+      175,
+      58,
+      "4 Ω"
+     ],
+     [
+      "text",
+      275,
+      58,
+      "6 Ω"
+     ],
+     [
+      "text",
+      75,
+      112,
+      "4 V"
+     ],
+     [
+      "text",
+      175,
+      112,
+      "8 V"
+     ],
+     [
+      "text",
+      275,
+      112,
+      "12 V"
+     ],
+     [
+      "both",
+      "M34 134H326"
+     ],
+     [
+      "text",
+      360,
+      139,
+      "24 V"
+     ]
+    ]
+   },
+   {
+    "id": "par",
+    "lecture": "2",
+    "height": 215,
+    "title": "Parallel",
+    "ar": "كلهن بين العقدة الفوگ والعقدة الجوه، فنفس الفولتية عليهن.",
+    "on": [
+     "When is it parallel",
+     "Parallel resistance",
+     "Parallel voltage and current"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M90 40H310"
+     ],
+     [
+      "line",
+      "M90 190H310"
+     ],
+     [
+      "line",
+      "M90 40V85M90 145V190"
+     ],
+     [
+      "res",
+      90,
+      115,
+      "",
+      1
+     ],
+     [
+      "text",
+      112.2,
+      120,
+      "R₁"
+     ],
+     [
+      "line",
+      "M200 40V85M200 145V190"
+     ],
+     [
+      "res",
+      200,
+      115,
+      "",
+      1
+     ],
+     [
+      "text",
+      222.2,
+      120,
+      "R₂"
+     ],
+     [
+      "line",
+      "M310 40V85M310 145V190"
+     ],
+     [
+      "res",
+      310,
+      115,
+      "",
+      1
+     ],
+     [
+      "text",
+      332.2,
+      120,
+      "R₃"
+     ],
+     [
+      "dot",
+      200,
+      40,
+      ""
+     ],
+     [
+      "dot",
+      200,
+      190,
+      ""
+     ],
+     [
+      "note",
+      200,
+      22,
+      "node 1"
+     ],
+     [
+      "note",
+      200,
+      212,
+      "node 2"
+     ],
+     [
+      "both",
+      "M44 48V182"
+     ],
+     [
+      "text",
+      28,
+      120,
+      "V"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "two",
+    "lecture": "2",
+    "height": 160,
+    "title": "Two in parallel",
+    "ar": "الضرب على الجمع: 18 ضرب 9 على 27 تطلع 6.",
+    "on": [
+     "Two resistors only"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 30H140M40 130H140M60 30V50M60 110V130M120 30V50M120 110V130"
+     ],
+     [
+      "res",
+      60,
+      80,
+      "",
+      1
+     ],
+     [
+      "res",
+      120,
+      80,
+      "",
+      1
+     ],
+     [
+      "text",
+      30,
+      85,
+      "18 Ω"
+     ],
+     [
+      "text",
+      150,
+      85,
+      "9 Ω"
+     ],
+     [
+      "arrow",
+      "M186 80H236"
+     ],
+     [
+      "line",
+      "M290 20V50M290 110V140"
+     ],
+     [
+      "res",
+      290,
+      80,
+      "",
+      1
+     ],
+     [
+      "text",
+      320,
+      85,
+      "6 Ω"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "byp",
+    "lecture": "2",
+    "height": 190,
+    "title": "A wire across a resistor",
+    "ar": "كل التيار يختار السلك، فالمقاومة ما يمر بيها شي.",
+    "on": [
+     "Resistor with a wire across it"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 40H280M40 150H280M160 40V150M280 40V65M280 125V150"
+     ],
+     [
+      "res",
+      280,
+      95,
+      "",
+      1
+     ],
+     [
+      "text",
+      312,
+      100,
+      "10 Ω"
+     ],
+     [
+      "arrow",
+      "M70 40H120"
+     ],
+     [
+      "sum",
+      150,
+      60,
+      150,
+      130
+     ],
+     [
+      "note",
+      120,
+      98,
+      "all of i"
+     ],
+     [
+      "note",
+      280,
+      176,
+      "i = 0, v = 0"
+     ],
+     [
+      "dot",
+      160,
+      40,
+      ""
+     ],
+     [
+      "dot",
+      160,
+      150,
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "red",
+    "lecture": "2",
+    "height": 330,
+    "title": "Reduce from the far side",
+    "ar": "كل مرة بدل مجموعة وحدة، وارسم من جديد.",
+    "on": [
+     "Steps to reduce"
+    ],
+    "shapes": [
+     [
+      "text",
+      40,
+      48,
+      "1"
+     ],
+     [
+      "circle",
+      40,
+      43,
+      14
+     ],
+     [
+      "box",
+      210,
+      43,
+      220,
+      40,
+      "2 + 3 = 5 k"
+     ],
+     [
+      "arrow",
+      "M210 66V94"
+     ],
+     [
+      "note",
+      364,
+      48,
+      "series"
+     ],
+     [
+      "text",
+      40,
+      124,
+      "2"
+     ],
+     [
+      "circle",
+      40,
+      119,
+      14
+     ],
+     [
+      "box",
+      210,
+      119,
+      220,
+      40,
+      "20 ∥ 5 = 4 k"
+     ],
+     [
+      "arrow",
+      "M210 142V170"
+     ],
+     [
+      "note",
+      364,
+      124,
+      "parallel"
+     ],
+     [
+      "text",
+      40,
+      200,
+      "3"
+     ],
+     [
+      "circle",
+      40,
+      195,
+      14
+     ],
+     [
+      "box",
+      210,
+      195,
+      220,
+      40,
+      "4 + 4 = 8 k"
+     ],
+     [
+      "arrow",
+      "M210 218V246"
+     ],
+     [
+      "note",
+      364,
+      200,
+      "series"
+     ],
+     [
+      "text",
+      40,
+      276,
+      "4"
+     ],
+     [
+      "circle",
+      40,
+      271,
+      14
+     ],
+     [
+      "box",
+      210,
+      271,
+      220,
+      40,
+      "6 ∥ 24 ∥ 8 = 3 k"
+     ],
+     [
+      "note",
+      364,
+      276,
+      "parallel"
+     ],
+     [
+      "note",
+      210,
+      318,
+      "one resistor is left"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "kcl",
+    "lecture": "3",
+    "height": 200,
+    "title": "KCL",
+    "ar": "اللي يدخل يطلع: 5 دخلت، و3 زائد 2 طلعت.",
+    "on": [
+     "KCL",
+     "Steps of KCL"
+    ],
+    "shapes": [
+     [
+      "dot",
+      200,
+      100,
+      ""
+     ],
+     [
+      "arrow",
+      "M90 100H188"
+     ],
+     [
+      "sum",
+      200,
+      92,
+      200,
+      30
+     ],
+     [
+      "sum",
+      208,
+      100,
+      310,
+      100
+     ],
+     [
+      "text",
+      120,
+      88,
+      "5 A"
+     ],
+     [
+      "text",
+      226,
+      50,
+      "3 A"
+     ],
+     [
+      "text",
+      270,
+      88,
+      "2 A"
+     ],
+     [
+      "note",
+      200,
+      150,
+      "in = out"
+     ],
+     [
+      "text",
+      200,
+      176,
+      "5 = 3 + 2"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "kvl",
+    "lecture": "3",
+    "height": 215,
+    "title": "KVL",
+    "ar": "ابدي من أي نقطة، دور، وارجع. المجموع صفر.",
+    "on": [
+     "KVL",
+     "Sign rule"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M80 40H140"
+     ],
+     [
+      "line",
+      "M140 40H165M225 40H250"
+     ],
+     [
+      "res",
+      195,
+      40,
+      ""
+     ],
+     [
+      "text",
+      195,
+      20,
+      "4 V"
+     ],
+     [
+      "note",
+      161,
+      56,
+      "+"
+     ],
+     [
+      "note",
+      229,
+      56,
+      "−"
+     ],
+     [
+      "line",
+      "M250 40H310"
+     ],
+     [
+      "line",
+      "M80 190H310"
+     ],
+     [
+      "line",
+      "M80 40V85M80 145V190"
+     ],
+     [
+      "line",
+      "M80 145L80 131M80 99L80 85"
+     ],
+     [
+      "circle",
+      80,
+      115,
+      16
+     ],
+     [
+      "line",
+      "M76 107h8M80 103v8M76 123h8"
+     ],
+     [
+      "text",
+      41.6,
+      120,
+      "12 V"
+     ],
+     [
+      "line",
+      "M310 40V85M310 145V190"
+     ],
+     [
+      "res",
+      310,
+      115,
+      "",
+      1
+     ],
+     [
+      "text",
+      336.3,
+      120,
+      "8 V"
+     ],
+     [
+      "note",
+      294,
+      95,
+      "+"
+     ],
+     [
+      "note",
+      294,
+      143,
+      "−"
+     ],
+     [
+      "line",
+      "M152 146A46 46 0 1 1 234 146"
+     ],
+     [
+      "arrow",
+      "M234 146L224 154"
+     ],
+     [
+      "note",
+      193,
+      120,
+      "−12 + 4"
+     ],
+     [
+      "note",
+      193,
+      136,
+      "+ 8 = 0"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "vd",
+    "lecture": "3",
+    "height": 215,
+    "title": "Voltage divider",
+    "ar": "توالي: فوگ نفس المقاومة.",
+    "on": [
+     "Voltage divider"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M90 40H230"
+     ],
+     [
+      "line",
+      "M90 190H230"
+     ],
+     [
+      "line",
+      "M90 40V85M90 145V190"
+     ],
+     [
+      "line",
+      "M90 145L90 131M90 99L90 85"
+     ],
+     [
+      "circle",
+      90,
+      115,
+      16
+     ],
+     [
+      "line",
+      "M86 107h8M90 103v8M86 123h8"
+     ],
+     [
+      "text",
+      63.9,
+      120,
+      "v"
+     ],
+     [
+      "line",
+      "M230 40V45M230 105V125M230 185V190"
+     ],
+     [
+      "res",
+      230,
+      75,
+      "",
+      1
+     ],
+     [
+      "text",
+      252.2,
+      80,
+      "R₁"
+     ],
+     [
+      "note",
+      214,
+      55,
+      "+"
+     ],
+     [
+      "note",
+      214,
+      103,
+      "−"
+     ],
+     [
+      "res",
+      230,
+      155,
+      "",
+      1
+     ],
+     [
+      "text",
+      252.2,
+      160,
+      "R₂"
+     ],
+     [
+      "note",
+      214,
+      135,
+      "+"
+     ],
+     [
+      "note",
+      214,
+      183,
+      "−"
+     ],
+     [
+      "text",
+      196,
+      80,
+      "v₁"
+     ],
+     [
+      "text",
+      196,
+      160,
+      "v₂"
+     ],
+     [
+      "sum",
+      290,
+      56,
+      290,
+      100
+     ],
+     [
+      "note",
+      330,
+      82,
+      "more R,"
+     ],
+     [
+      "note",
+      330,
+      100,
+      "more v"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "cd",
+    "lecture": "3",
+    "height": 215,
+    "title": "Current divider",
+    "ar": "توازي: فوگ المقاومة الثانية.",
+    "on": [
+     "Current divider",
+     "Do not mix them"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M90 40H310"
+     ],
+     [
+      "line",
+      "M90 190H310"
+     ],
+     [
+      "line",
+      "M90 40V85M90 145V190"
+     ],
+     [
+      "line",
+      "M90 145L90 131M90 99L90 85"
+     ],
+     [
+      "circle",
+      90,
+      115,
+      16
+     ],
+     [
+      "line",
+      "M90 124L90 106M85 112L90 106L95 112"
+     ],
+     [
+      "text",
+      63.9,
+      120,
+      "i"
+     ],
+     [
+      "line",
+      "M200 40V85M200 145V190"
+     ],
+     [
+      "res",
+      200,
+      115,
+      "",
+      1
+     ],
+     [
+      "text",
+      222.2,
+      120,
+      "R₁"
+     ],
+     [
+      "sum",
+      184,
+      98,
+      184,
+      132
+     ],
+     [
+      "text",
+      166.8,
+      120,
+      "i₁"
+     ],
+     [
+      "line",
+      "M310 40V85M310 145V190"
+     ],
+     [
+      "res",
+      310,
+      115,
+      "",
+      1
+     ],
+     [
+      "text",
+      332.2,
+      120,
+      "R₂"
+     ],
+     [
+      "sum",
+      294,
+      98,
+      294,
+      132
+     ],
+     [
+      "text",
+      276.8,
+      120,
+      "i₂"
+     ],
+     [
+      "dot",
+      200,
+      40,
+      ""
+     ],
+     [
+      "dot",
+      200,
+      190,
+      ""
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "adds",
+    "lecture": "3",
+    "height": 215,
+    "title": "Adding sources",
+    "ar": "مصادر فولتية توالي تنجمع. مصادر تيار توازي: 6 ناقص 4 تطلع 2.",
+    "on": [
+     "Add voltage sources in series",
+     "Add current sources in parallel"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M50 40V45M50 105V125M50 185V190M50 40H80M50 190H80"
+     ],
+     [
+      "line",
+      "M50 105L50 91M50 59L50 45"
+     ],
+     [
+      "circle",
+      50,
+      75,
+      16
+     ],
+     [
+      "line",
+      "M46 67h8M50 63v8M46 83h8"
+     ],
+     [
+      "line",
+      "M50 185L50 171M50 139L50 125"
+     ],
+     [
+      "circle",
+      50,
+      155,
+      16
+     ],
+     [
+      "line",
+      "M46 147h8M50 143v8M46 163h8"
+     ],
+     [
+      "text",
+      84,
+      80,
+      "v₁"
+     ],
+     [
+      "text",
+      84,
+      160,
+      "v₂"
+     ],
+     [
+      "note",
+      130,
+      120,
+      "= v₁ + v₂"
+     ],
+     [
+      "line",
+      "M220 40H330M220 190H330M240 40V85M240 145V190M310 40V85M310 145V190"
+     ],
+     [
+      "line",
+      "M240 145L240 131M240 99L240 85"
+     ],
+     [
+      "circle",
+      240,
+      115,
+      16
+     ],
+     [
+      "line",
+      "M240 124L240 106M235 112L240 106L245 112"
+     ],
+     [
+      "line",
+      "M310 85L310 99M310 131L310 145"
+     ],
+     [
+      "circle",
+      310,
+      115,
+      16
+     ],
+     [
+      "line",
+      "M310 106L310 124M315 118L310 124L305 118"
+     ],
+     [
+      "text",
+      206,
+      120,
+      "6 A"
+     ],
+     [
+      "text",
+      344,
+      120,
+      "4 A"
+     ],
+     [
+      "note",
+      276,
+      212,
+      "= 2 A up"
+     ]
+    ]
+   },
+   {
+    "id": "dep",
+    "lecture": "3",
+    "height": 190,
+    "title": "The hidden equation",
+    "ar": "المصدر المعتمد يحتاج معادلتين: كيرشوف، ومعادلة المتغير المتحكم.",
+    "on": [
+     "Steps with a dependent source"
+    ],
+    "shapes": [
+     [
+      "box",
+      105,
+      50,
+      170,
+      44,
+      "KVL or KCL"
+     ],
+     [
+      "box",
+      295,
+      50,
+      170,
+      44,
+      "control equation"
+     ],
+     [
+      "note",
+      105,
+      92,
+      "−12 + 3 I − V_o = 0"
+     ],
+     [
+      "note",
+      295,
+      92,
+      "I = V_o"
+     ],
+     [
+      "line",
+      "M105 104V126H295V104M200 126V136"
+     ],
+     [
+      "box",
+      200,
+      158,
+      150,
+      40,
+      "V_o = 6 V"
+     ]
+    ]
+   },
+   {
+    "id": "nodes",
+    "lecture": "3",
+    "height": 250,
+    "title": "Nodes, loops and meshes",
+    "ar": "النقاط السودة عقد أساسية (b, c, e, g). كل شباك صغير هو mesh.",
+    "on": [
+     "Node",
+     "Essential node",
+     "Mesh"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M60 40H110M170 40H250M250 40V55M250 115V130M250 130H235M175 130H150M90 130H60M60 40V55M60 115V130M60 130V145M60 205V220M60 220H110M170 220H250M250 130V145M250 205V220M250 40H340V100M340 160V220H250"
+     ],
+     [
+      "res",
+      140,
+      40,
+      ""
+     ],
+     [
+      "text",
+      140,
+      24,
+      "R₁"
+     ],
+     [
+      "res",
+      250,
+      85,
+      "",
+      1
+     ],
+     [
+      "text",
+      272,
+      90,
+      "R₅"
+     ],
+     [
+      "res",
+      250,
+      175,
+      "",
+      1
+     ],
+     [
+      "text",
+      272,
+      180,
+      "R₆"
+     ],
+     [
+      "res",
+      120,
+      130,
+      ""
+     ],
+     [
+      "text",
+      120,
+      114,
+      "R₂"
+     ],
+     [
+      "res",
+      205,
+      130,
+      ""
+     ],
+     [
+      "text",
+      205,
+      114,
+      "R₃"
+     ],
+     [
+      "res",
+      140,
+      220,
+      ""
+     ],
+     [
+      "text",
+      140,
+      242,
+      "R₄"
+     ],
+     [
+      "line",
+      "M60 115L60 101M60 69L60 55"
+     ],
+     [
+      "circle",
+      60,
+      85,
+      16
+     ],
+     [
+      "line",
+      "M56 77h8M60 73v8M56 93h8"
+     ],
+     [
+      "text",
+      28,
+      90,
+      "V₁"
+     ],
+     [
+      "line",
+      "M60 205L60 191M60 159L60 145"
+     ],
+     [
+      "circle",
+      60,
+      175,
+      16
+     ],
+     [
+      "line",
+      "M56 167h8M60 163v8M56 183h8"
+     ],
+     [
+      "text",
+      28,
+      180,
+      "V₂"
+     ],
+     [
+      "res",
+      340,
+      130,
+      "",
+      1
+     ],
+     [
+      "text",
+      364,
+      135,
+      "R₇"
+     ],
+     [
+      "dot",
+      250,
+      40,
+      ""
+     ],
+     [
+      "dot",
+      60,
+      130,
+      ""
+     ],
+     [
+      "dot",
+      250,
+      130,
+      ""
+     ],
+     [
+      "dot",
+      250,
+      220,
+      ""
+     ],
+     [
+      "text",
+      250,
+      28,
+      "b"
+     ],
+     [
+      "text",
+      44,
+      134,
+      "c"
+     ],
+     [
+      "text",
+      266,
+      134,
+      "e"
+     ],
+     [
+      "text",
+      250,
+      242,
+      "g"
+     ],
+     [
+      "text",
+      56,
+      30,
+      "a"
+     ],
+     [
+      "text",
+      162,
+      150,
+      "d"
+     ],
+     [
+      "note",
+      150,
+      80,
+      "mesh 1"
+     ],
+     [
+      "note",
+      150,
+      182,
+      "mesh 2"
+     ],
+     [
+      "note",
+      306,
+      134,
+      "mesh 3"
+     ]
+    ]
+   }
+  ]
+ },
+ "words": {
+  "note": "الكلمة اللي تحتها خط منقط بالمخطط، دوس عليها ويطلع معناها. وهنا كلهن سوا."
+ },
+ "abbr": {
+  "note": "الرموز والوحدات والبادئات.",
+  "find": "ابحث: KCL أو Siemens",
+  "groups": [
+   {
+    "h": "Symbols and units",
+    "rows": [
+     [
+      "V, v",
+      "Voltage, volt (V)"
+     ],
+     [
+      "I, i",
+      "Current, ampere (A)"
+     ],
+     [
+      "Q, q",
+      "Charge, coulomb (C)"
+     ],
+     [
+      "R",
+      "Resistance, ohm (Ω)"
+     ],
+     [
+      "G",
+      "Conductance, siemens (S)"
+     ],
+     [
+      "P, p",
+      "Power, watt (W)"
+     ],
+     [
+      "C",
+      "Capacitance, farad (F)"
+     ],
+     [
+      "L",
+      "Inductance, henry (H)"
+     ],
+     [
+      "f",
+      "Frequency, hertz (Hz)"
+     ],
+     [
+      "ρ",
+      "Resistivity, ohm meter (Ω·m)"
+     ]
+    ]
+   },
+   {
+    "h": "Prefixes",
+    "rows": [
+     [
+      "T",
+      "tera = 10¹²"
+     ],
+     [
+      "G",
+      "giga = 10⁹"
+     ],
+     [
+      "M",
+      "mega = 10⁶"
+     ],
+     [
+      "k",
+      "kilo = 10³"
+     ],
+     [
+      "m",
+      "milli = 10⁻³"
+     ],
+     [
+      "µ",
+      "micro = 10⁻⁶"
+     ],
+     [
+      "n",
+      "nano = 10⁻⁹"
+     ],
+     [
+      "p",
+      "pico = 10⁻¹²"
+     ]
+    ]
+   },
+   {
+    "h": "Conversions",
+    "rows": [
+     [
+      "in",
+      "0.0254 m"
+     ],
+     [
+      "ft",
+      "0.3048 m"
+     ],
+     [
+      "mi",
+      "1.609 km"
+     ],
+     [
+      "lb",
+      "4.448 N"
+     ],
+     [
+      "hp",
+      "746 W"
+     ],
+     [
+      "kWh",
+      "3.6 × 10⁶ J"
+     ],
+     [
+      "ft-lb",
+      "1.356 J"
+     ]
+    ]
+   },
+   {
+    "h": "Abbreviations",
+    "rows": [
+     [
+      "DC",
+      "Direct current"
+     ],
+     [
+      "AC",
+      "Alternating current"
+     ],
+     [
+      "KCL",
+      "Kirchhoff’s current law"
+     ],
+     [
+      "KVL",
+      "Kirchhoff’s voltage law"
+     ],
+     [
+      "VCVS",
+      "Voltage-controlled voltage source"
+     ],
+     [
+      "VCCS",
+      "Voltage-controlled current source"
+     ],
+     [
+      "CCVS",
+      "Current-controlled voltage source"
+     ],
+     [
+      "CCCS",
+      "Current-controlled current source"
+     ],
+     [
+      "∥, //",
+      "In parallel with"
+     ],
+     [
+      "Req",
+      "Equivalent resistance"
+     ]
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "note": "هاي تمارين الملزمة اللي منطية الجواب النهائي بس. حلها بنفسك أول، وبعدها دوس على السؤال حتى تقارن.",
+  "groups": [
+   {
+    "h": "Lecture 1",
+    "items": [
+     {
+      "q": "A \\(15\\ \\Omega\\) resistor has a right-to-left voltage reference of \\(-45\\ \\text{V}\\) and the current reference is left to right. Find the signed current.",
+      "a": "\\(i=+3\\ \\text{A}\\), so it is the actual direction",
+      "ar": "الموجب بالإشارة معناه الاتجاه المفروض هو الحقيقي."
+     },
+     {
+      "q": "Two ideal current sources of 4 A and 5 A are in series in the same direction. Is the circuit compatible?",
+      "a": "No",
+      "ar": "التوالي يحتاج نفس التيار."
+     },
+     {
+      "q": "Two ideal 10 V sources have their positive terminals joined and negative terminals joined. Is it compatible?",
+      "a": "Yes",
+      "ar": "توازي وفولتياتهن متساوية."
+     },
+     {
+      "q": "Choose the resistance that takes exactly 3 W from a 12 V supply.",
+      "a": "\\(R=48\\ \\Omega\\)",
+      "ar": "من صيغة V² على R."
+     },
+     {
+      "q": "A 25 m wire has \\(\\rho=2\\times10^{-8}\\ \\Omega\\cdot\\text{m}\\) and an area of \\(0.5\\ \\text{mm}^2\\). Find R.",
+      "a": "\\(R=1\\ \\Omega\\)",
+      "ar": "حول المساحة للمتر المربع."
+     },
+     {
+      "q": "A wire’s length triples and its radius doubles. What is the new resistance as a fraction of the original?",
+      "a": "\\(\\frac34\\) of the original",
+      "ar": "ثلاثة على أربعة: الطول فوگ والمساحة جوه."
+     },
+     {
+      "q": "Two wires of the same length and material have areas \\(1\\ \\text{mm}^2\\) and \\(4\\ \\text{mm}^2\\). The thin one has \\(8\\ \\Omega\\). Find the other.",
+      "a": "\\(2\\ \\Omega\\)",
+      "ar": "المساحة أربع مرات، فالمقاومة ربع."
+     }
+    ]
+   },
+   {
+    "h": "Lecture 2",
+    "items": [
+     {
+      "q": "A 15 V source supplies two \\(10\\ \\Omega\\) resistors in series. The second one is replaced by \\(5\\ \\Omega\\). How does the current change?",
+      "a": "From \\(0.75\\ \\text{A}\\) to \\(1.00\\ \\text{A}\\)",
+      "ar": "المقاومة قلت فالتيار زاد."
+     },
+     {
+      "q": "A 24 V source is applied to two parallel branches: \\(8\\ \\Omega\\), and \\(4\\ \\Omega+8\\ \\Omega\\). Find the current in the \\(4\\ \\Omega\\) resistor.",
+      "a": "\\(2\\ \\text{A}\\)",
+      "ar": "فولتية الفرع كلها 24، ومقاومته 12."
+     },
+     {
+      "q": "\\(9\\ \\Omega\\), \\(18\\ \\Omega\\) and \\(18\\ \\Omega\\) are in parallel. A classmate says \\(10\\ \\Omega\\). Is it possible? Find \\(R_{eq}\\).",
+      "a": "Impossible. \\(R_{eq}=4.5\\ \\Omega\\)",
+      "ar": "لازم أصغر من 9."
+     },
+     {
+      "q": "A \\(20\\ \\Omega\\) resistor has an ideal wire across it. Find its voltage and current.",
+      "a": "\\(0\\ \\text{V}\\) and \\(0\\ \\text{A}\\)",
+      "ar": "السلك ياخذ كل التيار."
+     },
+     {
+      "q": "\\(2\\ \\Omega\\) in series with [\\(3\\ \\Omega\\parallel(4\\ \\Omega+8\\ \\Omega)\\)]. Find \\(R_{eq}\\).",
+      "a": "\\(4.4\\ \\Omega\\)",
+      "ar": "ابدي من القوس الجوه."
+     },
+     {
+      "q": "A 30 V source drives \\(6\\ \\Omega\\) in series with [\\(12\\ \\Omega\\parallel4\\ \\Omega\\)]. Find the source current.",
+      "a": "\\(\\frac{10}{3}\\approx3.33\\ \\text{A}\\)",
+      "ar": "المكافئة 9."
+     },
+     {
+      "q": "A 20 V source supplies \\(2\\ \\Omega\\) in series with \\(6\\ \\Omega\\parallel3\\ \\Omega\\). Find \\(R_{eq}\\) and the source power.",
+      "a": "\\(4\\ \\Omega\\) and \\(100\\ \\text{W}\\)",
+      "ar": "القدرة V² على R."
+     },
+     {
+      "q": "A 42 V source supplies \\(4\\ \\Omega\\) in series with [\\((6\\ \\Omega+6\\ \\Omega)\\parallel12\\ \\Omega\\)]. Find \\(R_{eq}\\) and the current.",
+      "a": "\\(10\\ \\Omega\\) and \\(4.2\\ \\text{A}\\)",
+      "ar": "12 توازي 12 تطلع 6."
+     }
+    ]
+   }
+  ]
+ }
+}

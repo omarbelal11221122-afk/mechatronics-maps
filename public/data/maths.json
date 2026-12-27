@@ -1,0 +1,5099 @@
+{
+ "id": "maths",
+ "name": "الرياضيات",
+ "en": "Mathematics I",
+ "also": [
+  "رياضيات",
+  "رياضيات 1",
+  "الرياضيات",
+  "math",
+  "maths",
+  "mathematics"
+ ],
+ "title": "مخططات الرياضيات",
+ "neat": true,
+ "note": "من ملازم الأستاذة سماهر محمد: الدرس 1 و2، والمحاضرات 5 و6 و7. رتبتهن بأربع مواضيع، لأن المحاضرة 5 تعيد جزء من الدرس 2، والمحاضرة 6 تمارين عليهن. **الأصفر** هو القوانين. حل المثال بنفسك أول، وبعدها طلع الخطوات.",
+ "parts": [
+  {
+   "id": "a",
+   "lectures": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "id": "1",
+   "n": "1",
+   "title": "Functions and their graphs",
+   "ar": "الدوال ورسومها",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "أشكال الدوال المعقدة اللي بالكتاب (كثيرات الحدود والكسرية). المهم تعرف نوع الدالة ومجالها.",
+   "words": [
+    [
+     "domain",
+     "المجال، قيم x المسموحة"
+    ],
+    [
+     "range",
+     "المدى، قيم y اللي تطلع"
+    ],
+    [
+     "slope",
+     "الميل"
+    ],
+    [
+     "interval",
+     "فترة"
+    ],
+    [
+     "inequality",
+     "متباينة"
+    ],
+    [
+     "symmetric",
+     "متناظر"
+    ],
+    [
+     "origin",
+     "نقطة الأصل"
+    ],
+    [
+     "quotient",
+     "ناتج القسمة"
+    ],
+    [
+     "composite",
+     "مركبة، دالة جوه دالة"
+    ],
+    [
+     "intersection",
+     "تقاطع، المشترك بين الاثنين"
+    ],
+    [
+     "union",
+     "اتحاد، كلشي بالاثنين"
+    ],
+    [
+     "shift",
+     "إزاحة"
+    ],
+    [
+     "degree",
+     "الدرجة، أكبر أس"
+    ]
+   ],
+   "hw": [],
+   "branches": [
+    {
+     "h": "Numbers and intervals",
+     "items": [
+      {
+       "n": "Real numbers",
+       "en": "Rational: can be written as a ratio, like 1.5. Irrational: cannot, like π",
+       "ar": "الأعداد الحقيقية نوعين: نسبي ينكتب ككسر مثل 1.5، وغير نسبي ما ينكتب مثل π.",
+       "key": 0,
+       "kind": ""
+      },
+      {
+       "n": "Open and closed",
+       "en": "Open \\((a,b)\\): the ends are not included. Closed \\([a,b]\\): the ends are included",
+       "ar": "قوس عادي: الطرف ما يدخل، ونرسمه دائرة فارغة. قوس مربع: الطرف يدخل، ونرسمه دائرة مليانة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Infinity",
+       "en": "\\(\\infty\\) always takes an open bracket: \\([a,\\infty)\\)",
+       "ar": "اللانهاية دائماً قوسها عادي، لأنها مو رقم توصله.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Union and intersection",
+       "en": "Union \\(\\cup\\): everything in either set. Intersection \\(\\cap\\): only the common part",
+       "ar": "الاتحاد: كلشي بالاثنين. التقاطع: المشترك بس. ارسم خط الأعداد أول.",
+       "key": 1,
+       "kind": "",
+       "ex": 2
+      },
+      {
+       "n": "Steps to solve an inequality",
+       "en": "1) Put x on one side and the numbers on the other 2) If you multiply or divide by a negative number, reverse the sign 3) Write the answer as an interval",
+       "ar": "1) خلي x بجهة والأرقام بجهة 2) إذا ضربت أو قسمت على سالب، اقلب إشارة المتباينة 3) اكتب الجواب كفترة",
+       "key": 1,
+       "kind": "steps",
+       "ex": 1
+      }
+     ]
+    },
+    {
+     "h": "Straight line",
+     "items": [
+      {
+       "n": "Slope",
+       "en": "\\[\\ou{m}=\\frac{\\Delta y}{\\Delta x}=\\frac{\\gv{y_2}-\\gv{y_1}}{\\gv{x_2}-\\gv{x_1}}\\]",
+       "ar": "الميل: فرق y على فرق x.",
+       "key": 1,
+       "kind": "law",
+       "ex": 4
+      },
+      {
+       "n": "Point-slope equation",
+       "en": "\\(\\ou{y}=\\gv{y_1}+\\gv{m}(x-\\gv{x_1})\\)",
+       "ar": "معادلة المستقيم: تحتاج نقطة وميل. إذا عندك نقطتين، جد الميل أول.",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      }
+     ]
+    },
+    {
+     "h": "Domain and range",
+     "items": [
+      {
+       "n": "Function",
+       "en": "For every x there is exactly one y",
+       "ar": "الدالة: كل x إلها y وحدة بس.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Domain",
+       "en": "The set of allowed x-values, on the horizontal axis",
+       "ar": "المجال: كل قيم x المسموحة، على المحور الأفقي.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Range",
+       "en": "The set of y-values, on the vertical axis",
+       "ar": "المدى: كل قيم y اللي تطلع، على المحور العمودي.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Steps to find the domain",
+       "en": "1) Fraction: the denominator cannot be zero 2) Even root: what is inside must be zero or more 3) Neither of them: the domain is all real numbers",
+       "ar": "1) إذا أكو كسر، المقام ما يصير صفر 2) إذا أكو جذر تربيعي، اللي جوه الجذر صفر أو أكبر 3) إذا ماكو كسر ولا جذر، المجال كل الأعداد",
+       "key": 1,
+       "kind": "steps",
+       "ex": 5
+      }
+     ]
+    },
+    {
+     "h": "Kinds of functions",
+     "items": [
+      {
+       "n": "Piecewise function",
+       "en": "Different formulas on different parts of the domain",
+       "ar": "دالة مقسمة: كل جزء من x إله قانون. شوف x وين تقع واستعمل قانونها.",
+       "key": 1,
+       "kind": "",
+       "ex": 6
+      },
+      {
+       "n": "Absolute value",
+       "en": "\\(|x|=x\\) if \\(x\\ge0\\), and \\(|x|=-x\\) if \\(x<0\\)",
+       "ar": "القيمة المطلقة مثال على الدالة المقسمة، ورسمها حرف V.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Increasing and decreasing",
+       "en": "Increasing: \\(f(x_1)<f(x_2)\\) when \\(x_1<x_2\\). Decreasing: \\(f(x_1)>f(x_2)\\)",
+       "ar": "امشي من اليسار لليمين: إذا الرسم يصعد فهي متزايدة، وإذا ينزل متناقصة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Even function",
+       "en": "\\(f(-x)=f(x)\\), symmetric about the y-axis",
+       "ar": "زوجية: عوض سالب x وترجع نفس الدالة. متناظرة حول محور y.",
+       "key": 1,
+       "kind": "law",
+       "ex": 7
+      },
+      {
+       "n": "Odd function",
+       "en": "\\(f(-x)=-f(x)\\), symmetric about the origin",
+       "ar": "فردية: عوض سالب x وترجع الدالة كلها بالسالب. متناظرة حول نقطة الأصل.",
+       "key": 1,
+       "kind": "law",
+       "ex": 7
+      },
+      {
+       "n": "Neither",
+       "en": "A function can be neither even nor odd",
+       "ar": "مو كل دالة زوجية أو فردية. x + 1 مثلاً لا هاي ولا هاي.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 7
+      },
+      {
+       "n": "Algebraic functions",
+       "en": "Linear, polynomial, power, rational",
+       "ar": "جبرية: خطية، كثيرة حدود، قوى، كسرية.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Transcendental functions",
+       "en": "Trigonometric, exponential, logarithmic",
+       "ar": "غير جبرية: مثلثية، أسية، لوغاريتمية.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Polynomial",
+       "en": "\\(p(x)=a_nx^n+\\dots+a_1x+a_0\\). Its degree is n, and its domain is all real numbers",
+       "ar": "كثيرة الحدود: الدرجة هي أكبر أس، والمجال دائماً كل الأعداد.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Rational function",
+       "en": "\\(f(x)=\\dfrac{p(x)}{q(x)}\\), domain: all x where \\(q(x)\\ne0\\)",
+       "ar": "كسر من كثيرتين حدود. شيل من المجال القيم اللي تخلي المقام صفر.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Combining and shifting",
+     "items": [
+      {
+       "n": "Sum, difference, product, quotient",
+       "en": "The domain is \\(D(f)\\cap D(g)\\). For \\(\\dfrac fg\\), also remove every x where \\(g(x)=0\\)",
+       "ar": "المجال هو المشترك بين المجالين. وبالقسمة شيل هم القيم اللي تخلي المقام صفر.",
+       "key": 1,
+       "kind": "",
+       "ex": 8
+      },
+      {
+       "n": "Composite function",
+       "en": "\\((\\gv{f}\\circ\\gv{g})(x)=\\ou{f(g(x))}\\)",
+       "ar": "المركبة: طبق اللي جوه أول (g)، وبعدها اللي بره (f). الترتيب يفرق.",
+       "key": 1,
+       "kind": "law",
+       "ex": 9
+      },
+      {
+       "n": "Domain of a composite",
+       "en": "x must be in the domain of g, and \\(g(x)\\) must be in the domain of f",
+       "ar": "لازم x مسموحة بالـ g، وناتج g مسموح بالـ f.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 9
+      },
+      {
+       "n": "Vertical shift",
+       "en": "\\(y=f(x)+\\gv{k}\\): up if \\(k>0\\), down if \\(k<0\\)",
+       "ar": "الرقم بره القوس يحرك الرسم فوگ وجوه، وبنفس إشارته.",
+       "key": 1,
+       "kind": "law",
+       "ex": 10
+      },
+      {
+       "n": "Horizontal shift",
+       "en": "\\(y=f(x+\\gv{h})\\): left if \\(h>0\\), right if \\(h<0\\)",
+       "ar": "الرقم جوه القوس يحرك يمين ويسار، بس عكس إشارته. زائد يروح يسار.",
+       "key": 1,
+       "kind": "law",
+       "ex": 10
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Slope",
+     "ar": "الميل",
+     "t": "\\ou{m}=\\frac{\\gv{y_2}-\\gv{y_1}}{\\gv{x_2}-\\gv{x_1}}",
+     "w": "When you have two points",
+     "wAr": "من يكون عندك نقطتين.",
+     "fig": "slope",
+     "ex": 4
+    },
+    {
+     "n": "Point-slope equation",
+     "ar": "معادلة المستقيم",
+     "t": "\\ou{y}=\\gv{y_1}+\\gv{m}(x-\\gv{x_1})",
+     "w": "When you have one point and the slope",
+     "wAr": "من يكون عندك نقطة وميل.",
+     "fig": "slope",
+     "ex": 3
+    },
+    {
+     "n": "Even and odd",
+     "ar": "زوجية وفردية",
+     "t": "\\text{even: }f(-x)=f(x)",
+     "w": "To test the symmetry: put −x in place of x",
+     "wAr": "حتى تفحص التناظر: حط سالب x بمكان x.",
+     "fig": "sym",
+     "ex": 7,
+     "also": [
+      "\\text{odd: }f(-x)=-f(x)"
+     ]
+    },
+    {
+     "n": "Composite function",
+     "ar": "الدالة المركبة",
+     "t": "(f\\circ g)(x)=\\ou{f(\\gv{g(x)})}",
+     "w": "When one function is inside another",
+     "wAr": "من تكون دالة جوه دالة.",
+     "fig": "comp",
+     "ex": 9
+    },
+    {
+     "n": "Shifts",
+     "ar": "الإزاحة",
+     "t": "y=f(x+\\gv{h})+\\gv{k}",
+     "w": "k moves it up or down. h moves it left or right, opposite to its sign",
+     "wAr": "k فوگ وجوه، وh يمين ويسار عكس إشارتها.",
+     "fig": "shift",
+     "ex": 10
+    }
+   ],
+   "problems": [
+    {
+     "use": "متباينات",
+     "q": "Solve and write the solution as an interval: (a) \\(2x-1<x+3\\), (b) \\(-\\dfrac x3<2x+1\\), (c) \\(\\dfrac{6}{x-1}\\ge5\\)",
+     "ar": "حل المتباينات واكتب الجواب كفترة.",
+     "steps": [
+      {
+       "t": "(a) \\(2x<x+4\\ \\Rightarrow\\ x<4\\)",
+       "ar": "زيد 1 للطرفين وبعدها انقص x."
+      },
+      {
+       "t": "(b) \\(-x<6x+3\\ \\Rightarrow\\ -3<7x\\ \\Rightarrow\\ x>-\\dfrac37\\)",
+       "ar": "اضرب بـ 3 حتى تخلص من الكسر."
+      },
+      {
+       "t": "(c) \\(x-1>0\\), so \\(x>1\\)",
+       "ar": "الكسر لازم موجب، فالمقام موجب. هسه نگدر نضرب بيه بدون ما نقلب."
+      },
+      {
+       "t": "\\(6\\ge5x-5\\ \\Rightarrow\\ x\\le\\dfrac{11}{5}\\)",
+       "ar": "اضرب بالمقام وحل."
+      }
+     ],
+     "answer": "(a) \\((-\\infty,4)\\) (b) \\(\\left(-\\frac37,\\infty\\right)\\) (c) \\(\\left(1,\\frac{11}5\\right]\\)"
+    },
+    {
+     "use": "اتحاد وتقاطع",
+     "q": "Simplify: (a) \\([0,5)\\cup(4,7)\\), (b) \\((-\\infty,5)\\cap(-1,9)\\), (c) \\((-\\infty,0]\\cup[0,\\infty)\\)",
+     "ar": "بسط باستعمال خط الأعداد.",
+     "steps": [
+      {
+       "t": "(a) \\([0,5)\\cup(4,7)=[0,7)\\)",
+       "ar": "الاتحاد: من أول بداية لآخر نهاية، لأن الفترتين متداخلات."
+      },
+      {
+       "t": "(b) \\((-\\infty,5)\\cap(-1,9)=(-1,5)\\)",
+       "ar": "التقاطع: المنطقة المشتركة بس."
+      },
+      {
+       "t": "(c) \\((-\\infty,0]\\cup[0,\\infty)=(-\\infty,\\infty)=\\mathbb R\\)",
+       "ar": "الصفر داخل، فكل الأعداد صارت موجودة."
+      }
+     ],
+     "answer": "(a) \\([0,7)\\) (b) \\((-1,5)\\) (c) \\(\\mathbb R\\)"
+    },
+    {
+     "use": "نقطة وميل",
+     "q": "Write the equation of the line through \\((2,3)\\) with slope \\(-\\dfrac32\\).",
+     "ar": "اكتب معادلة المستقيم من نقطة وميل.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle y=3-\\frac32(x-2)\\)",
+       "ar": "عوض بقانون النقطة والميل."
+      },
+      {
+       "t": "\\(\\displaystyle y=-\\frac32x+6\\)",
+       "ar": "وزع واجمع."
+      },
+      {
+       "t": "At \\(x=0\\), \\(y=6\\)",
+       "ar": "يقطع محور y عند 6."
+      }
+     ],
+     "answer": "\\(y=-\\frac32x+6\\)"
+    },
+    {
+     "use": "نقطتين",
+     "q": "Write the equation of the line through \\((-2,-1)\\) and \\((3,4)\\).",
+     "ar": "اكتب معادلة المستقيم من نقطتين.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle m=\\frac{4-(-1)}{3-(-2)}=\\frac55=1\\)",
+       "ar": "جد الميل أول، وانتبه للسوالب."
+      },
+      {
+       "t": "\\(y=4+1(x-3)\\)",
+       "ar": "استعمل أي نقطة من الاثنين، الناتج نفسه."
+      },
+      {
+       "t": "\\(y=x+1\\)",
+       "ar": "بسط."
+      }
+     ],
+     "answer": "\\(y=x+1\\)"
+    },
+    {
+     "use": "المجال والمدى",
+     "q": "Find the domain and range: \\(y=x^2\\), \\(y=\\dfrac1x\\), \\(y=\\sqrt{4-x}\\), \\(y=\\sqrt{1-x^2}\\)",
+     "ar": "جد المجال والمدى لكل دالة.",
+     "steps": [
+      {
+       "t": "\\(y=x^2\\): domain \\((-\\infty,\\infty)\\), range \\([0,\\infty)\\)",
+       "ar": "ماكو كسر ولا جذر. والمربع ما يصير سالب."
+      },
+      {
+       "t": "\\(y=\\dfrac1x\\): domain and range \\((-\\infty,0)\\cup(0,\\infty)\\)",
+       "ar": "المقام ما يصير صفر، والناتج هم ما يصير صفر."
+      },
+      {
+       "t": "\\(y=\\sqrt{4-x}\\): \\(4-x\\ge0\\), domain \\((-\\infty,4]\\), range \\([0,\\infty)\\)",
+       "ar": "اللي جوه الجذر صفر أو أكبر."
+      },
+      {
+       "t": "\\(y=\\sqrt{1-x^2}\\): domain \\([-1,1]\\), range \\([0,1]\\)",
+       "ar": "هاي نص دائرة، أعلى قيمة إلها 1."
+      }
+     ],
+     "answer": "See the steps"
+    },
+    {
+     "use": "دالة مقسمة",
+     "q": "\\(f(x)=-x\\) for \\(x<0\\), \\(x^2\\) for \\(0\\le x\\le1\\), and \\(1\\) for \\(x>1\\). Find \\(f(-2)\\), \\(f\\!\\left(\\frac12\\right)\\) and \\(f(5)\\).",
+     "ar": "جد قيمة الدالة عند ثلاث نقاط. (الدالة من الملزمة، والنقاط اختاريتها إلك.)",
+     "fig": {
+      "title": "Piecewise graph",
+      "height": 180,
+      "shapes": [
+       [
+        "line",
+        "M74 140H344M200 153.5V23"
+       ],
+       [
+        "note",
+        354,
+        144,
+        "x"
+       ],
+       [
+        "note",
+        188,
+        31,
+        "y"
+       ],
+       [
+        "curve",
+        "M96.5 36.5L98.2 38.2L100 40L101.7 41.7L103.4 43.4L105.1 45.1L106.9 46.9L108.6 48.6L110.3 50.3L112 52L113.8 53.8L115.5 55.5L117.2 57.2L118.9 58.9L120.7 60.7L122.4 62.4L124.1 64.1L125.8 65.8L127.6 67.6L129.3 69.3L131 71L132.7 72.7L134.5 74.5L136.2 76.2L137.9 77.9L139.6 79.6L141.4 81.4L143.1 83.1L144.8 84.8L146.5 86.5L148.3 88.3L150 90L151.7 91.7L153.4 93.4L155.2 95.2L156.9 96.9L158.6 98.6L160.3 100.3L162.1 102.1L163.8 103.8L165.5 105.5L167.2 107.2L169 109L170.7 110.7L172.4 112.4L174.1 114.1L175.9 115.9L177.6 117.6L179.3 119.3L181 121L182.8 122.8L184.5 124.5L186.2 126.2L187.9 127.9L189.7 129.7L191.4 131.4L193.1 133.1L194.8 134.8L196.6 136.6L198.3 138.3L200 140"
+       ],
+       [
+        "curve",
+        "M200 140L200.8 140L201.5 140L202.3 139.9L203 139.8L203.8 139.7L204.5 139.6L205.3 139.4L206 139.2L206.8 139L207.5 138.8L208.3 138.5L209 138.2L209.8 137.9L210.5 137.6L211.3 137.2L212 136.8L212.8 136.4L213.5 136L214.3 135.5L215 135L215.8 134.5L216.5 134L217.3 133.4L218 132.8L218.8 132.2L219.5 131.6L220.3 130.9L221 130.2L221.8 129.5L222.5 128.8L223.3 128L224 127.2L224.8 126.4L225.5 125.6L226.3 124.7L227 123.8L227.8 122.9L228.5 122L229.3 121L230 120L230.8 119L231.5 118L232.3 116.9L233 115.8L233.8 114.7L234.5 113.6L235.3 112.4L236 111.2L236.8 110L237.5 108.8L238.3 107.5L239 106.2L239.8 104.9L240.5 103.6L241.3 102.2L242 100.8L242.8 99.4L243.5 98L244.3 96.5L245 95"
+       ],
+       [
+        "curve",
+        "M245 95L246.5 95L248 95L249.5 95L251 95L252.5 95L254 95L255.5 95L257 95L258.5 95L260 95L261.5 95L263 95L264.5 95L266 95L267.5 95L269 95L270.5 95L272 95L273.5 95L275 95L276.5 95L278 95L279.5 95L281 95L282.5 95L284 95L285.5 95L287 95L288.5 95L290 95L291.5 95L293 95L294.5 95L296 95L297.5 95L299 95L300.5 95L302 95L303.5 95L305 95L306.5 95L308 95L309.5 95L311 95L312.5 95L314 95L315.5 95L317 95L318.5 95L320 95L321.5 95L323 95L324.5 95L326 95L327.5 95L329 95L330.5 95L332 95L333.5 95L335 95"
+       ],
+       [
+        "line",
+        "M110 137V143"
+       ],
+       [
+        "note",
+        110,
+        157,
+        "−2"
+       ],
+       [
+        "line",
+        "M155 137V143"
+       ],
+       [
+        "note",
+        155,
+        157,
+        "−1"
+       ],
+       [
+        "line",
+        "M245 137V143"
+       ],
+       [
+        "note",
+        245,
+        157,
+        "1"
+       ],
+       [
+        "line",
+        "M290 137V143"
+       ],
+       [
+        "note",
+        290,
+        157,
+        "2"
+       ],
+       [
+        "text",
+        150.5,
+        61.3,
+        "−x"
+       ],
+       [
+        "text",
+        247.3,
+        122,
+        "x²"
+       ],
+       [
+        "text",
+        299,
+        83.8,
+        "1"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(-2<0\\ \\Rightarrow\\ f(-2)=-(-2)=2\\)",
+       "ar": "استعمل القانون الأول."
+      },
+      {
+       "t": "\\(0\\le\\frac12\\le1\\ \\Rightarrow\\ f\\left(\\frac12\\right)=\\frac14\\)",
+       "ar": "استعمل القانون الثاني."
+      },
+      {
+       "t": "\\(5>1\\ \\Rightarrow\\ f(5)=1\\)",
+       "ar": "القانون الثالث ثابت."
+      }
+     ],
+     "answer": "\\(2,\\ \\frac14,\\ 1\\)"
+    },
+    {
+     "use": "زوجية لو فردية",
+     "q": "Is each function even, odd or neither: \\(x^2+1\\), \\(x\\), \\(x+1\\)?",
+     "ar": "شنو نوع كل دالة؟",
+     "steps": [
+      {
+       "t": "\\((-x)^2+1=x^2+1\\): even",
+       "ar": "رجعت نفسها."
+      },
+      {
+       "t": "\\(f(-x)=-x=-f(x)\\): odd",
+       "ar": "رجعت بالسالب."
+      },
+      {
+       "t": "\\(f(-x)=-x+1\\), but \\(-f(x)=-x-1\\): neither",
+       "ar": "لا رجعت نفسها ولا كلها بالسالب."
+      }
+     ],
+     "answer": "Even, odd, neither"
+    },
+    {
+     "use": "جمع وقسمة دوال",
+     "q": "\\(f(x)=\\sqrt x\\) and \\(g(x)=\\sqrt{1-x}\\). Find the domains of \\(f+g\\), \\(\\dfrac fg\\) and \\(\\dfrac gf\\).",
+     "ar": "جد مجال الجمع والقسمة.",
+     "steps": [
+      {
+       "t": "\\(D(f)=[0,\\infty)\\), \\(D(g)=(-\\infty,1]\\)",
+       "ar": "مجال كل وحدة وحدها."
+      },
+      {
+       "t": "\\([0,\\infty)\\cap(-\\infty,1]=[0,1]\\)",
+       "ar": "المشترك. هذا مجال الجمع والطرح والضرب."
+      },
+      {
+       "t": "\\(\\dfrac fg=\\sqrt{\\dfrac{x}{1-x}}\\): \\([0,1)\\)",
+       "ar": "شيل 1 لأن المقام يصير صفر."
+      },
+      {
+       "t": "\\(\\dfrac gf=\\sqrt{\\dfrac{1-x}{x}}\\): \\((0,1]\\)",
+       "ar": "شيل الصفر."
+      }
+     ],
+     "answer": "\\([0,1]\\), \\([0,1)\\), \\((0,1]\\)"
+    },
+    {
+     "use": "دالة مركبة",
+     "q": "\\(f(x)=\\sqrt x\\) and \\(g(x)=x+1\\). Find \\(f\\circ g\\), \\(g\\circ f\\), \\(f\\circ f\\), \\(g\\circ g\\) and their domains.",
+     "ar": "جد الدوال المركبة ومجالاتها.",
+     "steps": [
+      {
+       "t": "\\(f(g(x))=\\sqrt{x+1}\\), domain \\([-1,\\infty)\\)",
+       "ar": "حط g جوه الجذر."
+      },
+      {
+       "t": "\\(g(f(x))=\\sqrt x+1\\), domain \\([0,\\infty)\\)",
+       "ar": "خذ الجذر أول وبعدها زيد 1. شوف اختلفت عن الأولى."
+      },
+      {
+       "t": "\\(f(f(x))=\\sqrt{\\sqrt x}=x^{1/4}\\), domain \\([0,\\infty)\\)",
+       "ar": "جذر الجذر هو الأس ربع."
+      },
+      {
+       "t": "\\(g(g(x))=(x+1)+1=x+2\\), domain \\((-\\infty,\\infty)\\)",
+       "ar": "زيد 1 مرتين."
+      }
+     ],
+     "answer": "\\(\\sqrt{x+1}\\), \\(\\sqrt x+1\\), \\(x^{1/4}\\), \\(x+2\\)"
+    },
+    {
+     "use": "إزاحة",
+     "q": "Describe the shift: \\(x^2+1\\), \\(x^2-2\\), \\((x+3)^2\\), \\(|x-2|-1\\)",
+     "ar": "وين تحرك الرسم بكل وحدة؟",
+     "steps": [
+      {
+       "t": "\\(x^2+1\\): 1 unit up",
+       "ar": "الرقم بره وموجب."
+      },
+      {
+       "t": "\\(x^2-2\\): 2 units down",
+       "ar": "الرقم بره وسالب."
+      },
+      {
+       "t": "\\((x+3)^2\\): 3 units left",
+       "ar": "الرقم جوه، فاعكس الإشارة."
+      },
+      {
+       "t": "\\(|x-2|-1\\): 2 units right and 1 unit down",
+       "ar": "اثنين سوا: اللي جوه يمين، واللي بره جوه."
+      }
+     ],
+     "answer": "1 up; 2 down; 3 left; 2 right and 1 down"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "title": "Trigonometric functions",
+   "ar": "الدوال المثلثية",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "رسوم sec وcsc وcot بالتفصيل. جدول الزوايا كامل تلگاه بصفحة الاختصارات.",
+   "words": [
+    [
+     "radian",
+     "نظام قياس الزاوية بدلالة π"
+    ],
+    [
+     "quadrant",
+     "ربع من أرباع الدائرة"
+    ],
+    [
+     "hypotenuse",
+     "الوتر، أطول ضلع"
+    ],
+    [
+     "opposite",
+     "المقابل للزاوية"
+    ],
+    [
+     "adjacent",
+     "المجاور للزاوية"
+    ],
+    [
+     "identity",
+     "متطابقة، صحيحة لكل الزوايا"
+    ],
+    [
+     "period",
+     "الدورة، بعدها يتكرر الرسم"
+    ],
+    [
+     "clockwise",
+     "ويا عقرب الساعة"
+    ],
+    [
+     "conjugate",
+     "المرافق، نفس الحدود بإشارة عكس"
+    ],
+    [
+     "arc",
+     "قوس من الدائرة"
+    ],
+    [
+     "acute",
+     "زاوية حادة، أقل من 90"
+    ]
+   ],
+   "hw": [],
+   "branches": [
+    {
+     "h": "Angles",
+     "items": [
+      {
+       "n": "Degrees and radians",
+       "en": "\\(\\pi\\ \\text{rad}=180^\\circ\\)",
+       "ar": "كل التحويل من هاي: باي يساوي 180 درجة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "To radian",
+       "en": "\\[\\ou{\\text{rad}}=\\gv{\\text{deg}}\\cdot\\frac{\\pi}{180}\\]",
+       "ar": "من درجة إلى راديان: اضرب بـ π على 180.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "To degree",
+       "en": "\\[\\ou{\\text{deg}}=\\gv{\\text{rad}}\\cdot\\frac{180}{\\pi}\\]",
+       "ar": "من راديان إلى درجة: اضرب بـ 180 على π.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Arc length",
+       "en": "\\(\\ou{s}=\\gv{r}\\gv{\\theta}\\), with θ in radian",
+       "ar": "طول القوس، بس الزاوية لازم بالراديان.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Sign of the angle",
+       "en": "Counterclockwise: positive. Clockwise: negative",
+       "ar": "عكس عقرب الساعة موجبة، وويا عقرب الساعة سالبة.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "The six functions",
+     "items": [
+      {
+       "n": "Sine, cosine, tangent",
+       "en": "\\(\\sin\\an{\\theta}=\\dfrac{\\text{opp}}{\\text{hyp}}\\), \\(\\cos\\an{\\theta}=\\dfrac{\\text{adj}}{\\text{hyp}}\\), \\(\\tan\\an{\\theta}=\\dfrac{\\text{opp}}{\\text{adj}}\\). Opposite, adjacent, hypotenuse",
+       "ar": "sin المقابل على الوتر، cos المجاور على الوتر، tan المقابل على المجاور.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "The reciprocals",
+       "en": "\\(\\csc\\theta=\\dfrac1{\\sin\\theta}\\), \\(\\sec\\theta=\\dfrac1{\\cos\\theta}\\), \\(\\cot\\theta=\\dfrac1{\\tan\\theta}\\)",
+       "ar": "مقلوبات الثلاثة. انتبه: sec ويا cos، وcsc ويا sin.",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      },
+      {
+       "n": "Tangent from sine and cosine",
+       "en": "\\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\)",
+       "ar": "أكثر وحدة تستعملها بالإثباتات: حول كلشي لـ sin وcos.",
+       "key": 1,
+       "kind": "law",
+       "ex": 2
+      },
+      {
+       "n": "Signs in the quadrants",
+       "en": "1: all positive. 2: sine only. 3: tangent only. 4: cosine only",
+       "ar": "الربع الأول كلهن موجبات. الثاني sin بس. الثالث tan بس. الرابع cos بس.",
+       "key": 1,
+       "kind": "",
+       "ex": 2
+      },
+      {
+       "n": "Angle in each quadrant",
+       "en": "From the acute angle θ: 2nd \\(180^\\circ-\\theta\\), 3rd \\(180^\\circ+\\theta\\), 4th \\(360^\\circ-\\theta\\)",
+       "ar": "من الزاوية الحادة تجيب مثيلتها بأي ربع. الأستاذة كاتبة احفظوها.",
+       "key": 1,
+       "kind": "law",
+       "ex": 8
+      },
+      {
+       "n": "Period",
+       "en": "sin, cos, sec, csc: \\(2\\pi\\). tan, cot: \\(\\pi\\)",
+       "ar": "كل 2π يتكرر الرسم، إلا tan وcot كل π.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Even and odd trig functions",
+       "en": "Even: \\(\\cos(-x)=\\cos x\\), \\(\\sec(-x)=\\sec x\\). The other four are odd",
+       "ar": "cos وsec ياكلن السالب. الأربعة الباقيات يطلعن السالب بره.",
+       "key": 1,
+       "kind": "",
+       "ex": 9
+      }
+     ]
+    },
+    {
+     "h": "Identities",
+     "items": [
+      {
+       "n": "Pythagorean identity",
+       "en": "\\(\\sin^2\\theta+\\cos^2\\theta=1\\)",
+       "ar": "أهم متطابقة بالمادة كلها.",
+       "key": 1,
+       "kind": "law",
+       "ex": 2
+      },
+      {
+       "n": "From it",
+       "en": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\), \\(1+\\cot^2\\theta=\\csc^2\\theta\\)",
+       "ar": "تطلع من الأولى إذا قسمت على cos² أو على sin².",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      },
+      {
+       "n": "Sum of angles",
+       "en": "\\[\\begin{aligned}\\cos(A+B)=\\ &\\cos A\\cos B\\\\&-\\sin A\\sin B\\\\\\sin(A+B)=\\ &\\sin A\\cos B\\\\&+\\cos A\\sin B\\end{aligned}\\]",
+       "ar": "cos: نفس الأسماء سوا والإشارة تنعكس. sin: مخلوطات والإشارة نفسها.",
+       "key": 1,
+       "kind": "law",
+       "ex": 5
+      },
+      {
+       "n": "Double angle",
+       "en": "\\(\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta\\), \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\)",
+       "ar": "ضعف الزاوية: تطلع من قانون الجمع إذا الزاويتين متساويات.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Half angle",
+       "en": "\\(\\cos^2\\theta=\\dfrac{1+\\cos2\\theta}2\\), \\(\\sin^2\\theta=\\dfrac{1-\\cos2\\theta}2\\)",
+       "ar": "تفيد من تريد قيمة زاوية هي نص زاوية معروفة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 7
+      },
+      {
+       "n": "Steps to prove an identity",
+       "en": "1) Choose the harder side 2) Change everything into sin and cos 3) Join the fractions, or multiply by the conjugate 4) Use the Pythagorean identity 5) Stop when it equals the other side",
+       "ar": "1) اختار الطرف الأصعب 2) حول كلشي لـ sin وcos 3) وحد المقامات، أو اضرب بالمرافق 4) استعمل متطابقة فيثاغورس 5) وقف من يصير مثل الطرف الثاني",
+       "key": 1,
+       "kind": "steps",
+       "ex": 10
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Degree and radian",
+     "ar": "درجة وراديان",
+     "t": "\\frac{\\ou{\\text{rad}}}{\\gv{\\text{deg}}}=\\frac{\\pi}{180^\\circ}",
+     "w": "To change between degree and radian",
+     "wAr": "للتحويل بين الدرجة والراديان.",
+     "fig": "rad",
+     "ex": 1
+    },
+    {
+     "n": "Pythagorean identity",
+     "ar": "متطابقة فيثاغورس",
+     "t": "\\sin^2\\an{\\theta}+\\cos^2\\an{\\theta}=1",
+     "w": "You know one function and want the others",
+     "wAr": "تعرف وحدة وتريد الباقيات.",
+     "fig": "unit",
+     "ex": 2,
+     "also": [
+      "1+\\tan^2\\theta=\\sec^2\\theta",
+      "1+\\cot^2\\theta=\\csc^2\\theta"
+     ]
+    },
+    {
+     "n": "Cosine of a sum",
+     "ar": "cos لمجموع زاويتين",
+     "t": "\\begin{gathered}\\cos(A+B)=\\\\\\cos A\\cos B-\\sin A\\sin B\\end{gathered}",
+     "w": "To split an angle into two known angles",
+     "wAr": "تقسم الزاوية لزاويتين معروفات.",
+     "fig": "split",
+     "ex": 4,
+     "also": [
+      "\\begin{gathered}\\cos(A-B)=\\\\\\cos A\\cos B+\\sin A\\sin B\\end{gathered}"
+     ]
+    },
+    {
+     "n": "Sine of a sum",
+     "ar": "sin لمجموع زاويتين",
+     "t": "\\begin{gathered}\\sin(A+B)=\\\\\\sin A\\cos B+\\cos A\\sin B\\end{gathered}",
+     "w": "To split an angle into two known angles",
+     "wAr": "تقسم الزاوية لزاويتين معروفات.",
+     "fig": "split",
+     "ex": 6
+    },
+    {
+     "n": "Double angle",
+     "ar": "ضعف الزاوية",
+     "t": "\\sin2\\theta=2\\sin\\theta\\cos\\theta",
+     "w": "When you see an angle and its double",
+     "wAr": "من تشوف زاوية وضعفها.",
+     "fig": "unit",
+     "also": [
+      "\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta"
+     ]
+    },
+    {
+     "n": "Half angle",
+     "ar": "نصف الزاوية",
+     "t": "\\cos^2\\theta=\\frac{1+\\cos2\\theta}{2}",
+     "w": "To remove the square, or for half of a known angle",
+     "wAr": "حتى تشيل التربيع، أو لنص زاوية معروفة.",
+     "fig": "unit",
+     "ex": 7,
+     "also": [
+      "\\sin^2\\theta=\\frac{1-\\cos2\\theta}{2}"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "use": "تحويل",
+     "q": "Change \\(45^\\circ\\) to radian, and \\(\\dfrac{\\pi}{6}\\) to degrees.",
+     "ar": "حول بين الدرجة والراديان.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle 45\\cdot\\frac{\\pi}{180}=\\frac{\\pi}{4}\\)",
+       "ar": "من درجة لراديان."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{\\pi}{6}\\cdot\\frac{180}{\\pi}=30^\\circ\\)",
+       "ar": "من راديان لدرجة، والـ π تروح."
+      }
+     ],
+     "answer": "\\(\\frac\\pi4\\) and \\(30^\\circ\\)"
+    },
+    {
+     "use": "وحدة معلومة",
+     "q": "\\(\\sin x=\\dfrac35\\) and \\(x\\in\\left[\\dfrac\\pi2,\\pi\\right]\\). Find \\(\\cos x\\) and \\(\\tan x\\).",
+     "ar": "جد cos وtan. شوف الربع حتى تعرف الإشارة.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\cos^2x=1-\\frac9{25}=\\frac{16}{25}\\ \\Rightarrow\\ \\cos x=\\pm\\frac45\\)",
+       "ar": "من متطابقة فيثاغورس."
+      },
+      {
+       "t": "Second quadrant: \\(\\cos x=-\\dfrac45\\)",
+       "ar": "الـ cos سالب بالربع الثاني."
+      },
+      {
+       "t": "\\(\\displaystyle \\tan x=\\frac{3/5}{-4/5}=-\\frac34\\)",
+       "ar": "sin على cos."
+      }
+     ],
+     "answer": "\\(\\cos x=-\\frac45\\), \\(\\tan x=-\\frac34\\)"
+    },
+    {
+     "use": "tan معلومة",
+     "q": "\\(\\tan x=\\dfrac12\\) and \\(x\\in\\left[\\pi,\\dfrac{3\\pi}2\\right]\\). Find \\(\\sin x\\) and \\(\\cos x\\).",
+     "ar": "جد sin وcos بالربع الثالث.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\sec^2x=1+\\frac14=\\frac54\\ \\Rightarrow\\ \\sec x=\\pm\\frac{\\sqrt5}2\\)",
+       "ar": "من 1 زائد tan²."
+      },
+      {
+       "t": "Third quadrant: \\(\\sec x=-\\dfrac{\\sqrt5}2\\), so \\(\\cos x=-\\dfrac2{\\sqrt5}\\)",
+       "ar": "الـ cos سالب هنا، ومقلوبه هم سالب."
+      },
+      {
+       "t": "\\(\\displaystyle \\sin^2x=1-\\frac45=\\frac15\\ \\Rightarrow\\ \\sin x=-\\frac1{\\sqrt5}\\)",
+       "ar": "الـ sin هم سالب بالربع الثالث."
+      }
+     ],
+     "answer": "\\(\\cos x=-\\frac2{\\sqrt5}\\), \\(\\sin x=-\\frac1{\\sqrt5}\\)"
+    },
+    {
+     "use": "قانون الجمع",
+     "q": "Show that \\(\\cos\\left(x-\\dfrac\\pi2\\right)=\\sin x\\), and write \\(\\cos(\\pi+x)\\) in terms of \\(\\cos x\\).",
+     "ar": "استعمل قانون جمع زاويتين.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\cos x\\cos\\left(-\\frac\\pi2\\right)-\\sin x\\sin\\left(-\\frac\\pi2\\right)\\)",
+       "ar": "اعتبر B تساوي سالب π على 2."
+      },
+      {
+       "t": "\\(=0-\\sin x(-1)=\\sin x\\)",
+       "ar": "cos 90 صفر، وsin سالب 90 هي سالب 1."
+      },
+      {
+       "t": "\\(\\cos(\\pi+x)=\\cos\\pi\\cos x-\\sin\\pi\\sin x=-\\cos x\\)",
+       "ar": "cos π سالب 1، وsin π صفر."
+      }
+     ],
+     "answer": "\\(\\sin x\\) and \\(-\\cos x\\)"
+    },
+    {
+     "use": "زاويتين متساويات",
+     "q": "What happens in \\(\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B\\) if \\(A=B\\)?",
+     "ar": "شنو يصير إذا A تساوي B؟",
+     "steps": [
+      {
+       "t": "\\(\\cos(A-A)=\\cos^2A+\\sin^2A\\)",
+       "ar": "عوض B بـ A."
+      },
+      {
+       "t": "\\(\\cos0=1\\ \\Rightarrow\\ 1=\\cos^2A+\\sin^2A\\)",
+       "ar": "طلعت متطابقة فيثاغورس نفسها."
+      }
+     ],
+     "answer": "It gives \\(\\cos^2A+\\sin^2A=1\\)"
+    },
+    {
+     "use": "قيمة دقيقة",
+     "q": "Evaluate \\(\\sin\\dfrac{7\\pi}{12}\\) as \\(\\sin\\left(\\dfrac\\pi4+\\dfrac\\pi3\\right)\\).",
+     "ar": "جد القيمة بدون حاسبة.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\sin\\frac\\pi4\\cos\\frac\\pi3+\\cos\\frac\\pi4\\sin\\frac\\pi3\\)",
+       "ar": "قانون جمع الـ sin."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{\\sqrt2}2\\cdot\\frac12+\\frac{\\sqrt2}2\\cdot\\frac{\\sqrt3}2\\)",
+       "ar": "عوض من جدول الزوايا."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{\\sqrt2+\\sqrt6}4\\)",
+       "ar": "المقام واحد فاجمع."
+      }
+     ],
+     "answer": "\\(\\frac{\\sqrt2+\\sqrt6}4\\)"
+    },
+    {
+     "use": "نصف الزاوية",
+     "q": "Find \\(\\cos^2\\dfrac\\pi8\\).",
+     "ar": "استعمل قانون نصف الزاوية.",
+     "steps": [
+      {
+       "t": "\\(\\theta=\\dfrac\\pi8\\ \\Rightarrow\\ 2\\theta=\\dfrac\\pi4\\)",
+       "ar": "ضعفها زاوية معروفة."
+      },
+      {
+       "t": "\\(\\displaystyle \\cos^2\\frac\\pi8=\\frac{1+\\frac{\\sqrt2}2}2\\)",
+       "ar": "عوض بالقانون."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{2+\\sqrt2}4\\)",
+       "ar": "وحد المقام."
+      }
+     ],
+     "answer": "\\(\\frac{2+\\sqrt2}4\\)"
+    },
+    {
+     "use": "إيجاد الزاوية",
+     "q": "\\(\\sin^2\\theta=\\dfrac34\\). Find all θ between 0 and \\(2\\pi\\).",
+     "ar": "جد كل قيم الزاوية.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\sin\\theta=\\pm\\frac{\\sqrt3}2\\)",
+       "ar": "اجذر الطرفين، ولا تنسى الموجب والسالب."
+      },
+      {
+       "t": "Acute angle: \\(60^\\circ=\\dfrac\\pi3\\)",
+       "ar": "الزاوية الحادة اللي sin مالتها هيج."
+      },
+      {
+       "t": "Positive: \\(60^\\circ\\) and \\(180^\\circ-60^\\circ=120^\\circ\\)",
+       "ar": "الربع الأول والثاني."
+      },
+      {
+       "t": "Negative: \\(180^\\circ+60^\\circ=240^\\circ\\) and \\(360^\\circ-60^\\circ=300^\\circ\\)",
+       "ar": "الربع الثالث والرابع."
+      },
+      {
+       "t": "\\(\\times\\dfrac\\pi{180}\\)",
+       "ar": "حولهن لراديان."
+      }
+     ],
+     "answer": "\\(\\theta=\\frac\\pi3,\\ \\frac{2\\pi}3,\\ \\frac{4\\pi}3,\\ \\frac{5\\pi}3\\)"
+    },
+    {
+     "use": "إثبات سهل",
+     "q": "Prove: (a) \\(\\cos^2\\theta+\\sin^2(-\\theta)=1\\), (b) \\((\\csc\\theta+\\cot\\theta)(\\csc\\theta-\\cot\\theta)=1\\)",
+     "ar": "أثبت المتطابقتين.",
+     "steps": [
+      {
+       "t": "(a) \\(\\sin(-\\theta)=-\\sin\\theta\\ \\Rightarrow\\ \\cos^2\\theta+(-\\sin\\theta)^2=1\\)",
+       "ar": "السالب يروح بالتربيع."
+      },
+      {
+       "t": "(b) \\(\\csc^2\\theta-\\cot^2\\theta\\)",
+       "ar": "فرق بين مربعين."
+      },
+      {
+       "t": "\\(1+\\cot^2\\theta=\\csc^2\\theta\\), so it equals 1",
+       "ar": "من المتطابقة."
+      }
+     ],
+     "answer": "Both are proved"
+    },
+    {
+     "use": "إثبات بالمرافق",
+     "q": "Show that \\(\\sec\\theta-\\tan\\theta=\\dfrac{\\cos\\theta}{1+\\sin\\theta}\\).",
+     "ar": "ابدي بالطرف اليمين واضرب بالمرافق.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\frac{\\cos\\theta}{1+\\sin\\theta}\\cdot\\frac{1-\\sin\\theta}{1-\\sin\\theta}\\)",
+       "ar": "اضرب فوگ وجوه بالمرافق."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{\\cos\\theta-\\cos\\theta\\sin\\theta}{1-\\sin^2\\theta}=\\frac{\\cos\\theta-\\cos\\theta\\sin\\theta}{\\cos^2\\theta}\\)",
+       "ar": "المقام صار cos²."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac1{\\cos\\theta}-\\frac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta-\\tan\\theta\\)",
+       "ar": "قسم الكسر لكسرين واختصر."
+      }
+     ],
+     "answer": "Proved"
+    },
+    {
+     "use": "إثبات طويل",
+     "q": "Show that \\(\\dfrac{\\sin\\theta}{1-\\cot\\theta}+\\dfrac{\\cos\\theta}{1-\\tan\\theta}=\\sin\\theta+\\cos\\theta\\).",
+     "ar": "حول كلشي لـ sin وcos.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\frac{\\sin\\theta}{1-\\frac{\\cos\\theta}{\\sin\\theta}}+\\frac{\\cos\\theta}{1-\\frac{\\sin\\theta}{\\cos\\theta}}\\)",
+       "ar": "عوض cot وtan."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{\\sin^2\\theta}{\\sin\\theta-\\cos\\theta}-\\frac{\\cos^2\\theta}{\\sin\\theta-\\cos\\theta}\\)",
+       "ar": "وحد المقامات. الثاني طلع سالب لأن قلبنا ترتيب المقام."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{(\\sin\\theta-\\cos\\theta)(\\sin\\theta+\\cos\\theta)}{\\sin\\theta-\\cos\\theta}\\)",
+       "ar": "فرق بين مربعين."
+      },
+      {
+       "t": "\\(=\\sin\\theta+\\cos\\theta\\)",
+       "ar": "اختصر."
+      }
+     ],
+     "answer": "Proved"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "title": "Exponentials, inverses and logarithms",
+   "ar": "الأسية، المعكوسة، واللوغاريتم",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "خطوات الحاسبة (LOG وLN)، والأمثلة المتكررة بين الدرس الثاني والمحاضرة الخامسة.",
+   "words": [
+    [
+     "exponent",
+     "الأس، الرقم اللي فوگ"
+    ],
+    [
+     "base",
+     "الأساس"
+    ],
+    [
+     "inverse",
+     "معكوسة، ترجعك للبداية"
+    ],
+    [
+     "one-to-one",
+     "واحد لواحد، كل y إلها x وحدة"
+    ],
+    [
+     "reflection",
+     "انعكاس"
+    ],
+    [
+     "asymptote",
+     "خط يقترب منه الرسم وما يوصله"
+    ],
+    [
+     "restrict",
+     "نحدد المجال، ناخذ جزء منه"
+    ],
+    [
+     "reciprocal",
+     "المقلوب"
+    ],
+    [
+     "equivalent",
+     "تعطي نفس المعنى"
+    ],
+    [
+     "natural",
+     "طبيعي، أساسه e"
+    ]
+   ],
+   "hw": [],
+   "branches": [
+    {
+     "h": "Exponential functions",
+     "items": [
+      {
+       "n": "Exponential function",
+       "en": "\\(f(x)=a^x\\), \\(a>0\\), \\(a\\ne1\\). Domain: all real numbers. Range: \\((0,\\infty)\\)",
+       "ar": "الأسية: المتغير بالأس. المجال كل الأعداد، والناتج دائماً موجب. وتمر بالنقطة (0, 1).",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Growth or decay",
+       "en": "\\(2^x\\) increases. \\(\\left(\\frac12\\right)^x=2^{-x}\\) decreases",
+       "ar": "الأساس أكبر من 1 يصعد، وأقل من 1 ينزل.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Exponent laws",
+       "en": "\\(a^xa^y=a^{x+y}\\), \\(\\dfrac{a^x}{a^y}=a^{x-y}\\), \\((a^x)^y=a^{xy}\\)",
+       "ar": "بالضرب اجمع الأسس، بالقسمة اطرح، وأس فوق أس اضرب. والأساس لازم نفسه.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Natural base",
+       "en": "\\(e\\approx2.718\\), \\(y=e^x\\), \\(e^{-x}=\\dfrac1{e^x}\\)",
+       "ar": "e رقم خاص، وكل قوانين الأسس تمشي عليه.",
+       "key": 1,
+       "kind": "",
+       "ex": 2
+      }
+     ]
+    },
+    {
+     "h": "One-to-one and inverse",
+     "items": [
+      {
+       "n": "One-to-one",
+       "en": "Each y comes from only one x",
+       "ar": "واحد لواحد: ما أكو y تتكرر ويا قيمتين من x.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Horizontal line test",
+       "en": "If any horizontal line cuts the graph more than once, it is not one-to-one",
+       "ar": "ارسم خط أفقي. إذا قطع الرسم أكثر من مرة، فالدالة مو واحد لواحد.",
+       "key": 1,
+       "kind": "when",
+       "ex": 3
+      },
+      {
+       "n": "Inverse function",
+       "en": "\\(f(g(x))=x\\) and \\(g(f(x))=x\\)",
+       "ar": "المعكوسة ترجعك لـ x. حتى تثبت إنهن معكوسات، سوي الاثنين.",
+       "key": 1,
+       "kind": "law",
+       "ex": 4
+      },
+      {
+       "n": "Domain and range switch",
+       "en": "Domain of \\(f^{-1}\\) = range of f. Range of \\(f^{-1}\\) = domain of f",
+       "ar": "المجال والمدى يتبادلن.",
+       "key": 1,
+       "kind": "",
+       "ex": 6
+      },
+      {
+       "n": "Steps to find the inverse",
+       "en": "1) Write \\(y=f(x)\\) 2) Switch x and y 3) Solve for y 4) Use the domain to choose the sign, if there is one",
+       "ar": "1) اكتب y تساوي الدالة 2) بدل x بـ y وy بـ x 3) حلها وطلع y 4) إذا طلع زائد وناقص، اختار حسب المجال",
+       "key": 1,
+       "kind": "steps",
+       "ex": 7
+      },
+      {
+       "n": "Graph of the inverse",
+       "en": "The reflection of f in the line \\(y=x\\)",
+       "ar": "رسم المعكوسة هو انعكاس الأصلية على المستقيم y = x.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Logarithms",
+     "items": [
+      {
+       "n": "Logarithm",
+       "en": "\\(\\ou{y}=\\log_{\\gv{a}}\\gv{x}\\) is equivalent to \\(\\gv{x}=\\gv{a}^{\\ou{y}}\\)",
+       "ar": "اللوغاريتم يسأل: الأساس مرفوع لأي أس حتى يطلع x؟",
+       "key": 1,
+       "kind": "law",
+       "ex": 9
+      },
+      {
+       "n": "Domain of the logarithm",
+       "en": "Domain \\((0,\\infty)\\), range \\((-\\infty,\\infty)\\). The y-axis is an asymptote",
+       "ar": "ما تگدر تاخذ لوغاريتم صفر أو سالب. الحاسبة تطلع ERROR.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Natural logarithm",
+       "en": "\\(\\ln x=\\log_ex\\), \\(\\ln e=1\\), \\(\\ln1=0\\)",
+       "ar": "ln هو لوغاريتم أساسه e.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Product, quotient, power",
+       "en": "\\(\\ln bx=\\ln b+\\ln x\\), \\(\\ln\\dfrac bx=\\ln b-\\ln x\\), \\(\\ln x^r=r\\ln x\\)",
+       "ar": "الضرب يصير جمع، القسمة تصير طرح، والأس ينزل گدام.",
+       "key": 1,
+       "kind": "law",
+       "ex": 10
+      },
+      {
+       "n": "Reciprocal rule",
+       "en": "\\(\\ln\\dfrac1x=-\\ln x\\)",
+       "ar": "المقلوب يصير سالب.",
+       "key": 1,
+       "kind": "law",
+       "ex": 10
+      },
+      {
+       "n": "Inverse equations",
+       "en": "\\(e^{\\ln x}=x\\) for \\(x>0\\), \\(\\ln e^x=x\\)",
+       "ar": "e وln واحد يلغي الثاني.",
+       "key": 1,
+       "kind": "law",
+       "ex": 11
+      },
+      {
+       "n": "Change of base",
+       "en": "\\(\\log_ax=\\dfrac{\\ln x}{\\ln a}\\)",
+       "ar": "تحول أي أساس لـ ln.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Any base to e",
+       "en": "\\(a^x=e^{x\\ln a}\\)",
+       "ar": "أي أسية تنكتب بدلالة e.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Steps to find an unknown exponent",
+       "en": "1) Leave the exponential alone on one side 2) Take ln of both sides 3) Bring the exponent down 4) Solve",
+       "ar": "1) خلي الأسية وحدها بطرف 2) خذ ln للطرفين 3) نزل الأس 4) حل",
+       "key": 1,
+       "kind": "steps",
+       "ex": 12
+      },
+      {
+       "n": "Common mistake",
+       "en": "\\(\\ln(a+b)\\) is not \\(\\ln a+\\ln b\\)",
+       "ar": "القانون للضرب بس. لوغاريتم الجمع ما ينفتح.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    },
+    {
+     "h": "Inverse trigonometric functions",
+     "items": [
+      {
+       "n": "Why we restrict",
+       "en": "sin, cos and tan repeat, so we restrict the domain to make them one-to-one",
+       "ar": "sin وcos وtan يتكررن، فناخذ جزء من الرسم حتى تصير واحد لواحد.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Arcsine",
+       "en": "\\(y=\\arcsin x\\Leftrightarrow\\sin y=x\\). Domain \\([-1,1]\\), range \\(\\left[-\\frac\\pi2,\\frac\\pi2\\right]\\)",
+       "ar": "الزاوية اللي sin مالتها x. وتنكتب هم sin⁻¹.",
+       "key": 1,
+       "kind": "law",
+       "ex": 14
+      },
+      {
+       "n": "Arccosine",
+       "en": "\\(y=\\arccos x\\Leftrightarrow\\cos y=x\\). Domain \\([-1,1]\\), range \\([0,\\pi]\\)",
+       "ar": "الزاوية اللي cos مالتها x. الجواب بين صفر وπ.",
+       "key": 1,
+       "kind": "law",
+       "ex": 14
+      },
+      {
+       "n": "Arctangent",
+       "en": "\\(y=\\arctan x\\Leftrightarrow\\tan y=x\\). Domain \\((-\\infty,\\infty)\\), range \\(\\left(-\\frac\\pi2,\\frac\\pi2\\right)\\)",
+       "ar": "الزاوية اللي tan مالتها x. بالملزمة القوس مربع، والصحيح قوس مفتوح، لأن tan ما معرفة عند 90.",
+       "key": 1,
+       "kind": "law",
+       "ex": 14
+      },
+      {
+       "n": "Not a reciprocal",
+       "en": "\\(\\sin^{-1}x\\) is not \\(\\dfrac1{\\sin x}\\)",
+       "ar": "السالب واحد هنا معناه معكوسة، مو مقلوب. المقلوب هو csc.",
+       "key": 1,
+       "kind": "tip"
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Exponent laws",
+     "ar": "قوانين الأسس",
+     "t": "a^x\\cdot a^y=a^{x+y}",
+     "w": "The bases must be equal",
+     "wAr": "الأساس لازم نفسه.",
+     "fig": "expo",
+     "ex": 1,
+     "also": [
+      "\\frac{a^x}{a^y}=a^{x-y}",
+      "(a^x)^y=a^{xy}"
+     ]
+    },
+    {
+     "n": "Inverse test",
+     "ar": "فحص المعكوسة",
+     "t": "f(g(x))=x\\quad g(f(x))=x",
+     "w": "To show that two functions are inverses",
+     "wAr": "حتى تثبت إن الدالتين معكوسات.",
+     "fig": "refl",
+     "ex": 4
+    },
+    {
+     "n": "Logarithm",
+     "ar": "اللوغاريتم",
+     "t": "\\ou{y}=\\log_{\\gv a}\\gv x\\iff\\gv x=\\gv a^{\\ou y}",
+     "w": "To change between log and exponential",
+     "wAr": "تحول بين اللوغاريتم والأس.",
+     "fig": "logg",
+     "ex": 9
+    },
+    {
+     "n": "Logarithm rules",
+     "ar": "قوانين اللوغاريتم",
+     "t": "\\ln bx=\\ln b+\\ln x",
+     "w": "To open or join logarithms",
+     "wAr": "حتى تفتح أو تجمع اللوغاريتمات.",
+     "fig": "lnr",
+     "ex": 10,
+     "also": [
+      "\\ln\\frac bx=\\ln b-\\ln x",
+      "\\ln x^r=r\\ln x",
+      "\\ln\\frac1x=-\\ln x"
+     ]
+    },
+    {
+     "n": "Inverse equations",
+     "ar": "e ويا ln",
+     "t": "e^{\\ln x}=x\\quad\\ln e^x=x",
+     "w": "To remove e or ln",
+     "wAr": "حتى تتخلص من e أو ln.",
+     "fig": "logg",
+     "ex": 11
+    },
+    {
+     "n": "Change of base",
+     "ar": "تغيير الأساس",
+     "t": "\\ou{\\log_ax}=\\frac{\\ln\\gv x}{\\ln\\gv a}",
+     "w": "When the base is not e or 10",
+     "wAr": "من يكون الأساس مو e ولا 10.",
+     "fig": "logg",
+     "also": [
+      "a^x=e^{x\\ln a}"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "use": "قوانين الأسس",
+     "q": "Simplify \\(9^{1/3}\\cdot9^{1/6}\\).",
+     "ar": "بسط.",
+     "steps": [
+      {
+       "t": "\\(9^{\\frac13+\\frac16}=9^{\\frac12}\\)",
+       "ar": "نفس الأساس، فاجمع الأسس."
+      },
+      {
+       "t": "\\(\\sqrt9=3\\)",
+       "ar": "أس نص يعني جذر."
+      }
+     ],
+     "answer": "\\(3\\)"
+    },
+    {
+     "use": "قوانين الأسس ويا e",
+     "q": "Simplify: (a) \\(e^{x+\\ln2}\\), (b) \\(e^{-\\ln x}\\), (c) \\(\\dfrac{e^{2x}}e\\), (d) \\((e^3)^x\\)",
+     "ar": "بسط كل وحدة.",
+     "steps": [
+      {
+       "t": "(a) \\(e^x\\cdot e^{\\ln2}=2e^x\\)",
+       "ar": "الجمع بالأس يصير ضرب."
+      },
+      {
+       "t": "(b) \\(\\dfrac1{e^{\\ln x}}=\\dfrac1x\\)",
+       "ar": "الأس السالب يصير مقلوب."
+      },
+      {
+       "t": "(c) \\(e^{2x-1}\\)",
+       "ar": "القسمة تصير طرح."
+      },
+      {
+       "t": "(d) \\(e^{3x}\\)",
+       "ar": "أس فوق أس، اضرب."
+      }
+     ],
+     "answer": "\\(2e^x\\), \\(\\frac1x\\), \\(e^{2x-1}\\), \\(e^{3x}\\)"
+    },
+    {
+     "use": "فحص الخط الأفقي",
+     "q": "Is \\(y=x^2-4x+7\\) one-to-one? Is \\(y=x^3\\)?",
+     "ar": "هل الدالة واحد لواحد؟",
+     "fig": {
+      "title": "Horizontal line test",
+      "height": 190,
+      "shapes": [
+       [
+        "line",
+        "M74 160H278M110 167.2V8.8"
+       ],
+       [
+        "note",
+        288,
+        164,
+        "x"
+       ],
+       [
+        "note",
+        98,
+        16.8,
+        "y"
+       ],
+       [
+        "curve",
+        "M104 18.9L106.2 24.6L108.4 30.1L110.6 35.4L112.8 40.6L115 45.5L117.2 50.2L119.4 54.8L121.6 59.1L123.8 63.3L126 67.3L128.2 71.1L130.4 74.6L132.6 78L134.8 81.2L137 84.2L139.2 87L141.4 89.6L143.6 92.1L145.8 94.3L148 96.3L150.2 98.2L152.4 99.8L154.6 101.3L156.8 102.5L159 103.6L161.2 104.5L163.4 105.1L165.6 105.6L167.8 105.9L170 106L172.2 105.9L174.4 105.6L176.6 105.1L178.8 104.5L181 103.6L183.2 102.5L185.4 101.3L187.6 99.8L189.8 98.2L192 96.3L194.2 94.3L196.4 92.1L198.6 89.6L200.8 87L203 84.2L205.2 81.2L207.4 78L209.6 74.6L211.8 71.1L214 67.3L216.2 63.3L218.4 59.1L220.6 54.8L222.8 50.2L225 45.5L227.2 40.6L229.4 35.4L231.6 30.1L233.8 24.6L236 18.9"
+       ],
+       [
+        "dash",
+        "M80 34L269 34"
+       ],
+       [
+        "dot",
+        110,
+        34,
+        ""
+       ],
+       [
+        "dot",
+        230,
+        34,
+        ""
+       ],
+       [
+        "text",
+        308,
+        37.6,
+        "y = 7"
+       ],
+       [
+        "line",
+        "M170 157V163"
+       ],
+       [
+        "note",
+        170,
+        177,
+        "2"
+       ],
+       [
+        "line",
+        "M230 157V163"
+       ],
+       [
+        "note",
+        230,
+        177,
+        "4"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(y=7\\) meets \\(x^2-4x+7\\) at \\((0,7)\\) and \\((4,7)\\)",
+       "ar": "نفس الـ y طلعت من قيمتين x."
+      },
+      {
+       "t": "So it is not one-to-one",
+       "ar": "يكفي خط واحد يقطعه مرتين."
+      },
+      {
+       "t": "\\(x^3\\) meets every horizontal line once: one-to-one",
+       "ar": "كل خط أفقي يقطعه مرة وحدة."
+      }
+     ],
+     "answer": "\\(x^2-4x+7\\): no. \\(x^3\\): yes"
+    },
+    {
+     "use": "إثبات المعكوسة",
+     "q": "Show that \\(f(x)=2x^3-1\\) and \\(g(x)=\\sqrt[3]{\\dfrac{x+1}2}\\) are inverses.",
+     "ar": "أثبت إنهن معكوسات.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle f(g(x))=2\\left(\\sqrt[3]{\\frac{x+1}2}\\right)^3-1=x\\)",
+       "ar": "التكعيب يلغي الجذر، وبعدها 2 تروح و1 يروح."
+      },
+      {
+       "t": "\\(\\displaystyle g(f(x))=\\sqrt[3]{\\frac{2x^3-1+1}2}=x\\)",
+       "ar": "والاتجاه الثاني هم يطلع x."
+      }
+     ],
+     "answer": "Both give x, so they are inverses"
+    },
+    {
+     "use": "إيجاد المعكوسة",
+     "q": "Find the inverse of \\(f(x)=3x+2\\).",
+     "ar": "جد الدالة المعكوسة.",
+     "steps": [
+      {
+       "t": "\\(x=3y+2\\)",
+       "ar": "بدل x بـ y."
+      },
+      {
+       "t": "\\(3y=x-2\\)",
+       "ar": "خلي y وحدها."
+      },
+      {
+       "t": "\\(\\displaystyle f^{-1}(x)=\\frac{x-2}3\\)",
+       "ar": "قسم على 3."
+      }
+     ],
+     "answer": "\\(f^{-1}(x)=\\frac{x-2}3\\)"
+    },
+    {
+     "use": "معكوسة جذر",
+     "q": "Find the inverse of \\(f(x)=\\sqrt{2x-3}\\) and its domain.",
+     "ar": "جد المعكوسة ومجالها.",
+     "steps": [
+      {
+       "t": "\\(x=\\sqrt{2y-3}\\ \\Rightarrow\\ x^2=2y-3\\)",
+       "ar": "بدل وربع الطرفين."
+      },
+      {
+       "t": "\\(\\displaystyle f^{-1}(x)=\\frac{x^2+3}2\\)",
+       "ar": "حلها لـ y."
+      },
+      {
+       "t": "Range of f is \\([0,\\infty)\\), so the domain of \\(f^{-1}\\) is \\([0,\\infty)\\)",
+       "ar": "المجال ياخذ مدى الأصلية، فناخذ x موجبة بس."
+      }
+     ],
+     "answer": "\\(f^{-1}(x)=\\frac{x^2+3}2,\\ x\\ge0\\)"
+    },
+    {
+     "use": "معكوسة ويا مجال",
+     "q": "Find the inverse of \\(f(x)=x^2-2x+1\\), \\(x\\ge1\\).",
+     "ar": "جد المعكوسة، وانتبه للمجال.",
+     "steps": [
+      {
+       "t": "\\(y=(x-1)^2\\)",
+       "ar": "مربع كامل."
+      },
+      {
+       "t": "\\(x-1=\\pm\\sqrt y\\ \\Rightarrow\\ x=1\\pm\\sqrt y\\)",
+       "ar": "اجذر الطرفين."
+      },
+      {
+       "t": "\\(x\\ge1\\), so choose +",
+       "ar": "بالملزمة باقي زائد وناقص، بس لأن x أكبر من 1 ناخذ الزائد. وهاي تخليها دالة."
+      },
+      {
+       "t": "\\(f^{-1}(x)=1+\\sqrt x\\)",
+       "ar": "بدل x بـ y."
+      }
+     ],
+     "answer": "\\(f^{-1}(x)=1+\\sqrt x\\)"
+    },
+    {
+     "use": "معكوسة كسر",
+     "q": "Find the inverse of \\(f(x)=\\dfrac{x+3}{x-2}\\).",
+     "ar": "جد المعكوسة.",
+     "steps": [
+      {
+       "t": "\\(y(x-2)=x+3\\)",
+       "ar": "اضرب بالمقام."
+      },
+      {
+       "t": "\\(yx-x=3+2y\\)",
+       "ar": "اجمع كل الـ x بطرف."
+      },
+      {
+       "t": "\\(\\displaystyle x=\\frac{3+2y}{y-1}\\)",
+       "ar": "طلع x عامل مشترك وقسم."
+      },
+      {
+       "t": "\\(\\displaystyle f^{-1}(x)=\\frac{2x+3}{x-1}\\)",
+       "ar": "بدل x بـ y."
+      }
+     ],
+     "answer": "\\(f^{-1}(x)=\\frac{2x+3}{x-1}\\)"
+    },
+    {
+     "use": "من لوغاريتم لأس",
+     "q": "Find y: \\(\\log_216\\), \\(\\log_2\\dfrac12\\), \\(\\log_416\\), \\(\\log_51\\)",
+     "ar": "حول للصيغة الأسية وحل.",
+     "steps": [
+      {
+       "t": "\\(16=2^y=2^4\\ \\Rightarrow\\ y=4\\)",
+       "ar": "2 مرفوع لأي أس يطلع 16؟"
+      },
+      {
+       "t": "\\(\\dfrac12=2^{-1}\\ \\Rightarrow\\ y=-1\\)",
+       "ar": "الكسر يعني أس سالب."
+      },
+      {
+       "t": "\\(16=4^2\\ \\Rightarrow\\ y=2\\)",
+       "ar": "نفس الـ 16 بس الأساس تغير."
+      },
+      {
+       "t": "\\(1=5^0\\ \\Rightarrow\\ y=0\\)",
+       "ar": "لوغاريتم الواحد دائماً صفر."
+      }
+     ],
+     "answer": "\\(4,\\ -1,\\ 2,\\ 0\\)"
+    },
+    {
+     "use": "قوانين ln",
+     "q": "Simplify: (a) \\(\\ln3\\sqrt2\\), (b) \\(\\dfrac{\\ln35+\\ln\\frac17}{\\ln25}\\)",
+     "ar": "افتح وبسط.",
+     "steps": [
+      {
+       "t": "(a) \\(\\ln3+\\ln2^{1/2}=\\ln3+\\dfrac12\\ln2\\)",
+       "ar": "الضرب يصير جمع، والأس ينزل."
+      },
+      {
+       "t": "(b) \\(\\ln35+\\ln\\dfrac17=\\ln5+\\ln7-\\ln7=\\ln5\\)",
+       "ar": "35 هي 5 ضرب 7، ولوغاريتم المقلوب سالب."
+      },
+      {
+       "t": "\\(\\ln25=2\\ln5\\)",
+       "ar": "25 هي 5 تربيع."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{\\ln5}{2\\ln5}=\\frac12\\)",
+       "ar": "اختصر."
+      }
+     ],
+     "answer": "(a) \\(\\ln3+\\frac12\\ln2\\) (b) \\(\\frac12\\)"
+    },
+    {
+     "use": "e ويا ln",
+     "q": "Simplify: \\(\\ln\\dfrac1{e^2}\\), \\(e^{\\ln20}\\), \\(3\\ln e\\), \\(e^{3\\ln2}\\)",
+     "ar": "بسط.",
+     "steps": [
+      {
+       "t": "\\(\\ln e^{-2}=-2\\)",
+       "ar": "ln وe يلغون بعض."
+      },
+      {
+       "t": "\\(e^{\\ln20}=20\\)",
+       "ar": "نفس الشي بالعكس."
+      },
+      {
+       "t": "\\(3\\ln e=3\\)",
+       "ar": "ln e يساوي 1."
+      },
+      {
+       "t": "\\(e^{\\ln2^3}=8\\)",
+       "ar": "صعد الـ 3 كأس أول."
+      }
+     ],
+     "answer": "\\(-2,\\ 20,\\ 3,\\ 8\\)"
+    },
+    {
+     "use": "أس مجهول",
+     "q": "Find k if \\(e^{2k}=10\\).",
+     "ar": "جد k.",
+     "steps": [
+      {
+       "t": "\\(\\ln e^{2k}=\\ln10\\)",
+       "ar": "خذ ln للطرفين."
+      },
+      {
+       "t": "\\(2k=\\ln10\\)",
+       "ar": "الأس نزل."
+      },
+      {
+       "t": "\\(k=\\dfrac12\\ln10\\)",
+       "ar": "قسم على 2."
+      }
+     ],
+     "answer": "\\(k=\\frac12\\ln10\\approx1.151\\)"
+    },
+    {
+     "use": "عمر الكربون",
+     "q": "\\(R=\\dfrac1{10^{12}}e^{-t/8223}\\), with t in years. If \\(R=\\dfrac1{10^{15}}\\), find t.",
+     "ar": "تطبيق: جد عمر قطعة الفحم.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle e^{-t/8223}=\\frac1{1000}\\)",
+       "ar": "اضرب الطرفين بـ 10¹²."
+      },
+      {
+       "t": "\\(\\displaystyle -\\frac t{8223}=\\ln\\frac1{1000}\\approx-6.908\\)",
+       "ar": "خذ ln."
+      },
+      {
+       "t": "\\(t=8223(6.908)\\approx56{,}800\\)",
+       "ar": "السالب ويا السالب راح."
+      }
+     ],
+     "answer": "About 57,000 years"
+    },
+    {
+     "use": "معكوسة مثلثية",
+     "q": "Find: \\(\\arcsin\\dfrac12\\), \\(\\cos^{-1}\\left(-\\dfrac{\\sqrt3}2\\right)\\), \\(\\tan^{-1}\\sqrt3\\)",
+     "ar": "جد الزاوية.",
+     "steps": [
+      {
+       "t": "\\(\\sin\\dfrac\\pi6=\\dfrac12\\ \\Rightarrow\\ \\dfrac\\pi6\\)",
+       "ar": "أي زاوية sin مالتها نص؟"
+      },
+      {
+       "t": "\\(\\cos\\dfrac{5\\pi}6=-\\dfrac{\\sqrt3}2\\ \\Rightarrow\\ \\dfrac{5\\pi}6\\)",
+       "ar": "السالب بالـ arccos يوديك للربع الثاني."
+      },
+      {
+       "t": "\\(\\tan\\dfrac\\pi3=\\sqrt3\\ \\Rightarrow\\ \\dfrac\\pi3\\)",
+       "ar": "من جدول الزوايا."
+      }
+     ],
+     "answer": "\\(\\frac\\pi6,\\ \\frac{5\\pi}6,\\ \\frac\\pi3\\)"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "title": "Limits",
+   "ar": "الغايات",
+   "added": "2026-12-27",
+   "updated": null,
+   "skip": "موضوع Instantaneous Rates ومثال 8، لأن الملزمة كاتبة غير مطلوب وترك.",
+   "words": [
+    [
+     "limit",
+     "الغاية، القيمة اللي تقترب منها الدالة"
+    ],
+    [
+     "average",
+     "معدل، متوسط"
+    ],
+    [
+     "secant",
+     "القاطع، يقطع المنحني بنقطتين"
+    ],
+    [
+     "tangent",
+     "المماس، يلمس المنحني بنقطة"
+    ],
+    [
+     "curve",
+     "منحني"
+    ],
+    [
+     "denominator",
+     "المقام"
+    ],
+    [
+     "conjugate",
+     "المرافق، نفس الحدود بإشارة عكس"
+    ],
+    [
+     "factor",
+     "تحلل لعوامل"
+    ],
+    [
+     "cancel",
+     "تختصر"
+    ],
+    [
+     "substitute",
+     "تعوض"
+    ]
+   ],
+   "hw": [],
+   "branches": [
+    {
+     "h": "Rate of change",
+     "items": [
+      {
+       "n": "Average rate of change",
+       "en": "\\[\\ou{\\frac{\\Delta y}{\\Delta x}}=\\frac{f(\\gv{x_2})-f(\\gv{x_1})}{\\gv{x_2}-\\gv{x_1}}\\] With \\(h=x_2-x_1\\): \\[\\frac{f(x_1+h)-f(x_1)}h\\]",
+       "ar": "معدل التغير: فرق y على فرق x. وh هي طول الفترة وما تصير صفر.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Secant line",
+       "en": "Joins two points P and Q on the curve. Its slope is the average rate of change",
+       "ar": "القاطع: يوصل نقطتين على المنحني، وميله هو معدل التغير.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Tangent line",
+       "en": "Touches the curve at P. Its slope is the slope of the curve at that point",
+       "ar": "المماس: يلمس المنحني بنقطة وحدة، وميله هو ميل المنحني بهاي النقطة.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Slope of the tangent",
+       "en": "\\[\\ou{m}=\\lim_{h\\to0}\\frac{f(\\gv{x_1}+h)-f(\\gv{x_1})}h\\]",
+       "ar": "قرب Q من P لحد ما h تروح للصفر، ويصير القاطع مماس.",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      },
+      {
+       "n": "Steps to find the tangent equation",
+       "en": "1) Write Q as \\((x_1+h,\\ f(x_1+h))\\) 2) Find the secant slope and simplify until h leaves the denominator 3) Let h go to 0 to get m 4) Write \\(y-y_1=m(x-x_1)\\)",
+       "ar": "1) اكتب النقطة Q بدلالة h 2) جد ميل القاطع وبسط لحد ما تروح h من المقام 3) خلي h صفر حتى تطلع m 4) اكتب معادلة المستقيم",
+       "key": 1,
+       "kind": "steps",
+       "ex": 3
+      }
+     ]
+    },
+    {
+     "h": "Limit laws",
+     "items": [
+      {
+       "n": "Sum and difference",
+       "en": "\\(\\lim(f\\pm g)=L\\pm M\\)",
+       "ar": "غاية الجمع هي مجموع الغايات، ونفس الشي بالطرح.",
+       "key": 1,
+       "kind": "law",
+       "ex": 5
+      },
+      {
+       "n": "Constant and product",
+       "en": "\\(\\lim(kf)=kL\\), \\(\\lim(fg)=LM\\)",
+       "ar": "الثابت يطلع بره، وغاية الضرب ضرب الغايات.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "Quotient",
+       "en": "\\(\\lim\\dfrac fg=\\dfrac LM\\), \\(M\\ne0\\)",
+       "ar": "القسمة هم نفس الشي، بس غاية المقام لازم مو صفر.",
+       "key": 1,
+       "kind": "law",
+       "ex": 5
+      },
+      {
+       "n": "Power and root",
+       "en": "\\(\\lim f^n=L^n\\), \\(\\lim\\sqrt[n]f=\\sqrt[n]L\\)",
+       "ar": "الأس والجذر يدخلون على الغاية. وإذا الجذر زوجي لازم L موجبة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 5
+      }
+     ]
+    },
+    {
+     "h": "Finding a limit",
+     "items": [
+      {
+       "n": "Polynomial",
+       "en": "\\(\\lim_{x\\to c}P(x)=P(c)\\)",
+       "ar": "كثيرة الحدود: عوض مباشرة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 5
+      },
+      {
+       "n": "Rational function",
+       "en": "\\(\\lim_{x\\to c}\\dfrac{P(x)}{Q(x)}=\\dfrac{P(c)}{Q(c)}\\), if \\(Q(c)\\ne0\\)",
+       "ar": "الكسر: عوض مباشرة إذا المقام ما يصير صفر.",
+       "key": 1,
+       "kind": "law",
+       "ex": 6
+      },
+      {
+       "n": "Zero over zero",
+       "en": "\\(\\dfrac00\\) means: simplify first, then substitute",
+       "ar": "صفر على صفر مو جواب. معناها أكو حد لازم ينختصر.",
+       "key": 1,
+       "kind": "when",
+       "ex": 7
+      },
+      {
+       "n": "Steps to find a limit",
+       "en": "1) Substitute x directly 2) If the denominator is not zero, that is the answer 3) If you get 0/0 with polynomials, factor and cancel 4) If you get 0/0 with a root, multiply by the conjugate 5) Substitute again",
+       "ar": "1) عوض مباشرة 2) إذا المقام مو صفر، هذا الجواب 3) إذا طلع صفر على صفر وعندك حدود، حلل واختصر 4) إذا عندك جذر، اضرب بالمرافق 5) عوض مرة ثانية",
+       "key": 1,
+       "kind": "steps",
+       "ex": 7
+      },
+      {
+       "n": "Keep writing lim",
+       "en": "Write lim in every line until you substitute",
+       "ar": "ابقى اكتب lim بكل خطوة لحد ما تعوض. هواي طلاب ينسوها.",
+       "key": 1,
+       "kind": "tip"
+      },
+      {
+       "n": "Sandwich theorem",
+       "en": "If \\(g(x)\\le f(x)\\le h(x)\\) and \\(\\lim g=\\lim h=L\\), then \\(\\lim f=L\\)",
+       "ar": "إذا الدالة محصورة بين اثنين، والاثنين يروحون لنفس الرقم، فهي هم تروح لنفس الرقم.",
+       "key": 1,
+       "kind": "law",
+       "ex": 9
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Average rate of change",
+     "ar": "معدل التغير",
+     "t": "\\ou{\\frac{\\Delta y}{\\Delta x}}=\\frac{f(\\gv{x_2})-f(\\gv{x_1})}{\\gv{x_2}-\\gv{x_1}}",
+     "w": "When you have a function and an interval",
+     "wAr": "من يكون عندك دالة وفترة.",
+     "fig": "sec",
+     "ex": 1
+    },
+    {
+     "n": "Slope of the tangent",
+     "ar": "ميل المماس",
+     "t": "\\ou m=\\lim_{h\\to0}\\frac{f(\\gv{x_1}+h)-f(\\gv{x_1})}{h}",
+     "w": "When you have a curve and one point",
+     "wAr": "من يكون عندك منحني ونقطة وحدة.",
+     "fig": "sec",
+     "ex": 3
+    },
+    {
+     "n": "Tangent equation",
+     "ar": "معادلة المماس",
+     "t": "y-\\gv{y_1}=\\gv m(x-\\gv{x_1})",
+     "w": "After you find the slope m",
+     "wAr": "بعد ما تجد الميل m.",
+     "fig": "tan",
+     "ex": 4
+    },
+    {
+     "n": "Limit laws",
+     "ar": "قوانين الغاية",
+     "t": "\\lim_{x\\to c}\\frac{f(x)}{g(x)}=\\frac LM,\\ M\\ne0",
+     "w": "When each limit exists",
+     "wAr": "من تكون غاية كل وحدة موجودة.",
+     "fig": "road",
+     "ex": 5,
+     "also": [
+      "\\lim(f\\pm g)=L\\pm M",
+      "\\lim(f\\cdot g)=L\\cdot M",
+      "\\lim f^n=L^n"
+     ]
+    },
+    {
+     "n": "Sandwich theorem",
+     "ar": "نظرية الساندويچ",
+     "t": "\\begin{gathered}\\lim_{x\\to c}g=\\lim_{x\\to c}h=L\\\\\\Rightarrow\\ \\lim_{x\\to c}f=\\ou L\\end{gathered}",
+     "w": "When the function is between two others",
+     "wAr": "من تكون الدالة محصورة بين اثنين.",
+     "fig": "sand",
+     "ex": 9
+    }
+   ],
+   "problems": [
+    {
+     "use": "معدل التغير",
+     "q": "Find the average rate of change of \\(f(x)=x^3+1\\) over (a) \\([2,3]\\), (b) \\([-1,1]\\).",
+     "ar": "جد معدل التغير بكل فترة.",
+     "steps": [
+      {
+       "t": "(a) \\(f(2)=9\\), \\(f(3)=28\\)",
+       "ar": "عوض طرفي الفترة."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{28-9}{3-2}=19\\)",
+       "ar": "فرق y على فرق x."
+      },
+      {
+       "t": "(b) \\(f(-1)=0\\), \\(f(1)=2\\)",
+       "ar": "سالب 1 تكعيب يبقى سالب 1."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{2-0}{1-(-1)}=1\\)",
+       "ar": "انتبه للسالبين بالمقام."
+      }
+     ],
+     "answer": "(a) \\(19\\) (b) \\(1\\)"
+    },
+    {
+     "use": "معدل تغير مثلثي",
+     "q": "Find the average rate of change of \\(g(t)=2+\\cos t\\) over (a) \\([0,\\pi]\\), (b) \\([-\\pi,\\pi]\\).",
+     "ar": "جد معدل التغير.",
+     "steps": [
+      {
+       "t": "(a) \\(g(0)=3\\), \\(g(\\pi)=1\\)",
+       "ar": "cos 0 يساوي 1، وcos π يساوي سالب 1."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{1-3}{\\pi-0}=-\\frac2\\pi\\)",
+       "ar": "سالب معناه الدالة نازلة."
+      },
+      {
+       "t": "(b) \\(g(-\\pi)=1\\), \\(g(\\pi)=1\\)",
+       "ar": "cos زوجية، فنفس القيمة."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{1-1}{2\\pi}=0\\)",
+       "ar": "ماكو تغير بالمعدل."
+      }
+     ],
+     "answer": "(a) \\(-\\frac2\\pi\\) (b) \\(0\\)"
+    },
+    {
+     "use": "ميل ومماس",
+     "q": "Find the slope of \\(y=x^2\\) at \\(P(2,4)\\) and the equation of the tangent.",
+     "ar": "جد الميل ومعادلة المماس.",
+     "fig": {
+      "title": "Tangent at P",
+      "height": 210,
+      "shapes": [
+       [
+        "line",
+        "M61.5 170H300M120 186V18"
+       ],
+       [
+        "note",
+        310,
+        174,
+        "x"
+       ],
+       [
+        "note",
+        108,
+        26,
+        "y"
+       ],
+       [
+        "curve",
+        "M66 141.2L68.9 144.2L71.9 147.1L74.8 149.8L77.7 152.3L80.6 154.7L83.6 156.9L86.5 158.9L89.4 160.8L92.3 162.4L95.3 164L98.2 165.3L101.1 166.5L104 167.5L107 168.3L109.9 169L112.8 169.5L115.7 169.8L118.7 170L121.6 170L124.5 169.8L127.4 169.5L130.4 168.9L133.3 168.3L136.2 167.4L139.1 166.4L142.1 165.2L145 163.8L147.9 162.3L150.8 160.6L153.8 158.8L156.7 156.7L159.6 154.5L162.5 152.1L165.5 149.6L168.4 146.9L171.3 144L174.2 141L177.2 137.7L180.1 134.4L183 130.8L185.9 127.1L188.9 123.2L191.8 119.1L194.7 114.9L197.6 110.5L200.6 105.9L203.5 101.2L206.4 96.3L209.3 91.2L212.3 85.9L215.2 80.5L218.1 75L221 69.2L224 63.3L226.9 57.2L229.8 50.9L232.7 44.5L235.7 37.9L238.6 31.1L241.5 24.2"
+       ],
+       [
+        "line",
+        "M160.5 178L161.9 175.5L163.4 172.9L164.8 170.4L166.2 167.9L167.6 165.3L169.1 162.8L170.5 160.3L171.9 157.7L173.3 155.2L174.8 152.7L176.2 150.1L177.6 147.6L179 145.1L180.5 142.5L181.9 140L183.3 137.5L184.7 134.9L186.2 132.4L187.6 129.9L189 127.3L190.4 124.8L191.9 122.3L193.3 119.7L194.7 117.2L196.1 114.7L197.6 112.1L199 109.6L200.4 107.1L201.8 104.5L203.3 102L204.7 99.5L206.1 96.9L207.5 94.4L209 91.9L210.4 89.3L211.8 86.8L213.2 84.3L214.7 81.7L216.1 79.2L217.5 76.7L218.9 74.1L220.4 71.6L221.8 69.1L223.2 66.5L224.6 64L226.1 61.5L227.5 58.9L228.9 56.4L230.3 53.9L231.8 51.3L233.2 48.8L234.6 46.3L236 43.7L237.5 41.2L238.9 38.7L240.3 36.1L241.7 33.6L243.2 31.1L244.6 28.5L246 26"
+       ],
+       [
+        "dot",
+        210,
+        90,
+        ""
+       ],
+       [
+        "text",
+        180.8,
+        84,
+        "P(2, 4)"
+       ],
+       [
+        "text",
+        295.5,
+        58,
+        "y = 4x − 4"
+       ],
+       [
+        "line",
+        "M210 167V173"
+       ],
+       [
+        "note",
+        210,
+        187,
+        "2"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(Q(2+h,\\ (2+h)^2)\\)",
+       "ar": "نقطة ثانية قريبة من P."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{(2+h)^2-4}{h}=\\frac{h^2+4h}{h}=h+4\\)",
+       "ar": "ميل القاطع. افتح القوس واختصر h."
+      },
+      {
+       "t": "\\(\\displaystyle m=\\lim_{h\\to0}(h+4)=4\\)",
+       "ar": "h تروح للصفر."
+      },
+      {
+       "t": "\\(y-4=4(x-2)\\ \\Rightarrow\\ y=4x-4\\)",
+       "ar": "معادلة المستقيم."
+      }
+     ],
+     "answer": "\\(m=4\\), \\(y=4x-4\\)"
+    },
+    {
+     "use": "ميل ومماس 2",
+     "q": "Find the slope of \\(y=x^2-2x-3\\) at \\(P(2,-3)\\) and the equation of the tangent.",
+     "ar": "نفس الخطوات. (بخطوة 1 بالملزمة مكتوب P(2, 4)، والصحيح (2, −3) مثل السؤال.)",
+     "steps": [
+      {
+       "t": "\\(f(2+h)=(2+h)^2-2(2+h)-3=h^2+2h-3\\)",
+       "ar": "عوض 2 زائد h وبسط."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{(h^2+2h-3)-(-3)}{h}=h+2\\)",
+       "ar": "ميل القاطع."
+      },
+      {
+       "t": "\\(\\displaystyle m=\\lim_{h\\to0}(h+2)=2\\)",
+       "ar": "h تروح للصفر."
+      },
+      {
+       "t": "\\(y+3=2(x-2)\\ \\Rightarrow\\ y=2x-7\\)",
+       "ar": "ناقص سالب 3 تصير زائد 3."
+      }
+     ],
+     "answer": "\\(m=2\\), \\(y=2x-7\\)"
+    },
+    {
+     "use": "قوانين الغاية",
+     "q": "Find: (a) \\(\\lim_{x\\to c}(x^3+4x^2-3)\\), (b) \\(\\lim_{x\\to c}\\dfrac{x^4+x^2-1}{x^2+5}\\), (c) \\(\\lim_{x\\to-2}\\sqrt{4x^2-3}\\)",
+     "ar": "استعمل قوانين الغاية.",
+     "steps": [
+      {
+       "t": "(a) \\(c^3+4c^2-3\\)",
+       "ar": "كثيرة حدود، عوض كل حد."
+      },
+      {
+       "t": "(b) \\(\\dfrac{c^4+c^2-1}{c^2+5}\\)",
+       "ar": "المقام مستحيل يصير صفر، لأن c² موجب أو صفر."
+      },
+      {
+       "t": "(c) \\(\\sqrt{4(-2)^2-3}=\\sqrt{13}\\)",
+       "ar": "الغاية تدخل جوه الجذر."
+      }
+     ],
+     "answer": "(a) \\(c^3+4c^2-3\\) (b) \\(\\frac{c^4+c^2-1}{c^2+5}\\) (c) \\(\\sqrt{13}\\)"
+    },
+    {
+     "use": "تعويض مباشر",
+     "q": "Find \\(\\lim_{x\\to-1}\\dfrac{x^3+4x^2-3}{x^2+5}\\).",
+     "ar": "عوض مباشرة.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\frac{(-1)^3+4(-1)^2-3}{(-1)^2+5}=\\frac{-1+4-3}{6}\\)",
+       "ar": "المقام 6، فيصير نعوض."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac06=0\\)",
+       "ar": "صفر على رقم يساوي صفر، وهذا جواب عادي."
+      }
+     ],
+     "answer": "\\(0\\)"
+    },
+    {
+     "use": "صفر على صفر، تحليل",
+     "q": "Evaluate \\(\\lim_{x\\to1}\\dfrac{x^2+x-2}{x^2-x}\\).",
+     "ar": "التعويض يطلع صفر على صفر. (بالحل بالملزمة انكتبت الإشارة x² − x − 2، والصحيح زائد مثل السؤال.)",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle x=1:\\ \\frac{1+1-2}{1-1}=\\frac00\\)",
+       "ar": "ما يصير، لازم نبسط."
+      },
+      {
+       "t": "\\(\\displaystyle \\frac{(x-1)(x+2)}{x(x-1)}=\\frac{x+2}{x}\\)",
+       "ar": "حلل البسط والمقام واختصر x − 1."
+      },
+      {
+       "t": "\\(\\displaystyle \\lim_{x\\to1}\\frac{x+2}{x}=\\frac31=3\\)",
+       "ar": "هسه عوض."
+      }
+     ],
+     "answer": "\\(3\\)"
+    },
+    {
+     "use": "صفر على صفر، مرافق",
+     "q": "Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sqrt{x^2+100}-10}{x^2}\\).",
+     "ar": "أكو جذر، فاضرب بالمرافق.",
+     "steps": [
+      {
+       "t": "Multiply by \\(\\dfrac{\\sqrt{x^2+100}+10}{\\sqrt{x^2+100}+10}\\)",
+       "ar": "المرافق نفس الحدود بإشارة عكس."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac{x^2+100-100}{x^2(\\sqrt{x^2+100}+10)}\\)",
+       "ar": "فرق بين مربعين، فالجذر راح."
+      },
+      {
+       "t": "\\(\\displaystyle =\\frac1{\\sqrt{x^2+100}+10}\\)",
+       "ar": "اختصر x²."
+      },
+      {
+       "t": "\\(\\displaystyle \\lim_{x\\to0}\\frac1{\\sqrt{x^2+100}+10}=\\frac1{20}\\)",
+       "ar": "عوض صفر."
+      }
+     ],
+     "answer": "\\(\\frac1{20}=0.05\\)"
+    },
+    {
+     "use": "ساندويچ",
+     "q": "\\(1-\\dfrac{x^2}4\\le u(x)\\le1+\\dfrac{x^2}2\\) for all \\(x\\ne0\\). Find \\(\\lim_{x\\to0}u(x)\\).",
+     "ar": "الدالة u محصورة، فما نحتاج نعرف شكلها.",
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\lim_{x\\to0}\\left(1-\\frac{x^2}4\\right)=1\\)",
+       "ar": "غاية الدالة الصغرى."
+      },
+      {
+       "t": "\\(\\displaystyle \\lim_{x\\to0}\\left(1+\\frac{x^2}2\\right)=1\\)",
+       "ar": "غاية الدالة الكبرى."
+      },
+      {
+       "t": "Both are 1, so \\(\\lim_{x\\to0}u(x)=1\\)",
+       "ar": "حسب نظرية الساندويچ."
+      }
+     ],
+     "answer": "\\(1\\)"
+    }
+   ]
+  }
+ ],
+ "laws": {
+  "note": "كل قوانين المادة سوا، ويا شوكت تستعمل كل واحد."
+ },
+ "gallery": {
+  "note": "كل الرسوم التوضيحية سوا."
+ },
+ "compare": {
+  "note": "الأشياء اللي تتشابه وتلخبط.",
+  "tables": [
+   {
+    "a": "Even function",
+    "b": "Odd function",
+    "rows": [
+     [
+      "Test",
+      "f(−x) = f(x)",
+      "f(−x) = −f(x)",
+      "الفحص",
+      "ترجع نفسها",
+      "ترجع بالسالب"
+     ],
+     [
+      "Symmetric about",
+      "The y-axis",
+      "The origin",
+      "متناظرة حول",
+      "محور y",
+      "نقطة الأصل"
+     ],
+     [
+      "Example",
+      "x², cos x",
+      "x³, sin x",
+      "مثال",
+      "x² وcos",
+      "x³ وsin"
+     ]
+    ]
+   },
+   {
+    "a": "Domain",
+    "b": "Range",
+    "rows": [
+     [
+      "Which values",
+      "x",
+      "y",
+      "أي قيم",
+      "x",
+      "y"
+     ],
+     [
+      "Axis",
+      "Horizontal",
+      "Vertical",
+      "المحور",
+      "الأفقي",
+      "العمودي"
+     ],
+     [
+      "For the inverse",
+      "It becomes the range",
+      "It becomes the domain",
+      "بالمعكوسة",
+      "يصير مدى",
+      "يصير مجال"
+     ]
+    ]
+   },
+   {
+    "a": "Vertical shift",
+    "b": "Horizontal shift",
+    "rows": [
+     [
+      "Form",
+      "f(x) + k",
+      "f(x + h)",
+      "الشكل",
+      "الرقم بره",
+      "الرقم جوه"
+     ],
+     [
+      "Positive number",
+      "Up",
+      "Left",
+      "رقم موجب",
+      "فوگ",
+      "يسار"
+     ],
+     [
+      "Negative number",
+      "Down",
+      "Right",
+      "رقم سالب",
+      "جوه",
+      "يمين"
+     ]
+    ]
+   },
+   {
+    "a": "Exponential",
+    "b": "Logarithm",
+    "rows": [
+     [
+      "Domain",
+      "All real numbers",
+      "(0, ∞)",
+      "المجال",
+      "كل الأعداد",
+      "الموجب بس"
+     ],
+     [
+      "Range",
+      "(0, ∞)",
+      "All real numbers",
+      "المدى",
+      "الموجب بس",
+      "كل الأعداد"
+     ],
+     [
+      "Passes through",
+      "(0, 1)",
+      "(1, 0)",
+      "تمر بـ",
+      "(0, 1)",
+      "(1, 0)"
+     ]
+    ]
+   },
+   {
+    "a": "Inverse sin⁻¹ x",
+    "b": "Reciprocal 1 / sin x",
+    "rows": [
+     [
+      "Meaning",
+      "The angle whose sine is x",
+      "Cosecant, csc x",
+      "المعنى",
+      "الزاوية اللي sin مالتها x",
+      "هي csc"
+     ],
+     [
+      "Result",
+      "An angle",
+      "A number",
+      "الناتج",
+      "زاوية",
+      "رقم"
+     ]
+    ]
+   },
+   {
+    "a": "Secant line",
+    "b": "Tangent line",
+    "rows": [
+     [
+      "Meets the curve near P at",
+      "Two points",
+      "One point",
+      "يلتقي ويا المنحني يم P",
+      "بنقطتين",
+      "بنقطة"
+     ],
+     [
+      "Slope",
+      "Average rate of change",
+      "Limit of the secant slope",
+      "الميل",
+      "معدل التغير",
+      "غاية ميل القاطع"
+     ]
+    ]
+   }
+  ]
+ },
+ "draw": {
+  "note": "",
+  "figures": [
+   {
+    "id": "int",
+    "lecture": "1",
+    "height": 170,
+    "title": "Intervals on the number line",
+    "ar": "دائرة مليانة: الطرف داخل. دائرة فارغة: الطرف مو داخل.",
+    "on": [
+     "Open and closed",
+     "Infinity"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 30H300"
+     ],
+     [
+      "curve",
+      "M100 30H240"
+     ],
+     [
+      "circle",
+      100,
+      30,
+      5
+     ],
+     [
+      "circle",
+      240,
+      30,
+      5
+     ],
+     [
+      "text",
+      345,
+      35,
+      "(a, b)"
+     ],
+     [
+      "line",
+      "M40 70H300"
+     ],
+     [
+      "curve",
+      "M100 70H240"
+     ],
+     [
+      "dot",
+      100,
+      70,
+      ""
+     ],
+     [
+      "dot",
+      240,
+      70,
+      ""
+     ],
+     [
+      "text",
+      345,
+      75,
+      "[a, b]"
+     ],
+     [
+      "line",
+      "M40 110H300"
+     ],
+     [
+      "curve",
+      "M100 110H240"
+     ],
+     [
+      "dot",
+      100,
+      110,
+      ""
+     ],
+     [
+      "circle",
+      240,
+      110,
+      5
+     ],
+     [
+      "text",
+      345,
+      115,
+      "[a, b)"
+     ],
+     [
+      "line",
+      "M40 150H300"
+     ],
+     [
+      "curve",
+      "M100 150H280"
+     ],
+     [
+      "dot",
+      100,
+      150,
+      ""
+     ],
+     [
+      "arrow",
+      "M274 150H288"
+     ],
+     [
+      "text",
+      345,
+      155,
+      "[a, ∞)"
+     ],
+     [
+      "note",
+      100,
+      18,
+      "a"
+     ],
+     [
+      "note",
+      240,
+      18,
+      "b"
+     ]
+    ]
+   },
+   {
+    "id": "setop",
+    "lecture": "1",
+    "height": 160,
+    "title": "Intersection",
+    "ar": "التقاطع هو المنطقة اللي بيها الخطين سوا.",
+    "on": [
+     "Union and intersection"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 120H340M120 116V124M220 116V124M300 116V124"
+     ],
+     [
+      "curve",
+      "M44 40H214"
+     ],
+     [
+      "circle",
+      220,
+      40,
+      5
+     ],
+     [
+      "curve",
+      "M126 74H294"
+     ],
+     [
+      "circle",
+      120,
+      74,
+      5
+     ],
+     [
+      "circle",
+      300,
+      74,
+      5
+     ],
+     [
+      "dash",
+      "M120 80V116M220 46V116"
+     ],
+     [
+      "note",
+      120,
+      142,
+      "−1"
+     ],
+     [
+      "note",
+      220,
+      142,
+      "5"
+     ],
+     [
+      "note",
+      300,
+      142,
+      "9"
+     ],
+     [
+      "sum",
+      130,
+      104,
+      212,
+      104
+     ],
+     [
+      "text",
+      262,
+      109,
+      "(−1, 5)"
+     ]
+    ]
+   },
+   {
+    "id": "slope",
+    "lecture": "1",
+    "height": 200,
+    "title": "Slope",
+    "ar": "صعود على مشي: فرق y على فرق x.",
+    "on": [
+     "Slope",
+     "Point-slope equation"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M60 170H340M80 184V20"
+     ],
+     [
+      "note",
+      350,
+      174,
+      "x"
+     ],
+     [
+      "note",
+      68,
+      28,
+      "y"
+     ],
+     [
+      "line",
+      "M90 160L270 40"
+     ],
+     [
+      "dash",
+      "M135 130H225V70"
+     ],
+     [
+      "dot",
+      135,
+      130,
+      ""
+     ],
+     [
+      "dot",
+      225,
+      70,
+      ""
+     ],
+     [
+      "text",
+      106,
+      110,
+      "(x₁, y₁)"
+     ],
+     [
+      "text",
+      190,
+      60,
+      "(x₂, y₂)"
+     ],
+     [
+      "text",
+      180,
+      148,
+      "Δx"
+     ],
+     [
+      "text",
+      246,
+      104,
+      "Δy"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "dom",
+    "lecture": "1",
+    "height": 190,
+    "title": "Domain and range",
+    "ar": "المجال شوفه على محور x، والمدى على محور y. هاي y = √x.",
+    "on": [
+     "Domain",
+     "Range"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M35 140H343M90 165.2V26.6"
+     ],
+     [
+      "note",
+      353,
+      144,
+      "x"
+     ],
+     [
+      "note",
+      78,
+      34.6,
+      "y"
+     ],
+     [
+      "curve",
+      "M90 140L93.9 128.8L97.9 124.1L101.8 120.5L105.8 117.5L109.7 114.9L113.7 112.5L117.6 110.3L121.5 108.2L125.5 106.3L129.4 104.4L133.4 102.7L137.3 101.1L141.2 99.5L145.2 97.9L149.1 96.5L153.1 95L157 93.6L161 92.3L164.9 91L168.8 89.7L172.8 88.5L176.7 87.3L180.7 86.1L184.6 84.9L188.5 83.8L192.5 82.7L196.4 81.6L200.4 80.5L204.3 79.5L208.3 78.4L212.2 77.4L216.1 76.4L220.1 75.4L224 74.4L228 73.5L231.9 72.5L235.8 71.6L239.8 70.7L243.7 69.8L247.7 68.9L251.6 68L255.6 67.1L259.5 66.3L263.4 65.4L267.4 64.6L271.3 63.7L275.3 62.9L279.2 62.1L283.1 61.3L287.1 60.5L291 59.7L295 58.9L298.9 58.1L302.9 57.4L306.8 56.6L310.7 55.9L314.7 55.1L318.6 54.4L322.6 53.6L326.5 52.9"
+     ],
+     [
+      "dot",
+      90,
+      140,
+      ""
+     ],
+     [
+      "sum",
+      94,
+      166,
+      290,
+      166
+     ],
+     [
+      "text",
+      200,
+      184,
+      "domain [0, ∞)"
+     ],
+     [
+      "sum",
+      66,
+      138,
+      66,
+      50
+     ],
+     [
+      "note",
+      34,
+      90,
+      "range"
+     ]
+    ]
+   },
+   {
+    "id": "abs",
+    "lecture": "1",
+    "height": 170,
+    "title": "Absolute value",
+    "ar": "رسم القيمة المطلقة حرف V.",
+    "on": [
+     "Absolute value",
+     "Piecewise function"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M77.6 130H322.4M200 144.4V18.4"
+     ],
+     [
+      "note",
+      332.4,
+      134,
+      "x"
+     ],
+     [
+      "note",
+      188,
+      26.4,
+      "y"
+     ],
+     [
+      "curve",
+      "M99.2 29.2L200 130L300.8 29.2"
+     ],
+     [
+      "text",
+      92,
+      68.8,
+      "−x"
+     ],
+     [
+      "text",
+      304.4,
+      68.8,
+      "x"
+     ],
+     [
+      "line",
+      "M128 127V133"
+     ],
+     [
+      "note",
+      128,
+      147,
+      "−2"
+     ],
+     [
+      "line",
+      "M272 127V133"
+     ],
+     [
+      "note",
+      272,
+      147,
+      "2"
+     ]
+    ]
+   },
+   {
+    "id": "incd",
+    "lecture": "1",
+    "height": 170,
+    "title": "Up and down",
+    "ar": "امشي من اليسار لليمين.",
+    "on": [
+     "Increasing and decreasing"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 140H360"
+     ],
+     [
+      "curve",
+      "M50 120C90 30 120 30 150 60S200 120 230 100S270 50 300 50H350"
+     ],
+     [
+      "dash",
+      "M118 44V140M214 106V140M294 50V140"
+     ],
+     [
+      "note",
+      80,
+      158,
+      "increasing"
+     ],
+     [
+      "note",
+      166,
+      158,
+      "decreasing"
+     ],
+     [
+      "note",
+      254,
+      158,
+      "increasing"
+     ],
+     [
+      "note",
+      328,
+      158,
+      "constant"
+     ]
+    ]
+   },
+   {
+    "id": "sym",
+    "lecture": "1",
+    "height": 180,
+    "title": "Even and odd",
+    "ar": "الزوجية مرآة حول محور y. الفردية تتدور حول نقطة الأصل.",
+    "on": [
+     "Even function",
+     "Odd function"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M28 130H172M100 156V31.2"
+     ],
+     [
+      "note",
+      182,
+      134,
+      "x"
+     ],
+     [
+      "note",
+      88,
+      39.2,
+      "y"
+     ],
+     [
+      "curve",
+      "M43 36.1L44.9 42.3L46.8 48.2L48.7 54L50.6 59.5L52.5 64.8L54.4 69.9L56.3 74.8L58.2 79.5L60.1 84L62 88.3L63.9 92.4L65.8 96.2L67.7 99.9L69.6 103.3L71.5 106.5L73.4 109.6L75.3 112.4L77.2 115L79.1 117.4L81 119.6L82.9 121.6L84.8 123.3L86.7 124.9L88.6 126.2L90.5 127.4L92.4 128.3L94.3 129.1L96.2 129.6L98.1 129.9L100 130L101.9 129.9L103.8 129.6L105.7 129.1L107.6 128.3L109.5 127.4L111.4 126.2L113.3 124.9L115.2 123.3L117.1 121.6L119 119.6L120.9 117.4L122.8 115L124.7 112.4L126.6 109.6L128.5 106.5L130.4 103.3L132.3 99.9L134.2 96.2L136.1 92.4L138 88.3L139.9 84L141.8 79.5L143.7 74.8L145.6 69.9L147.5 64.8L149.4 59.5L151.3 54L153.2 48.2L155.1 42.3L157 36.1"
+     ],
+     [
+      "dot",
+      55,
+      71.5,
+      ""
+     ],
+     [
+      "dot",
+      145,
+      71.5,
+      ""
+     ],
+     [
+      "dash",
+      "M55 71.5L145 71.5"
+     ],
+     [
+      "line",
+      "M232 90H368M300 162V21.6"
+     ],
+     [
+      "note",
+      378,
+      94,
+      "x"
+     ],
+     [
+      "note",
+      288,
+      29.6,
+      "y"
+     ],
+     [
+      "curve",
+      "M247.3 157L249.1 150.5L250.8 144.5L252.6 138.9L254.3 133.6L256.1 128.8L257.8 124.3L259.6 120.2L261.4 116.4L263.1 113L264.9 109.9L266.6 107L268.4 104.5L270.1 102.2L271.9 100.2L273.7 98.4L275.4 96.8L277.2 95.5L278.9 94.3L280.7 93.3L282.4 92.5L284.2 91.8L285.9 91.3L287.7 90.9L289.5 90.5L291.2 90.3L293 90.2L294.7 90.1L296.5 90L298.2 90L300 90L301.8 90L303.5 90L305.3 89.9L307 89.8L308.8 89.7L310.5 89.5L312.3 89.1L314.1 88.7L315.8 88.2L317.6 87.5L319.3 86.7L321.1 85.7L322.8 84.5L324.6 83.2L326.4 81.6L328.1 79.8L329.9 77.8L331.6 75.5L333.4 73L335.1 70.1L336.9 67L338.6 63.6L340.4 59.8L342.2 55.7L343.9 51.2L345.7 46.4L347.4 41.1L349.2 35.5L350.9 29.5L352.7 23"
+     ],
+     [
+      "dot",
+      347.6,
+      40.6,
+      ""
+     ],
+     [
+      "dot",
+      252.4,
+      139.4,
+      ""
+     ],
+     [
+      "dash",
+      "M252.4 139.4L347.6 40.6"
+     ],
+     [
+      "text",
+      40,
+      174,
+      "x²"
+     ],
+     [
+      "note",
+      100,
+      174,
+      "even"
+     ],
+     [
+      "text",
+      250,
+      174,
+      "x³"
+     ],
+     [
+      "note",
+      320,
+      176,
+      "odd"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "kinds",
+    "lecture": "1",
+    "height": 210,
+    "title": "Kinds of functions",
+    "ar": "كل الدوال اللي تاخذها من هاي العائلتين.",
+    "on": [
+     "Algebraic functions",
+     "Transcendental functions"
+    ],
+    "shapes": [
+     [
+      "box",
+      200,
+      28,
+      130,
+      34,
+      "Functions"
+     ],
+     [
+      "box",
+      105,
+      92,
+      140,
+      34,
+      "Algebraic"
+     ],
+     [
+      "box",
+      295,
+      92,
+      150,
+      34,
+      "Transcendental"
+     ],
+     [
+      "line",
+      "M200 45V60H105V75M200 60H295V75M105 109V122M295 109V122"
+     ],
+     [
+      "note",
+      105,
+      138,
+      "linear, polynomial"
+     ],
+     [
+      "note",
+      105,
+      158,
+      "power, rational"
+     ],
+     [
+      "note",
+      295,
+      138,
+      "trigonometric"
+     ],
+     [
+      "note",
+      295,
+      158,
+      "exponential"
+     ],
+     [
+      "note",
+      295,
+      178,
+      "logarithmic"
+     ]
+    ]
+   },
+   {
+    "id": "comp",
+    "lecture": "1",
+    "height": 110,
+    "title": "Composite",
+    "ar": "x تدخل بـ g أول، وناتجها يدخل بـ f.",
+    "on": [
+     "Composite function",
+     "Domain of a composite"
+    ],
+    "shapes": [
+     [
+      "text",
+      24,
+      55,
+      "x"
+     ],
+     [
+      "arrow",
+      "M36 50H72"
+     ],
+     [
+      "box",
+      105,
+      50,
+      60,
+      40,
+      "g"
+     ],
+     [
+      "arrow",
+      "M136 50H200"
+     ],
+     [
+      "text",
+      168,
+      40,
+      "g(x)"
+     ],
+     [
+      "box",
+      232,
+      50,
+      60,
+      40,
+      "f"
+     ],
+     [
+      "arrow",
+      "M263 50H308"
+     ],
+     [
+      "text",
+      346,
+      55,
+      "f(g(x))"
+     ],
+     [
+      "note",
+      105,
+      92,
+      "first"
+     ],
+     [
+      "note",
+      232,
+      92,
+      "second"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "shift",
+    "lecture": "1",
+    "height": 200,
+    "title": "Shifts",
+    "ar": "الرقم بره القوس: فوگ وجوه. الرقم جوه القوس: يمين ويسار عكس الإشارة.",
+    "on": [
+     "Vertical shift",
+     "Horizontal shift"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M22.2 150H167.8M95 164.4V30"
+     ],
+     [
+      "note",
+      177.8,
+      154,
+      "x"
+     ],
+     [
+      "note",
+      83,
+      38,
+      "y"
+     ],
+     [
+      "curve",
+      "M47.4 80.6L49 85.2L50.6 89.6L52.2 93.8L53.7 97.9L55.3 101.8L56.9 105.6L58.5 109.2L60.1 112.7L61.7 116L63.3 119.2L64.9 122.2L66.4 125L68 127.7L69.6 130.3L71.2 132.7L72.8 134.9L74.4 137L76 138.9L77.5 140.7L79.1 142.3L80.7 143.8L82.3 145.1L83.9 146.2L85.5 147.2L87.1 148.1L88.7 148.8L90.2 149.3L91.8 149.7L93.4 149.9L95 150L96.6 149.9L98.2 149.7L99.8 149.3L101.3 148.8L102.9 148.1L104.5 147.2L106.1 146.2L107.7 145.1L109.3 143.8L110.9 142.3L112.5 140.7L114 138.9L115.6 137L117.2 134.9L118.8 132.7L120.4 130.3L122 127.7L123.6 125L125.1 122.2L126.7 119.2L128.3 116L129.9 112.7L131.5 109.2L133.1 105.6L134.7 101.8L136.3 97.9L137.8 93.8L139.4 89.6L141 85.2L142.6 80.6"
+     ],
+     [
+      "dash",
+      "M50.2 40.6L51.7 44.6L53.2 48.5L54.7 52.2L56.2 55.9L57.7 59.3L59.2 62.7L60.7 65.9L62.1 69L63.6 71.9L65.1 74.7L66.6 77.4L68.1 79.9L69.6 82.3L71.1 84.5L72.6 86.6L74.1 88.6L75.6 90.5L77.1 92.2L78.6 93.7L80.1 95.2L81.6 96.5L83.1 97.6L84.5 98.7L86 99.5L87.5 100.3L89 100.9L90.5 101.4L92 101.7L93.5 101.9L95 102L96.5 101.9L98 101.7L99.5 101.4L101 100.9L102.5 100.3L104 99.5L105.5 98.7L106.9 97.6L108.4 96.5L109.9 95.2L111.4 93.7L112.9 92.2L114.4 90.5L115.9 88.6L117.4 86.6L118.9 84.5L120.4 82.3L121.9 79.9L123.4 77.4L124.9 74.7L126.4 71.9L127.9 69L129.3 65.9L130.8 62.7L132.3 59.3L133.8 55.9L135.3 52.2L136.8 48.5L138.3 44.6L139.8 40.6"
+     ],
+     [
+      "sum",
+      95,
+      146,
+      95,
+      106
+     ],
+     [
+      "note",
+      95,
+      184,
+      "x² + 2 : up 2"
+     ],
+     [
+      "line",
+      "M194 150H371.6M290 164.4V30"
+     ],
+     [
+      "note",
+      381.6,
+      154,
+      "x"
+     ],
+     [
+      "note",
+      278,
+      38,
+      "y"
+     ],
+     [
+      "curve",
+      "M244.4 63.4L245.9 69L247.4 74.5L249 79.8L250.5 84.9L252 89.8L253.5 94.6L255 99.1L256.6 103.4L258.1 107.5L259.6 111.5L261.1 115.2L262.6 118.8L264.2 122.2L265.7 125.4L267.2 128.3L268.7 131.1L270.2 133.7L271.8 136.1L273.3 138.4L274.8 140.4L276.3 142.2L277.8 143.8L279.4 145.3L280.9 146.5L282.4 147.6L283.9 148.5L285.4 149.1L287 149.6L288.5 149.9L290 150L291.5 149.9L293 149.6L294.6 149.1L296.1 148.5L297.6 147.6L299.1 146.5L300.6 145.3L302.2 143.8L303.7 142.2L305.2 140.4L306.7 138.4L308.2 136.1L309.8 133.7L311.3 131.1L312.8 128.3L314.3 125.4L315.8 122.2L317.4 118.8L318.9 115.2L320.4 111.5L321.9 107.5L323.4 103.4L325 99.1L326.5 94.6L328 89.8L329.5 84.9L331 79.8L332.6 74.5L334.1 69L335.6 63.4"
+     ],
+     [
+      "dash",
+      "M196.4 63.4L197.9 69L199.4 74.5L201 79.8L202.5 84.9L204 89.8L205.5 94.6L207 99.1L208.6 103.4L210.1 107.5L211.6 111.5L213.1 115.2L214.6 118.8L216.2 122.2L217.7 125.4L219.2 128.3L220.7 131.1L222.2 133.7L223.8 136.1L225.3 138.4L226.8 140.4L228.3 142.2L229.8 143.8L231.4 145.3L232.9 146.5L234.4 147.6L235.9 148.5L237.4 149.1L239 149.6L240.5 149.9L242 150L243.5 149.9L245 149.6L246.6 149.1L248.1 148.5L249.6 147.6L251.1 146.5L252.6 145.3L254.2 143.8L255.7 142.2L257.2 140.4L258.7 138.4L260.2 136.1L261.8 133.7L263.3 131.1L264.8 128.3L266.3 125.4L267.8 122.2L269.4 118.8L270.9 115.2L272.4 111.5L273.9 107.5L275.4 103.4L277 99.1L278.5 94.6L280 89.8L281.5 84.9L283 79.8L284.6 74.5L286.1 69L287.6 63.4"
+     ],
+     [
+      "sum",
+      286,
+      158,
+      246,
+      158
+     ],
+     [
+      "note",
+      290,
+      190,
+      "(x + 2)² : left 2"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "rad",
+    "lecture": "2",
+    "height": 200,
+    "title": "Degree and radian",
+    "ar": "نص الدائرة 180 درجة وهي π.",
+    "on": [
+     "Degrees and radians",
+     "To radian",
+     "To degree",
+     "Sign of the angle"
+    ],
+    "shapes": [
+     [
+      "circle",
+      200,
+      105,
+      70
+     ],
+     [
+      "line",
+      "M110 105H290M200 15V195"
+     ],
+     [
+      "dot",
+      270,
+      105,
+      ""
+     ],
+     [
+      "dot",
+      200,
+      35,
+      ""
+     ],
+     [
+      "dot",
+      130,
+      105,
+      ""
+     ],
+     [
+      "dot",
+      200,
+      175,
+      ""
+     ],
+     [
+      "text",
+      312,
+      110,
+      "0, 2π"
+     ],
+     [
+      "text",
+      232,
+      28,
+      "90°, π/2"
+     ],
+     [
+      "text",
+      82,
+      110,
+      "180°, π"
+     ],
+     [
+      "text",
+      240,
+      192,
+      "270°, 3π/2"
+     ],
+     [
+      "curve",
+      "M238 105A38 38 0 0 0 227 78"
+     ],
+     [
+      "arrow",
+      "M228 80L222 74"
+     ],
+     [
+      "note",
+      258,
+      82,
+      "+"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "arcl",
+    "lecture": "2",
+    "height": 150,
+    "title": "Arc length",
+    "ar": "القوس يساوي نصف القطر ضرب الزاوية.",
+    "on": [
+     "Arc length"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M110 120H270M110 120L212 34"
+     ],
+     [
+      "curve",
+      "M243 120A133 133 0 0 0 212 34"
+     ],
+     [
+      "angle",
+      110,
+      120,
+      36,
+      0,
+      40,
+      "θ"
+     ],
+     [
+      "text",
+      180,
+      138,
+      "r"
+     ],
+     [
+      "text",
+      262,
+      72,
+      "s = r θ"
+     ]
+    ]
+   },
+   {
+    "id": "tri",
+    "lecture": "2",
+    "height": 180,
+    "title": "Opposite, adjacent, hypotenuse",
+    "ar": "المقابل گدام الزاوية، والمجاور يمها، والوتر أطول واحد.",
+    "on": [
+     "Sine, cosine, tangent",
+     "The reciprocals"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M100 140H290V40ZM278 140V128H290"
+     ],
+     [
+      "angle",
+      100,
+      140,
+      46,
+      0,
+      28,
+      "θ"
+     ],
+     [
+      "note",
+      195,
+      160,
+      "adjacent"
+     ],
+     [
+      "note",
+      330,
+      94,
+      "opposite"
+     ],
+     [
+      "note",
+      168,
+      80,
+      "hypotenuse"
+     ]
+    ]
+   },
+   {
+    "id": "quad",
+    "lecture": "2",
+    "height": 210,
+    "title": "Signs in the four quadrants",
+    "ar": "المكتوب بكل ربع هو الموجب بيه.",
+    "on": [
+     "Signs in the quadrants",
+     "Angle in each quadrant"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M40 105H360M200 14V196"
+     ],
+     [
+      "text",
+      290,
+      52,
+      "all +"
+     ],
+     [
+      "note",
+      290,
+      76,
+      "θ"
+     ],
+     [
+      "text",
+      110,
+      52,
+      "sin +"
+     ],
+     [
+      "note",
+      110,
+      76,
+      "180° − θ"
+     ],
+     [
+      "text",
+      110,
+      146,
+      "tan +"
+     ],
+     [
+      "note",
+      110,
+      170,
+      "180° + θ"
+     ],
+     [
+      "text",
+      290,
+      146,
+      "cos +"
+     ],
+     [
+      "note",
+      290,
+      170,
+      "360° − θ"
+     ],
+     [
+      "circle",
+      216,
+      30,
+      10
+     ],
+     [
+      "note",
+      216,
+      34,
+      "1"
+     ],
+     [
+      "circle",
+      184,
+      30,
+      10
+     ],
+     [
+      "note",
+      184,
+      34,
+      "2"
+     ],
+     [
+      "circle",
+      184,
+      182,
+      10
+     ],
+     [
+      "note",
+      184,
+      186,
+      "3"
+     ],
+     [
+      "circle",
+      216,
+      182,
+      10
+     ],
+     [
+      "note",
+      216,
+      186,
+      "4"
+     ]
+    ]
+   },
+   {
+    "id": "waves",
+    "lecture": "2",
+    "height": 210,
+    "title": "Sine and cosine",
+    "ar": "نفس الموجة، بس cos تبدي من 1 وsin تبدي من صفر.",
+    "on": [
+     "Period",
+     "Even and odd trig functions"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M31.6 60H358M120 103.2V13.2"
+     ],
+     [
+      "note",
+      368,
+      64,
+      "x"
+     ],
+     [
+      "note",
+      108,
+      21.2,
+      "y"
+     ],
+     [
+      "curve",
+      "M38.4 84.3L43.6 88.1L48.8 91.2L54 93.6L59.3 95.2L64.5 95.9L69.7 95.9L74.9 94.9L80.1 93.2L85.3 90.7L90.5 87.4L95.7 83.6L101 79.1L106.2 74.2L111.4 69L116.6 63.6L121.8 58.1L127 52.6L132.2 47.3L137.5 42.3L142.7 37.7L147.9 33.7L153.1 30.2L158.3 27.5L163.5 25.5L168.7 24.3L173.9 24L179.2 24.5L184.4 25.9L189.6 28L194.8 30.9L200 34.5L205.2 38.6L210.4 43.3L215.7 48.4L220.9 53.7L226.1 59.2L231.3 64.7L236.5 70.1L241.7 75.3L246.9 80.1L252.1 84.4L257.4 88.2L262.6 91.3L267.8 93.6L273 95.2L278.2 95.9L283.4 95.8L288.6 94.9L293.9 93.1L299.1 90.6L304.3 87.4L309.5 83.5L314.7 79L319.9 74.1L325.1 68.9L330.3 63.5L335.6 58L340.8 52.5L346 47.2L351.2 42.2"
+     ],
+     [
+      "line",
+      "M226.8 57V63"
+     ],
+     [
+      "note",
+      226.8,
+      77,
+      "π"
+     ],
+     [
+      "line",
+      "M333.6 57V63"
+     ],
+     [
+      "note",
+      333.6,
+      77,
+      "2π"
+     ],
+     [
+      "text",
+      46,
+      30,
+      "sin x"
+     ],
+     [
+      "line",
+      "M31.6 160H358M120 203.2V102.4"
+     ],
+     [
+      "note",
+      368,
+      164,
+      "x"
+     ],
+     [
+      "note",
+      108,
+      110.4,
+      "y"
+     ],
+     [
+      "curve",
+      "M38.4 186.5L43.6 182.5L48.8 178L54 173L59.3 167.7L64.5 162.2L69.7 156.7L74.9 151.3L80.1 146.1L85.3 141.2L90.5 136.7L95.7 132.8L101 129.5L106.2 126.9L111.4 125.1L116.6 124.2L121.8 124.1L127 124.8L132.2 126.3L137.5 128.6L142.7 131.7L147.9 135.4L153.1 139.7L158.3 144.5L163.5 149.7L168.7 155.1L173.9 160.6L179.2 166.1L184.4 171.4L189.6 176.5L194.8 181.2L200 185.4L205.2 189L210.4 191.9L215.7 194.1L220.9 195.5L226.1 196L231.3 195.7L236.5 194.5L241.7 192.6L246.9 189.9L252.1 186.5L257.4 182.4L262.6 177.9L267.8 172.9L273 167.6L278.2 162.1L283.4 156.6L288.6 151.2L293.9 145.9L299.1 141.1L304.3 136.6L309.5 132.7L314.7 129.4L319.9 126.9L325.1 125.1L330.3 124.2L335.6 124.1L340.8 124.8L346 126.4L351.2 128.7"
+     ],
+     [
+      "line",
+      "M226.8 157V163"
+     ],
+     [
+      "note",
+      226.8,
+      177,
+      "π"
+     ],
+     [
+      "line",
+      "M333.6 157V163"
+     ],
+     [
+      "note",
+      333.6,
+      177,
+      "2π"
+     ],
+     [
+      "text",
+      46,
+      130,
+      "cos x"
+     ]
+    ]
+   },
+   {
+    "id": "unit",
+    "lecture": "2",
+    "height": 200,
+    "title": "Unit circle",
+    "ar": "نصف القطر 1، فالضلعين هم cos وsin، ومنها تطلع متطابقة فيثاغورس.",
+    "on": [
+     "Pythagorean identity",
+     "From it",
+     "Half angle",
+     "Double angle"
+    ],
+    "shapes": [
+     [
+      "circle",
+      190,
+      105,
+      78
+     ],
+     [
+      "line",
+      "M96 105H290M190 14V194"
+     ],
+     [
+      "line",
+      "M190 105L245 50V105"
+     ],
+     [
+      "dot",
+      245,
+      50,
+      ""
+     ],
+     [
+      "angle",
+      190,
+      105,
+      26,
+      0,
+      45,
+      "θ"
+     ],
+     [
+      "text",
+      218,
+      122,
+      "cos θ"
+     ],
+     [
+      "text",
+      298,
+      86,
+      "sin θ"
+     ],
+     [
+      "text",
+      210,
+      68,
+      "1"
+     ],
+     [
+      "text",
+      330,
+      46,
+      "(cos θ, sin θ)"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "split",
+    "lecture": "2",
+    "height": 150,
+    "title": "Split the angle",
+    "ar": "قسم الزاوية لزاويتين من الجدول.",
+    "on": [
+     "Sum of angles"
+    ],
+    "shapes": [
+     [
+      "box",
+      200,
+      34,
+      130,
+      38,
+      "7π/12"
+     ],
+     [
+      "line",
+      "M200 53V72H120V88M200 72H280V88"
+     ],
+     [
+      "box",
+      120,
+      108,
+      90,
+      38,
+      "π/4"
+     ],
+     [
+      "box",
+      280,
+      108,
+      90,
+      38,
+      "π/3"
+     ],
+     [
+      "text",
+      200,
+      113,
+      "+"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "proof",
+    "lecture": "2",
+    "height": 140,
+    "title": "How to prove an identity",
+    "ar": "امشي بالخطوات بهذا الترتيب.",
+    "on": [
+     "Steps to prove an identity"
+    ],
+    "shapes": [
+     [
+      "box",
+      70,
+      50,
+      100,
+      40,
+      "sin, cos"
+     ],
+     [
+      "arrow",
+      "M121 50H143"
+     ],
+     [
+      "box",
+      200,
+      50,
+      110,
+      40,
+      "join fractions"
+     ],
+     [
+      "arrow",
+      "M256 50H276"
+     ],
+     [
+      "box",
+      330,
+      50,
+      100,
+      40,
+      "sin² + cos²"
+     ],
+     [
+      "note",
+      70,
+      92,
+      "change all"
+     ],
+     [
+      "note",
+      200,
+      92,
+      "or conjugate"
+     ],
+     [
+      "note",
+      330,
+      92,
+      "= 1"
+     ]
+    ]
+   },
+   {
+    "id": "expo",
+    "lecture": "3",
+    "height": 200,
+    "title": "Exponential graphs",
+    "ar": "الاثنين يمرن بالنقطة (0, 1)، وما يوصلن للصفر.",
+    "on": [
+     "Exponential function",
+     "Growth or decay",
+     "Natural base",
+     "Exponent laws"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M48.8 165H351.2M200 177V17"
+     ],
+     [
+      "note",
+      361.2,
+      169,
+      "x"
+     ],
+     [
+      "note",
+      188,
+      25,
+      "y"
+     ],
+     [
+      "curve",
+      "M57.2 163.1L61.5 163L65.8 162.8L70.1 162.7L74.4 162.5L78.7 162.3L83 162.1L87.3 161.9L91.6 161.7L95.9 161.4L100.3 161.1L104.6 160.9L108.9 160.6L113.2 160.2L117.5 159.9L121.8 159.5L126.1 159.1L130.4 158.7L134.7 158.2L139 157.7L143.3 157.2L147.6 156.6L151.9 156L156.2 155.3L160.5 154.6L164.8 153.8L169.1 153L173.4 152.1L177.7 151.1L182 150.1L186.4 149L190.7 147.9L195 146.6L199.3 145.2L203.6 143.8L207.9 142.2L212.2 140.5L216.5 138.7L220.8 136.8L225.1 134.7L229.4 132.5L233.7 130.1L238 127.5L242.3 124.8L246.6 121.8L250.9 118.7L255.2 115.2L259.5 111.6L263.8 107.6L268.1 103.4L272.5 98.9L276.8 94L281.1 88.8L285.4 83.2L289.7 77.2L294 70.7L298.3 63.7L302.6 56.3L306.9 48.3L311.2 39.7L315.5 30.5"
+     ],
+     [
+      "dash",
+      "M84.5 30.5L88.8 39.7L93.1 48.3L97.4 56.3L101.7 63.7L106 70.7L110.3 77.2L114.6 83.2L118.9 88.8L123.2 94L127.6 98.9L131.9 103.4L136.2 107.6L140.5 111.6L144.8 115.2L149.1 118.7L153.4 121.8L157.7 124.8L162 127.5L166.3 130.1L170.6 132.5L174.9 134.7L179.2 136.8L183.5 138.7L187.8 140.5L192.1 142.2L196.4 143.8L200.7 145.2L205 146.6L209.3 147.9L213.7 149L218 150.1L222.3 151.1L226.6 152.1L230.9 153L235.2 153.8L239.5 154.6L243.8 155.3L248.1 156L252.4 156.6L256.7 157.2L261 157.7L265.3 158.2L269.6 158.7L273.9 159.1L278.2 159.5L282.5 159.9L286.8 160.2L291.1 160.6L295.4 160.9L299.8 161.1L304.1 161.4L308.4 161.7L312.7 161.9L317 162.1L321.3 162.3L325.6 162.5L329.9 162.7L334.2 162.8L338.5 163L342.8 163.1"
+     ],
+     [
+      "dot",
+      200,
+      145,
+      ""
+     ],
+     [
+      "note",
+      252.5,
+      142,
+      "(0, 1)"
+     ],
+     [
+      "text",
+      342.8,
+      49,
+      "2ˣ"
+     ],
+     [
+      "text",
+      57.2,
+      49,
+      "2⁻ˣ"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "hlt",
+    "lecture": "3",
+    "height": 180,
+    "title": "Horizontal line test",
+    "ar": "اليسار ينقطع مرتين، فمو واحد لواحد. اليمين مرة وحدة.",
+    "on": [
+     "Horizontal line test",
+     "One-to-one"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M28 120H172M100 138.2V21.2"
+     ],
+     [
+      "note",
+      182,
+      124,
+      "x"
+     ],
+     [
+      "note",
+      88,
+      29.2,
+      "y"
+     ],
+     [
+      "curve",
+      "M43 26.1L44.9 32.3L46.8 38.2L48.7 44L50.6 49.5L52.5 54.8L54.4 59.9L56.3 64.8L58.2 69.5L60.1 74L62 78.3L63.9 82.4L65.8 86.2L67.7 89.9L69.6 93.3L71.5 96.5L73.4 99.6L75.3 102.4L77.2 105L79.1 107.4L81 109.6L82.9 111.6L84.8 113.3L86.7 114.9L88.6 116.2L90.5 117.4L92.4 118.3L94.3 119.1L96.2 119.6L98.1 119.9L100 120L101.9 119.9L103.8 119.6L105.7 119.1L107.6 118.3L109.5 117.4L111.4 116.2L113.3 114.9L115.2 113.3L117.1 111.6L119 109.6L120.9 107.4L122.8 105L124.7 102.4L126.6 99.6L128.5 96.5L130.4 93.3L132.3 89.9L134.2 86.2L136.1 82.4L138 78.3L139.9 74L141.8 69.5L143.7 64.8L145.6 59.9L147.5 54.8L149.4 49.5L151.3 44L153.2 38.2L155.1 32.3L157 26.1"
+     ],
+     [
+      "dash",
+      "M31 68L169 68"
+     ],
+     [
+      "dot",
+      57.6,
+      68,
+      ""
+     ],
+     [
+      "dot",
+      142.4,
+      68,
+      ""
+     ],
+     [
+      "note",
+      100,
+      166,
+      "not one-to-one"
+     ],
+     [
+      "line",
+      "M232 84H368M300 141.6V19.2"
+     ],
+     [
+      "note",
+      378,
+      88,
+      "x"
+     ],
+     [
+      "note",
+      288,
+      27.2,
+      "y"
+     ],
+     [
+      "curve",
+      "M250.7 138.9L252.4 133.5L254 128.5L255.7 123.8L257.4 119.4L259.1 115.4L260.7 111.7L262.4 108.3L264.1 105.2L265.7 102.4L267.4 99.8L269.1 97.5L270.8 95.4L272.4 93.6L274.1 92L275.8 90.5L277.4 89.3L279.1 88.2L280.8 87.2L282.5 86.5L284.1 85.8L285.8 85.3L287.5 84.9L289.1 84.6L290.8 84.4L292.5 84.2L294.2 84.1L295.8 84L297.5 84L299.2 84L300.9 84L302.5 84L304.2 84L305.9 83.9L307.5 83.8L309.2 83.6L310.9 83.4L312.6 83.1L314.2 82.7L315.9 82.2L317.6 81.5L319.2 80.7L320.9 79.8L322.6 78.7L324.3 77.5L325.9 76L327.6 74.4L329.3 72.5L330.9 70.4L332.6 68.1L334.3 65.5L336 62.7L337.6 59.6L339.3 56.2L341 52.5L342.6 48.5L344.3 44.1L346 39.5L347.7 34.4L349.3 29L351 23.2"
+     ],
+     [
+      "dash",
+      "M235.4 57L364.6 57"
+     ],
+     [
+      "dot",
+      338.9,
+      57,
+      ""
+     ],
+     [
+      "note",
+      300,
+      166,
+      "one-to-one"
+     ]
+    ]
+   },
+   {
+    "id": "inv",
+    "lecture": "3",
+    "height": 130,
+    "title": "Inverse",
+    "ar": "f توديك، والمعكوسة ترجعك.",
+    "on": [
+     "Inverse function",
+     "Domain and range switch"
+    ],
+    "shapes": [
+     [
+      "circle",
+      100,
+      65,
+      38
+     ],
+     [
+      "circle",
+      300,
+      65,
+      38
+     ],
+     [
+      "text",
+      100,
+      70,
+      "x"
+     ],
+     [
+      "text",
+      300,
+      70,
+      "y"
+     ],
+     [
+      "arrow",
+      "M134 46C170 26 230 26 264 46"
+     ],
+     [
+      "sum",
+      262,
+      86,
+      140,
+      86
+     ],
+     [
+      "text",
+      200,
+      22,
+      "f"
+     ],
+     [
+      "text",
+      200,
+      108,
+      "f⁻¹"
+     ]
+    ]
+   },
+   {
+    "id": "refl",
+    "lecture": "3",
+    "height": 210,
+    "title": "Reflection in y = x",
+    "ar": "f(x) = √(2x − 3) ومعكوستها. الخط المنقط هو المرآة.",
+    "on": [
+     "Graph of the inverse",
+     "Steps to find the inverse"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M69.6 180H294M90 197V10"
+     ],
+     [
+      "note",
+      304,
+      184,
+      "x"
+     ],
+     [
+      "note",
+      78,
+      18,
+      "y"
+     ],
+     [
+      "curve",
+      "M141 180L143.4 167.1L145.9 161.8L148.3 157.7L150.7 154.3L153.2 151.2L155.6 148.5L158.1 145.9L160.5 143.6L162.9 141.4L165.4 139.3L167.8 137.3L170.2 135.4L172.7 133.6L175.1 131.8L177.6 130.1L180 128.5L182.4 126.9L184.9 125.4L187.3 123.9L189.7 122.4L192.2 121L194.6 119.6L197 118.3L199.5 116.9L201.9 115.6L204.4 114.4L206.8 113.1L209.2 111.9L211.7 110.7L214.1 109.5L216.5 108.3L219 107.2L221.4 106.1L223.8 104.9L226.3 103.8L228.7 102.8L231.2 101.7L233.6 100.7L236 99.6L238.5 98.6L240.9 97.6L243.3 96.6L245.8 95.6L248.2 94.6L250.7 93.7L253.1 92.7L255.5 91.8L258 90.8L260.4 89.9L262.8 89L265.3 88.1L267.7 87.2L270.1 86.3L272.6 85.4L275 84.5L277.5 83.7L279.9 82.8L282.3 82L284.8 81.1L287.2 80.3"
+     ],
+     [
+      "curve",
+      "M90 129L91.4 129L92.8 128.9L94.3 128.7L95.7 128.5L97.1 128.3L98.5 127.9L99.9 127.6L101.3 127.1L102.8 126.6L104.2 126L105.6 125.4L107 124.8L108.4 124L109.8 123.2L111.3 122.4L112.7 121.4L114.1 120.5L115.5 119.4L116.9 118.3L118.3 117.2L119.8 116L121.2 114.7L122.6 113.4L124 112L125.4 110.6L126.8 109L128.3 107.5L129.7 105.9L131.1 104.2L132.5 102.4L133.9 100.6L135.3 98.8L136.8 96.9L138.2 94.9L139.6 92.8L141 90.8L142.4 88.6L143.8 86.4L145.3 84.1L146.7 81.8L148.1 79.4L149.5 76.9L150.9 74.4L152.3 71.9L153.8 69.2L155.2 66.5L156.6 63.8L158 61L159.4 58.1L160.8 55.2L162.3 52.2L163.7 49.2L165.1 46.1L166.5 42.9L167.9 39.7L169.3 36.4L170.8 33.1L172.2 29.7L173.6 26.3L175 22.8"
+     ],
+     [
+      "dash",
+      "M90 180L253.2 16.8"
+     ],
+     [
+      "text",
+      307.6,
+      95,
+      "f"
+     ],
+     [
+      "text",
+      144.4,
+      23.6,
+      "f⁻¹"
+     ],
+     [
+      "note",
+      277,
+      20.2,
+      "y = x"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "logg",
+    "lecture": "3",
+    "height": 210,
+    "title": "Logarithm and exponential",
+    "ar": "اللوغاريتم انعكاس الأسية. يمر بالنقطة (1, 0) وما يلمس محور y.",
+    "on": [
+     "Logarithm",
+     "Domain of the logarithm",
+     "Natural logarithm",
+     "Inverse equations",
+     "Change of base"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M62 120H338M170 198V16"
+     ],
+     [
+      "note",
+      348,
+      124,
+      "x"
+     ],
+     [
+      "note",
+      158,
+      24,
+      "y"
+     ],
+     [
+      "curve",
+      "M68 117.5L70.7 117.4L73.3 117.2L76 117L78.6 116.9L81.3 116.7L83.9 116.4L86.6 116.2L89.2 116L91.9 115.7L94.5 115.5L97.2 115.2L99.8 114.9L102.5 114.5L105.1 114.2L107.8 113.8L110.4 113.4L113.1 113L115.7 112.6L118.4 112.1L121 111.6L123.7 111.1L126.3 110.5L129 109.9L131.6 109.3L134.3 108.6L136.9 107.9L139.6 107.1L142.2 106.3L144.9 105.5L147.5 104.5L150.1 103.6L152.8 102.5L155.5 101.4L158.1 100.3L160.8 99L163.4 97.7L166 96.3L168.7 94.8L171.4 93.2L174 91.5L176.7 89.7L179.3 87.8L182 85.7L184.6 83.6L187.3 81.3L189.9 78.8L192.5 76.2L195.2 73.5L197.9 70.5L200.5 67.4L203.2 64.1L205.8 60.5L208.5 56.8L211.1 52.8L213.8 48.6L216.4 44L219.1 39.2L221.7 34.1L224.4 28.7L227 23"
+     ],
+     [
+      "curve",
+      "M174.2 193.7L176.8 175.5L179.5 163.3L182.1 154.1L184.7 146.7L187.4 140.5L190 135.2L192.6 130.6L195.2 126.5L197.9 122.8L200.5 119.4L203.1 116.3L205.8 113.4L208.4 110.8L211 108.3L213.7 105.9L216.3 103.7L218.9 101.7L221.5 99.7L224.2 97.8L226.8 96.1L229.4 94.4L232.1 92.7L234.7 91.2L237.3 89.7L240 88.2L242.6 86.9L245.2 85.5L247.8 84.2L250.5 83L253.1 81.8L255.7 80.6L258.4 79.5L261 78.4L263.6 77.3L266.3 76.3L268.9 75.3L271.5 74.3L274.1 73.3L276.8 72.4L279.4 71.5L282 70.6L284.7 69.7L287.3 68.9L289.9 68L292.6 67.2L295.2 66.4L297.8 65.6L300.4 64.9L303.1 64.1L305.7 63.4L308.3 62.7L311 62L313.6 61.3L316.2 60.6L318.9 59.9L321.5 59.3L324.1 58.6L326.7 58L329.4 57.4L332 56.7"
+     ],
+     [
+      "dash",
+      "M92 187.6L281 23.8"
+     ],
+     [
+      "dot",
+      170,
+      94,
+      ""
+     ],
+     [
+      "dot",
+      200,
+      120,
+      ""
+     ],
+     [
+      "text",
+      248,
+      29,
+      "2ˣ"
+     ],
+     [
+      "text",
+      332,
+      91.4,
+      "log₂ x"
+     ],
+     [
+      "note",
+      218,
+      139.5,
+      "(1, 0)"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "lnr",
+    "lecture": "3",
+    "height": 170,
+    "title": "Three rules",
+    "ar": "الضرب جمع، القسمة طرح، والأس ينزل.",
+    "on": [
+     "Product, quotient, power",
+     "Reciprocal rule"
+    ],
+    "shapes": [
+     [
+      "box",
+      95,
+      30,
+      120,
+      36,
+      "ln (b x)"
+     ],
+     [
+      "arrow",
+      "M160 30H216"
+     ],
+     [
+      "box",
+      290,
+      30,
+      140,
+      36,
+      "ln b + ln x"
+     ],
+     [
+      "box",
+      95,
+      80,
+      120,
+      36,
+      "ln (b / x)"
+     ],
+     [
+      "arrow",
+      "M160 80H216"
+     ],
+     [
+      "box",
+      290,
+      80,
+      140,
+      36,
+      "ln b − ln x"
+     ],
+     [
+      "box",
+      95,
+      130,
+      120,
+      36,
+      "ln (x ʳ)"
+     ],
+     [
+      "arrow",
+      "M160 130H216"
+     ],
+     [
+      "box",
+      290,
+      130,
+      140,
+      36,
+      "r ln x"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "arcs",
+    "lecture": "3",
+    "height": 190,
+    "title": "Restricted sine and cosine",
+    "ar": "ناخذ بس الجزء البرتقالي حتى تصير إلها معكوسة.",
+    "on": [
+     "Why we restrict",
+     "Arcsine",
+     "Arccosine"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M28 50H328M130 88.4V8.4"
+     ],
+     [
+      "note",
+      338,
+      54,
+      "x"
+     ],
+     [
+      "note",
+      118,
+      16.4,
+      "y"
+     ],
+     [
+      "line",
+      "M31 45L35.9 50.1L40.7 55.3L45.6 60.3L50.4 65L55.3 69.4L60.1 73.2L65 76.5L69.8 79L74.7 80.8L79.5 81.8L84.4 82L89.2 81.3L94.1 79.8L98.9 77.5L103.8 74.6L108.6 70.9L113.5 66.8L118.3 62.2L123.2 57.2L128 52.1L132.9 47L137.7 41.9L142.6 37L147.4 32.5L152.3 28.4L157.1 24.9L162 22L166.8 19.9L171.6 18.5L176.5 18L181.4 18.3L186.2 19.5L191 21.4L195.9 24.1L200.8 27.4L205.6 31.4L210.5 35.8L215.3 40.6L220.2 45.6L225 50.8L229.9 55.9L234.7 60.9L239.6 65.6L244.4 69.9L249.3 73.7L254.1 76.8L259 79.3L263.8 81L268.7 81.9L273.5 81.9L278.4 81.1L283.2 79.5L288 77.2L292.9 74.1L297.8 70.4L302.6 66.2L307.5 61.5L312.3 56.6L317.2 51.4L322 46.3"
+     ],
+     [
+      "curve",
+      "M82.9 82L84.4 82L86 81.8L87.6 81.6L89.2 81.3L90.7 80.9L92.3 80.4L93.9 79.9L95.4 79.2L97 78.5L98.6 77.7L100.2 76.8L101.7 75.9L103.3 74.9L104.9 73.8L106.4 72.6L108 71.4L109.6 70.1L111.2 68.8L112.7 67.4L114.3 66L115.9 64.5L117.4 63L119 61.5L120.6 59.9L122.1 58.3L123.7 56.7L125.3 55L126.9 53.3L128.4 51.7L130 50L131.6 48.3L133.1 46.7L134.7 45L136.3 43.3L137.9 41.7L139.4 40.1L141 38.5L142.6 37L144.1 35.5L145.7 34L147.3 32.6L148.8 31.2L150.4 29.9L152 28.6L153.6 27.4L155.1 26.2L156.7 25.1L158.3 24.1L159.8 23.2L161.4 22.3L163 21.5L164.6 20.8L166.1 20.1L167.7 19.6L169.3 19.1L170.8 18.7L172.4 18.4L174 18.2L175.6 18L177.1 18"
+     ],
+     [
+      "dot",
+      82.9,
+      82,
+      ""
+     ],
+     [
+      "dot",
+      177.1,
+      18,
+      ""
+     ],
+     [
+      "note",
+      82.9,
+      38.8,
+      "−π/2"
+     ],
+     [
+      "note",
+      183.1,
+      66,
+      "π/2"
+     ],
+     [
+      "text",
+      370,
+      30,
+      "sin"
+     ],
+     [
+      "line",
+      "M28 146H328M130 184.4V91.6"
+     ],
+     [
+      "note",
+      338,
+      150,
+      "x"
+     ],
+     [
+      "note",
+      118,
+      99.6,
+      "y"
+     ],
+     [
+      "line",
+      "M31 177.6L35.9 178L40.7 177.6L45.6 176.3L50.4 174.3L55.3 171.5L60.1 168L65 164L69.8 159.5L74.7 154.7L79.5 149.6L84.4 144.4L89.2 139.3L94.1 134.4L98.9 129.7L103.8 125.5L108.6 121.8L113.5 118.7L118.3 116.4L123.2 114.8L128 114.1L132.9 114.1L137.7 115L142.6 116.8L147.4 119.2L152.3 122.4L157.1 126.2L162 130.5L166.8 135.2L171.6 140.2L176.5 145.3L181.4 150.5L186.2 155.5L191 160.3L195.9 164.7L200.8 168.7L205.6 172L210.5 174.7L215.3 176.6L220.2 177.7L225 178L229.9 177.4L234.7 176.1L239.6 173.9L244.4 171L249.3 167.5L254.1 163.4L259 158.9L263.8 154L268.7 148.9L273.5 143.7L278.4 138.6L283.2 133.7L288 129.1L292.9 125L297.8 121.4L302.6 118.4L307.5 116.1L312.3 114.7L317.2 114L322 114.2"
+     ],
+     [
+      "curve",
+      "M130 114L131.6 114L133.1 114.2L134.7 114.4L136.3 114.7L137.9 115.1L139.4 115.6L141 116.1L142.6 116.8L144.1 117.5L145.7 118.3L147.3 119.2L148.8 120.1L150.4 121.1L152 122.2L153.6 123.4L155.1 124.6L156.7 125.9L158.3 127.2L159.8 128.6L161.4 130L163 131.5L164.6 133L166.1 134.5L167.7 136.1L169.3 137.7L170.8 139.3L172.4 141L174 142.7L175.6 144.3L177.1 146L178.7 147.7L180.3 149.3L181.8 151L183.4 152.7L185 154.3L186.5 155.9L188.1 157.5L189.7 159L191.3 160.5L192.8 162L194.4 163.4L196 164.8L197.5 166.1L199.1 167.4L200.7 168.6L202.3 169.8L203.8 170.9L205.4 171.9L207 172.8L208.5 173.7L210.1 174.5L211.7 175.2L213.3 175.9L214.8 176.4L216.4 176.9L218 177.3L219.5 177.6L221.1 177.8L222.7 178L224.2 178"
+     ],
+     [
+      "dot",
+      130,
+      114,
+      ""
+     ],
+     [
+      "dot",
+      224.2,
+      178,
+      ""
+     ],
+     [
+      "note",
+      224.2,
+      134.8,
+      "π"
+     ],
+     [
+      "text",
+      370,
+      126,
+      "cos"
+     ]
+    ]
+   },
+   {
+    "id": "arct",
+    "lecture": "3",
+    "height": 190,
+    "title": "Restricted tangent",
+    "ar": "بين الخطين المنقطين. ما يوصلهن أبداً.",
+    "on": [
+     "Arctangent"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M70 95H330M200 175V11.8"
+     ],
+     [
+      "note",
+      340,
+      99,
+      "x"
+     ],
+     [
+      "note",
+      188,
+      19.8,
+      "y"
+     ],
+     [
+      "curve",
+      "M131.5 173.6L133.8 158.6L136.1 148.2L138.4 140.6L140.6 134.7L142.9 130L145.2 126.1L147.5 122.9L149.8 120.2L152.1 117.8L154.3 115.7L156.6 113.9L158.9 112.2L161.2 110.7L163.5 109.3L165.8 108.1L168 106.9L170.3 105.8L172.6 104.8L174.9 103.8L177.2 102.9L179.5 102L181.7 101.1L184 100.3L186.3 99.5L188.6 98.7L190.9 98L193.2 97.2L195.4 96.5L197.7 95.7L200 95L202.3 94.3L204.6 93.5L206.9 92.8L209.1 92L211.4 91.3L213.7 90.5L216 89.7L218.3 88.9L220.6 88L222.8 87.1L225.1 86.2L227.4 85.2L229.7 84.2L232 83.1L234.3 81.9L236.5 80.7L238.8 79.3L241.1 77.8L243.4 76.1L245.7 74.3L248 72.2L250.2 69.8L252.5 67.1L254.8 63.9L257.1 60L259.4 55.3L261.7 49.4L263.9 41.8L266.2 31.4L268.5 16.4"
+     ],
+     [
+      "dash",
+      "M278.5 175L278.5 15"
+     ],
+     [
+      "dash",
+      "M121.5 175L121.5 15"
+     ],
+     [
+      "note",
+      300,
+      114.2,
+      "π/2"
+     ],
+     [
+      "note",
+      97.5,
+      114.2,
+      "−π/2"
+     ],
+     [
+      "text",
+      162.5,
+      37.4,
+      "tan x"
+     ]
+    ]
+   },
+   {
+    "id": "sec",
+    "lecture": "4",
+    "height": 210,
+    "title": "Secant and tangent",
+    "ar": "كل ما تقرب Q من P، القاطع يصير مماس.",
+    "on": [
+     "Average rate of change",
+     "Secant line",
+     "Slope of the tangent"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M56 175H344M80 184.6V16.6"
+     ],
+     [
+      "note",
+      354,
+      179,
+      "x"
+     ],
+     [
+      "note",
+      68,
+      24.6,
+      "y"
+     ],
+     [
+      "curve",
+      "M80 160.6L83.7 160.6L87.4 160.5L91.1 160.3L94.8 160L98.5 159.7L102.2 159.3L105.9 158.8L109.6 158.3L113.3 157.6L117 156.9L120.7 156.2L124.4 155.3L128.1 154.4L131.8 153.4L135.5 152.4L139.2 151.3L142.9 150L146.6 148.8L150.3 147.4L154 146L157.7 144.5L161.4 142.9L165.1 141.3L168.8 139.6L172.5 137.8L176.2 135.9L179.9 134L183.6 132L187.3 129.9L191 127.7L194.7 125.5L198.4 123.2L202.1 120.8L205.8 118.4L209.5 115.9L213.2 113.3L216.9 110.6L220.6 107.9L224.3 105.1L228 102.2L231.7 99.2L235.4 96.2L239.1 93.1L242.8 89.9L246.5 86.7L250.2 83.4L253.9 80L257.6 76.5L261.3 72.9L265 69.3L268.7 65.6L272.4 61.9L276.1 58.1L279.8 54.1L283.5 50.2L287.2 46.1L290.9 42L294.6 37.8L298.3 33.5L302 29.2"
+     ],
+     [
+      "line",
+      "M110 179.8L296 31"
+     ],
+     [
+      "dash",
+      "M140 151L260 151"
+     ],
+     [
+      "dash",
+      "M260 151L260 74.2"
+     ],
+     [
+      "dash",
+      "M140 151L140 175"
+     ],
+     [
+      "dash",
+      "M260 151L260 175"
+     ],
+     [
+      "dot",
+      140,
+      151,
+      ""
+     ],
+     [
+      "dot",
+      260,
+      74.2,
+      ""
+     ],
+     [
+      "text",
+      125,
+      134.2,
+      "P"
+     ],
+     [
+      "text",
+      245,
+      57.4,
+      "Q"
+     ],
+     [
+      "text",
+      200,
+      166.6,
+      "h"
+     ],
+     [
+      "text",
+      290,
+      112.6,
+      "Δy"
+     ],
+     [
+      "note",
+      140,
+      193,
+      "x₁"
+     ],
+     [
+      "note",
+      260,
+      193,
+      "x₁ + h"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "tan",
+    "lecture": "4",
+    "height": 190,
+    "title": "Tangent line",
+    "ar": "يلمس المنحني بنقطة وحدة، وعنده نفس ميله هناك.",
+    "on": [
+     "Tangent line",
+     "Steps to find the tangent equation"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M56 155H332M80 164.6V15.8"
+     ],
+     [
+      "note",
+      342,
+      159,
+      "x"
+     ],
+     [
+      "note",
+      68,
+      23.8,
+      "y"
+     ],
+     [
+      "curve",
+      "M80 140.6L83.5 140.6L87 140.5L90.5 140.3L94 140.1L97.5 139.8L101 139.4L104.5 139L108 138.5L111.5 138L115 137.3L118.5 136.6L122 135.9L125.5 135.1L129 134.2L132.5 133.3L136 132.2L139.5 131.2L143 130L146.5 128.8L150 127.5L153.5 126.2L157 124.8L160.5 123.3L164 121.8L167.5 120.2L171 118.5L174.5 116.8L178 115L181.5 113.1L185 111.2L188.5 109.2L192 107.1L195.5 105L199 102.8L202.5 100.6L206 98.3L209.5 95.9L213 93.4L216.5 90.9L220 88.3L223.5 85.7L227 83L230.5 80.2L234 77.4L237.5 74.4L241 71.5L244.5 68.4L248 65.3L251.5 62.2L255 58.9L258.5 55.6L262 52.3L265.5 48.8L269 45.3L272.5 41.8L276 38.2L279.5 34.5L283 30.7L286.5 26.9L290 23"
+     ],
+     [
+      "line",
+      "M116 156L314 29.2"
+     ],
+     [
+      "dot",
+      200,
+      102.2,
+      ""
+     ],
+     [
+      "text",
+      161,
+      87.8,
+      "P(x₁, y₁)"
+     ],
+     [
+      "text",
+      353,
+      56.6,
+      "slope m"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "road",
+    "lecture": "4",
+    "height": 250,
+    "title": "Which way?",
+    "ar": "ابدي بالتعويض، وبعدها شوف شنو طلع.",
+    "on": [
+     "Steps to find a limit",
+     "Zero over zero",
+     "Polynomial",
+     "Rational function"
+    ],
+    "shapes": [
+     [
+      "box",
+      200,
+      26,
+      170,
+      36,
+      "substitute x = c"
+     ],
+     [
+      "line",
+      "M200 44V60H85V76M200 60H290V76"
+     ],
+     [
+      "box",
+      85,
+      96,
+      120,
+      38,
+      "a number"
+     ],
+     [
+      "box",
+      290,
+      96,
+      120,
+      38,
+      "0 / 0"
+     ],
+     [
+      "note",
+      85,
+      136,
+      "this is the answer"
+     ],
+     [
+      "line",
+      "M290 115V136H220V150M290 136H345V150"
+     ],
+     [
+      "box",
+      220,
+      170,
+      110,
+      38,
+      "factor"
+     ],
+     [
+      "box",
+      345,
+      170,
+      100,
+      38,
+      "conjugate"
+     ],
+     [
+      "note",
+      220,
+      208,
+      "polynomials"
+     ],
+     [
+      "note",
+      345,
+      208,
+      "a root"
+     ],
+     [
+      "note",
+      282,
+      236,
+      "then substitute again"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "sand",
+    "lecture": "4",
+    "height": 200,
+    "title": "Sandwich",
+    "ar": "الثلاثة يلتقون بنفس النقطة، فغايتهن وحدة.",
+    "on": [
+     "Sandwich theorem"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M39 170H361M200 179V14"
+     ],
+     [
+      "note",
+      371,
+      174,
+      "x"
+     ],
+     [
+      "note",
+      188,
+      22,
+      "y"
+     ],
+     [
+      "curve",
+      "M88 33.2L91.7 38.2L95.5 43.1L99.2 47.8L102.9 52.3L106.7 56.7L110.4 60.8L114.1 64.9L117.9 68.7L121.6 72.4L125.3 75.9L129.1 79.2L132.8 82.4L136.5 85.3L140.3 88.2L144 90.8L147.7 93.3L151.5 95.6L155.2 97.7L158.9 99.7L162.7 101.5L166.4 103.1L170.1 104.5L173.9 105.8L177.6 106.9L181.3 107.9L185.1 108.6L188.8 109.2L192.5 109.7L196.3 109.9L200 110L203.7 109.9L207.5 109.7L211.2 109.2L214.9 108.6L218.7 107.9L222.4 106.9L226.1 105.8L229.9 104.5L233.6 103.1L237.3 101.5L241.1 99.7L244.8 97.7L248.5 95.6L252.3 93.3L256 90.8L259.7 88.2L263.5 85.3L267.2 82.4L270.9 79.2L274.7 75.9L278.4 72.4L282.1 68.7L285.9 64.9L289.6 60.8L293.3 56.7L297.1 52.3L300.8 47.8L304.5 43.1L308.3 38.2L312 33.2"
+     ],
+     [
+      "curve",
+      "M67 164.2L71.4 160.6L75.9 157.2L80.3 153.9L84.7 150.7L89.2 147.6L93.6 144.7L98 141.8L102.5 139.1L106.9 136.5L111.3 134.1L115.8 131.7L120.2 129.5L124.6 127.4L129.1 125.4L133.5 123.5L137.9 121.8L142.4 120.2L146.8 118.7L151.2 117.3L155.7 116L160.1 114.9L164.5 113.9L169 112.9L173.4 112.2L177.8 111.5L182.3 111L186.7 110.5L191.1 110.2L195.6 110.1L200 110L204.4 110.1L208.9 110.2L213.3 110.5L217.7 111L222.2 111.5L226.6 112.2L231 112.9L235.5 113.9L239.9 114.9L244.3 116L248.8 117.3L253.2 118.7L257.6 120.2L262.1 121.8L266.5 123.5L270.9 125.4L275.4 127.4L279.8 129.5L284.2 131.7L288.7 134.1L293.1 136.5L297.5 139.1L302 141.8L306.4 144.7L310.8 147.6L315.3 150.7L319.7 153.9L324.1 157.2L328.6 160.6L333 164.2"
+     ],
+     [
+      "dash",
+      "M67 88.3L71.4 92.6L75.9 97.1L80.3 101.5L84.7 105.6L89.2 109.3L93.6 112.5L98 115.1L102.5 117.1L106.9 118.4L111.3 119.1L115.8 119.3L120.2 119L124.6 118.3L129.1 117.4L133.5 116.2L137.9 115L142.4 113.8L146.8 112.7L151.2 111.7L155.7 110.9L160.1 110.3L164.5 109.9L169 109.7L173.4 109.6L177.8 109.6L182.3 109.7L186.7 109.8L191.1 109.9L195.6 110L200 110L204.4 110L208.9 109.9L213.3 109.8L217.7 109.7L222.2 109.6L226.6 109.6L231 109.7L235.5 109.9L239.9 110.3L244.3 110.9L248.8 111.7L253.2 112.7L257.6 113.8L262.1 115L266.5 116.2L270.9 117.4L275.4 118.3L279.8 119L284.2 119.3L288.7 119.1L293.1 118.4L297.5 117.1L302 115.1L306.4 112.5L310.8 109.3L315.3 105.6L319.7 101.5L324.1 97.1L328.6 92.6L333 88.3"
+     ],
+     [
+      "dot",
+      200,
+      110,
+      ""
+     ],
+     [
+      "text",
+      333,
+      44,
+      "h"
+     ],
+     [
+      "text",
+      348.4,
+      86,
+      "f"
+     ],
+     [
+      "text",
+      348.4,
+      155,
+      "g"
+     ],
+     [
+      "text",
+      184.6,
+      92,
+      "L"
+     ]
+    ],
+    "dup": 1
+   }
+  ]
+ },
+ "words": {
+  "note": "الكلمة اللي تحتها خط منقط بالمخطط، دوس عليها ويطلع معناها. وهنا كلهن سوا."
+ },
+ "abbr": {
+  "note": "الرموز، وجدول قيم الزوايا.",
+  "find": "ابحث: 60 أو sec",
+  "groups": [
+   {
+    "h": "Values of the angles: sin, cos, tan",
+    "rows": [
+     [
+      "0°",
+      "0 rad: 0, 1, 0"
+     ],
+     [
+      "30°",
+      "π/6: 1/2, √3/2, √3/3"
+     ],
+     [
+      "45°",
+      "π/4: √2/2, √2/2, 1"
+     ],
+     [
+      "60°",
+      "π/3: √3/2, 1/2, √3"
+     ],
+     [
+      "90°",
+      "π/2: 1, 0, undefined"
+     ],
+     [
+      "120°",
+      "2π/3: √3/2, −1/2, −√3"
+     ],
+     [
+      "135°",
+      "3π/4: √2/2, −√2/2, −1"
+     ],
+     [
+      "150°",
+      "5π/6: 1/2, −√3/2, −√3/3"
+     ],
+     [
+      "180°",
+      "π: 0, −1, 0"
+     ],
+     [
+      "270°",
+      "3π/2: −1, 0, undefined"
+     ],
+     [
+      "360°",
+      "2π: 0, 1, 0"
+     ]
+    ]
+   },
+   {
+    "h": "Symbols",
+    "rows": [
+     [
+      "ℝ",
+      "All real numbers"
+     ],
+     [
+      "∈",
+      "Belongs to"
+     ],
+     [
+      "∪",
+      "Union"
+     ],
+     [
+      "∩",
+      "Intersection"
+     ],
+     [
+      "Δ",
+      "Difference, change"
+     ],
+     [
+      "∞",
+      "Infinity"
+     ],
+     [
+      "f ∘ g",
+      "f composed with g"
+     ],
+     [
+      "f⁻¹",
+      "Inverse of f"
+     ],
+     [
+      "lim",
+      "Limit"
+     ],
+     [
+      "D(f)",
+      "Domain of f"
+     ],
+     [
+      "e",
+      "2.718281828"
+     ],
+     [
+      "∴",
+      "Therefore"
+     ]
+    ]
+   },
+   {
+    "h": "Functions",
+    "rows": [
+     [
+      "sin",
+      "Sine"
+     ],
+     [
+      "cos",
+      "Cosine"
+     ],
+     [
+      "tan",
+      "Tangent"
+     ],
+     [
+      "csc",
+      "Cosecant, 1/sin"
+     ],
+     [
+      "sec",
+      "Secant, 1/cos"
+     ],
+     [
+      "cot",
+      "Cotangent, 1/tan"
+     ],
+     [
+      "log",
+      "Logarithm, base 10"
+     ],
+     [
+      "ln",
+      "Natural logarithm, base e"
+     ],
+     [
+      "arcsin",
+      "Inverse sine, sin⁻¹"
+     ]
+    ]
+   }
+  ]
+ },
+ "questions": {
+  "note": "أمثلة قصيرة من الملازم. جاوب بنفسك أول، وبعدها دوس على السؤال حتى تقارن.",
+  "groups": [
+   {
+    "h": "Functions",
+    "items": [
+     {
+      "q": "Domain and range of \\(y=\\sqrt x\\)?",
+      "a": "Both are \\([0,\\infty)\\)",
+      "ar": "الجذر ما ياخذ سالب وما يطلع سالب."
+     },
+     {
+      "q": "Is \\(f(x)=x^2\\) even or odd?",
+      "a": "Even",
+      "ar": "التربيع ياكل السالب."
+     },
+     {
+      "q": "Domain of \\(f(x)=\\dfrac{2x^2-3}{7x+4}\\)?",
+      "a": "All x except \\(-\\frac47\\)",
+      "ar": "خلي المقام صفر وشيل القيمة."
+     },
+     {
+      "q": "Where does \\(f(x-5)\\) move the graph of f?",
+      "a": "5 units right",
+      "ar": "اللي جوه القوس عكس الإشارة."
+     },
+     {
+      "q": "\\(f(x)=x^2\\) and \\(g(x)=\\sqrt x\\). Find \\((f\\circ g)(x)\\) and its domain.",
+      "a": "\\(x\\), with domain \\([0,\\infty)\\)",
+      "ar": "صحيح طلعت x، بس g ما تاخذ سالب."
+     }
+    ]
+   },
+   {
+    "h": "Trigonometry",
+    "items": [
+     {
+      "q": "\\(\\sin\\) of \\(150^\\circ\\)?",
+      "a": "\\(\\frac12\\)",
+      "ar": "الربع الثاني: 180 ناقص 30، وsin موجبة."
+     },
+     {
+      "q": "\\(\\tan\\) of \\(135^\\circ\\)?",
+      "a": "\\(-1\\)",
+      "ar": "مثل 45 بس سالبة بالربع الثاني."
+     },
+     {
+      "q": "Change \\(240^\\circ\\) to radian.",
+      "a": "\\(\\frac{4\\pi}3\\)",
+      "ar": "اضرب بـ π على 180."
+     },
+     {
+      "q": "Simplify \\((\\sin\\theta+\\cos\\theta)^2+(\\sin\\theta-\\cos\\theta)^2\\).",
+      "a": "\\(2\\)",
+      "ar": "الحد الوسطاني يروح ويا بعض."
+     }
+    ]
+   },
+   {
+    "h": "Exponentials and logarithms",
+    "items": [
+     {
+      "q": "\\(\\log_66\\)?",
+      "a": "\\(1\\)",
+      "ar": "لوغاريتم الأساس نفسه واحد."
+     },
+     {
+      "q": "\\(7^{\\log_79}\\)?",
+      "a": "\\(9\\)",
+      "ar": "الأس واللوغاريتم يلغون بعض."
+     },
+     {
+      "q": "\\(\\ln\\sqrt e\\)?",
+      "a": "\\(\\frac12\\)",
+      "ar": "الجذر أس نص."
+     },
+     {
+      "q": "\\(\\ln(-2)\\)?",
+      "a": "Not defined",
+      "ar": "ماكو لوغاريتم لرقم سالب."
+     },
+     {
+      "q": "\\(\\arctan\\dfrac{\\sqrt3}3\\)?",
+      "a": "\\(\\frac\\pi6\\)",
+      "ar": "tan 30 درجة."
+     }
+    ]
+   },
+   {
+    "h": "Limits",
+    "items": [
+     {
+      "q": "\\(\\lim_{x\\to2}(x^3+1)\\)?",
+      "a": "\\(9\\)",
+      "ar": "كثيرة حدود، عوض مباشرة."
+     },
+     {
+      "q": "You substitute and get \\(\\dfrac06\\). Is the limit finished?",
+      "a": "Yes, it is \\(0\\)",
+      "ar": "المشكلة بس من يكون المقام صفر."
+     },
+     {
+      "q": "You substitute and get \\(\\dfrac00\\), and there is a root. What do you do?",
+      "a": "Multiply by the conjugate",
+      "ar": "وبعدها اختصر وعوض."
+     }
+    ]
+   }
+  ]
+ }
+}
