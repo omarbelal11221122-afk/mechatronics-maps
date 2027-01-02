@@ -11,7 +11,7 @@
  ],
  "title": "مخططات الستاتك",
  "neat": true,
- "note": "من ملازم د. عدنان، المحاضرات 1 إلى 4. **الأصفر** هو القوانين، والرسم يم كل موضوع. حل المثال بنفسك أول، وبعدها طلع الخطوات وحدة وحدة. الاختيار من تقديري، مو من الدكتور.",
+ "note": "من ملازم د. عدنان، المحاضرات 1 إلى 5. **الأصفر** هو القوانين، والرسم يم كل موضوع. حل المثال بنفسك أول، وبعدها طلع الخطوات وحدة وحدة. الاختيار من تقديري، مو من الدكتور.",
  "parts": [
   {
    "id": "a",
@@ -19,7 +19,8 @@
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "5"
    ]
   }
  ],
@@ -3884,6 +3885,1111 @@
      }
     }
    ]
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "title": "3-D Cartesian vectors",
+   "ar": "المتجهات بثلاث أبعاد",
+   "added": "2027-01-02",
+   "updated": null,
+   "skip": "أهداف المحاضرة والصور الحقيقية (الطيارة والسيارة والبرج). وصفحة 22 بيها رسمتين بدون سؤال مكتوب، فما حطيتهن.",
+   "words": [
+    [
+     "unit vector",
+     "متجه وحدة، مقداره 1"
+    ],
+    [
+     "dimensionless",
+     "بدون وحدة قياس"
+    ],
+    [
+     "direction cosines",
+     "جيوب تمام الاتجاه: cos لكل زاوية"
+    ],
+    [
+     "position vector",
+     "متجه الموقع، من نقطة لنقطة"
+    ],
+    [
+     "tail",
+     "بداية السهم"
+    ],
+    [
+     "tip",
+     "راس السهم"
+    ],
+    [
+     "magnitude",
+     "المقدار"
+    ],
+    [
+     "resultant",
+     "المحصلة"
+    ],
+    [
+     "cord",
+     "حبل"
+    ],
+    [
+     "hook",
+     "علاقة، كلاب"
+    ],
+    [
+     "gear",
+     "ترس، مسنن"
+    ],
+    [
+     "plate",
+     "صفيحة"
+    ],
+    [
+     "suspended",
+     "معلق"
+    ],
+    [
+     "projection",
+     "المسقط"
+    ],
+    [
+     "horizontal",
+     "أفقي"
+    ]
+   ],
+   "hw": [
+    {
+     "t": "H.W. 4, question 1",
+     "q": "The spur gear is subjected to the two forces caused by contact with other gears. Express each force as a Cartesian vector.",
+     "ar": "مسنن عليه قوتين. F1 بمستوي y-z، نازلة بميل 7-24-25. وF2 معطاة بزوايا الاتجاه: 60° من x، و135° من y، و60° من z. اكتب كل قوة بـ i وj وk.",
+     "fig": {
+      "title": "Forces on the gear",
+      "height": 240,
+      "shapes": [
+       [
+        "arrow",
+        "M190 118L122.8 169.5"
+       ],
+       [
+        "arrow",
+        "M190 118L318.8 118"
+       ],
+       [
+        "arrow",
+        "M190 118L190 6"
+       ],
+       [
+        "note",
+        112.8,
+        179.5,
+        "x"
+       ],
+       [
+        "note",
+        329.8,
+        122,
+        "y"
+       ],
+       [
+        "note",
+        202,
+        13,
+        "z"
+       ],
+       [
+        "sum",
+        190,
+        118,
+        77.2,
+        87.8
+       ],
+       [
+        "note",
+        73.2,
+        77.8,
+        "F₂ = 180 lb"
+       ],
+       [
+        "sum",
+        190,
+        118,
+        216.6,
+        207.6
+       ],
+       [
+        "note",
+        264.6,
+        209.6,
+        "F₁ = 50 lb"
+       ],
+       [
+        "dash",
+        "M190 118L190 207.6L216.6 207.6"
+       ],
+       [
+        "note",
+        178,
+        168.4,
+        "24"
+       ],
+       [
+        "note",
+        202.6,
+        223.6,
+        "7"
+       ],
+       [
+        "note",
+        222,
+        160,
+        "25"
+       ],
+       [
+        "note",
+        131.3,
+        134,
+        "60°"
+       ],
+       [
+        "note",
+        209.6,
+        101.2,
+        "135°"
+       ],
+       [
+        "note",
+        169,
+        68.7,
+        "60°"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "H.W. 4, question 2",
+     "q": "The plate is suspended using the three cables which exert the forces shown. Express each force as a Cartesian vector.",
+     "ar": "صفيحة معلقة بثلاث حبال تلتقي عند A، على ارتفاع 14 قدم فوق نقطة الأصل. القوى تسحب من الصفيحة باتجاه A. جد إحداثيات B وC وD من الأبعاد أول.",
+     "fig": {
+      "title": "Plate and cables (ft)",
+      "height": 300,
+      "shapes": [
+       [
+        "line",
+        "M28.4 237.8L246.5 237.8L333.8 170.9L115.6 170.9L28.4 237.8"
+       ],
+       [
+        "dash",
+        "M192 196L192 38.2"
+       ],
+       [
+        "dash",
+        "M192 196L346.5 196"
+       ],
+       [
+        "dash",
+        "M192 196L104.7 262.9"
+       ],
+       [
+        "note",
+        356.5,
+        200,
+        "y"
+       ],
+       [
+        "note",
+        94.7,
+        268.9,
+        "x"
+       ],
+       [
+        "sum",
+        28.4,
+        237.8,
+        142.9,
+        98.1
+       ],
+       [
+        "sum",
+        170.2,
+        170.9,
+        183.3,
+        91.3
+       ],
+       [
+        "sum",
+        279.3,
+        212.7,
+        226.9,
+        108
+       ],
+       [
+        "line",
+        "M142.9 98.1L192 38.2"
+       ],
+       [
+        "line",
+        "M183.3 91.3L192 38.2"
+       ],
+       [
+        "line",
+        "M226.9 108L192 38.2"
+       ],
+       [
+        "dot",
+        192,
+        38.2,
+        ""
+       ],
+       [
+        "text",
+        192,
+        28.2,
+        "A"
+       ],
+       [
+        "text",
+        16.4,
+        241.8,
+        "B"
+       ],
+       [
+        "text",
+        168.2,
+        156.9,
+        "C"
+       ],
+       [
+        "text",
+        293.3,
+        214.7,
+        "D"
+       ],
+       [
+        "note",
+        61.8,
+        153.5,
+        "350 lb"
+       ],
+       [
+        "note",
+        219.3,
+        77.3,
+        "500 lb"
+       ],
+       [
+        "note",
+        276.9,
+        125.5,
+        "400 lb"
+       ],
+       [
+        "note",
+        204,
+        139.6,
+        "14"
+       ],
+       [
+        "note",
+        55.6,
+        255.8,
+        "3"
+       ],
+       [
+        "note",
+        110.2,
+        255.8,
+        "3"
+       ],
+       [
+        "note",
+        192,
+        255.8,
+        "6"
+       ],
+       [
+        "note",
+        329.5,
+        185.5,
+        "3"
+       ],
+       [
+        "note",
+        302.2,
+        206.4,
+        "2"
+       ],
+       [
+        "note",
+        274.9,
+        229.3,
+        "3"
+       ]
+      ]
+     }
+    }
+   ],
+   "branches": [
+    {
+     "h": "The three axes",
+     "items": [
+      {
+       "n": "Right-handed system",
+       "en": "The thumb of the right hand points along +z when the fingers curl from +x to +y",
+       "ar": "قاعدة اليد اليمنى: لف أصابعك من x إلى y، والإبهام يأشر على z الموجب.",
+       "key": 1,
+       "kind": ""
+      },
+      {
+       "n": "Unit vector",
+       "en": "\\[\\ou{\\mathbf u_A}=\\frac{\\gv{\\mathbf A}}{\\gv{A}}\\] Magnitude 1, dimensionless, same direction as \\(\\mathbf A\\)",
+       "ar": "متجه الوحدة: قسم المتجه على مقداره. مقداره 1، بدون وحدة، ونفس اتجاه المتجه الأصلي. يعني يشيل الاتجاه بس.",
+       "key": 1,
+       "kind": "law",
+       "ex": 2
+      },
+      {
+       "n": "i, j and k",
+       "en": "The unit vectors along \\(+x\\), \\(+y\\) and \\(+z\\)",
+       "ar": "i على محور x، وj على محور y، وk على محور z. كل واحد طوله 1.",
+       "key": 1,
+       "kind": ""
+      }
+     ]
+    },
+    {
+     "h": "Cartesian form",
+     "items": [
+      {
+       "n": "Cartesian vector",
+       "en": "\\[\\gv{\\mathbf A}=\\ou{A_x}\\,\\mathbf i+\\ou{A_y}\\,\\mathbf j+\\ou{A_z}\\,\\mathbf k\\]",
+       "ar": "نفس الـ i والـ j اللي تعرفهن، وزدنا k للارتفاع.",
+       "key": 1,
+       "kind": "law",
+       "ex": 1
+      },
+      {
+       "n": "Magnitude in 3-D",
+       "en": "\\[\\ou{A}=\\sqrt{\\gv{A_x}^2+\\gv{A_y}^2+\\gv{A_z}^2}\\]",
+       "ar": "المقدار: فيثاغورس بس بثلاث مركبات. حتى السالبة تتربع وتصير موجبة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      },
+      {
+       "n": "Adding vectors in 3-D",
+       "en": "\\[\\begin{aligned}\\ou{\\mathbf F_R}&=\\sum\\gv{F_x}\\,\\mathbf i\\\\&+\\sum\\gv{F_y}\\,\\mathbf j\\\\&+\\sum\\gv{F_z}\\,\\mathbf k\\end{aligned}\\]",
+       "ar": "المحصلة: اجمع كل الـ i سوا، وكل الـ j سوا، وكل الـ k سوا.",
+       "key": 1,
+       "kind": "law",
+       "ex": 5
+      }
+     ]
+    },
+    {
+     "h": "Direction angles",
+     "d": "α from +x, β from +y, γ from +z",
+     "dAr": "ألفا ويا x الموجب، بيتا ويا y الموجب، كاما ويا z الموجب. كلهن من 0 إلى 180.",
+     "items": [
+      {
+       "n": "Direction cosines",
+       "en": "\\(\\cos\\an{\\alpha}=\\dfrac{\\gv{A_x}}{\\gv{A}}\\), \\(\\cos\\an{\\beta}=\\dfrac{\\gv{A_y}}{\\gv{A}}\\), \\(\\cos\\an{\\gamma}=\\dfrac{\\gv{A_z}}{\\gv{A}}\\)",
+       "ar": "كل زاوية: المركبة على المقدار، وبعدها cos معكوسة. وهاي الأرقام هي نفسها مركبات متجه الوحدة.",
+       "key": 1,
+       "kind": "law",
+       "ex": 2
+      },
+      {
+       "n": "Relation between the angles",
+       "en": "\\[\\cos^2\\an{\\alpha}+\\cos^2\\an{\\beta}+\\cos^2\\an{\\gamma}=1\\]",
+       "ar": "إذا عندك زاويتين، تطلع الثالثة من هذا القانون. يعني بس اثنين مستقلات.",
+       "key": 1,
+       "kind": "law"
+      },
+      {
+       "n": "From the angles to the vector",
+       "en": "\\[\\begin{aligned}\\ou{\\mathbf A}&=\\gv{A}\\cos\\an{\\alpha}\\,\\mathbf i\\\\&+\\gv{A}\\cos\\an{\\beta}\\,\\mathbf j\\\\&+\\gv{A}\\cos\\an{\\gamma}\\,\\mathbf k\\end{aligned}\\]",
+       "ar": "إذا عندك المقدار والزوايا الثلاثة: اضرب المقدار بـ cos كل زاوية.",
+       "key": 1,
+       "kind": "law",
+       "ex": 3
+      },
+      {
+       "n": "An angle more than 90°",
+       "en": "Its cosine is negative, so that component is negative",
+       "ar": "إذا الزاوية أكبر من 90، الـ cos سالبة، فالمركبة بالاتجاه السالب. هذا طبيعي.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 3
+      }
+     ]
+    },
+    {
+     "h": "Force given by two angles",
+     "items": [
+      {
+       "n": "Two angles θ and φ",
+       "en": "\\(\\ou{F_z}=\\gv{F}\\sin\\an{\\phi}\\), \\(\\ou{F_{xy}}=\\gv{F}\\cos\\an{\\phi}\\), \\(\\ou{F_x}=F_{xy}\\cos\\an{\\theta}\\), \\(\\ou{F_y}=F_{xy}\\sin\\an{\\theta}\\)",
+       "ar": "φ زاوية ارتفاع القوة عن الأرض، وθ زاوية مسقطها ويا محور x. حلل مرتين: أول لفوگ وأفقي، وبعدها الأفقي إلى x وy.",
+       "key": 1,
+       "kind": "law",
+       "ex": 2
+      },
+      {
+       "n": "Steps with two angles",
+       "en": "1) Resolve F into \\(F_z\\) and the horizontal \\(F_{xy}\\) 2) Resolve \\(F_{xy}\\) into \\(F_x\\) and \\(F_y\\) 3) Put the signs from the figure 4) Write F with i, j, k",
+       "ar": "1) حلل القوة إلى Fz والأفقية Fxy 2) حلل Fxy إلى x وy 3) حط الإشارات من الرسمة 4) اكتبها بـ i وj وk",
+       "key": 1,
+       "kind": "steps",
+       "ex": 2
+      },
+      {
+       "n": "Check which axis the angle touches",
+       "en": "If θ is measured from y, then cos goes with y and sin with x",
+       "ar": "إذا الزاوية مقاسة من y، فالـ cos تروح للـ y والـ sin للـ x. نفس قاعدة المحاضرة الثالثة.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 1
+      }
+     ]
+    },
+    {
+     "h": "Force along a line",
+     "d": "Used for cables and cords, when you know two points",
+     "dAr": "للحبال والأسلاك، من تعرف نقطتين على خط القوة.",
+     "items": [
+      {
+       "n": "Position vector",
+       "en": "\\[\\begin{aligned}\\ou{\\mathbf r_{AB}}&=(\\gv{x_B}-\\gv{x_A})\\,\\mathbf i\\\\&+(\\gv{y_B}-\\gv{y_A})\\,\\mathbf j\\\\&+(\\gv{z_B}-\\gv{z_A})\\,\\mathbf k\\end{aligned}\\]",
+       "ar": "متجه الموقع من A إلى B: النهاية ناقص البداية، لكل محور.",
+       "key": 1,
+       "kind": "law",
+       "ex": 4
+      },
+      {
+       "n": "Tip minus tail",
+       "en": "Always subtract the coordinates of the tail from the coordinates of the tip",
+       "ar": "دائماً إحداثيات الراس ناقص إحداثيات الذيل. إذا عكستها، القوة تطلع بالاتجاه الغلط.",
+       "key": 1,
+       "kind": "tip",
+       "ex": 4
+      },
+      {
+       "n": "Force along the line",
+       "en": "\\[\\ou{\\mathbf F}=\\gv{F}\\,\\mathbf u_{AB}=\\gv{F}\\,\\frac{\\gv{\\mathbf r_{AB}}}{\\gv{r_{AB}}}\\]",
+       "ar": "القوة: مقدارها مضروب بمتجه الوحدة على نفس الخط.",
+       "key": 1,
+       "kind": "law",
+       "ex": 4
+      },
+      {
+       "n": "Steps for a cable",
+       "en": "1) Write the coordinates of A and B 2) Find \\(\\mathbf r_{AB}\\), tip minus tail 3) Find its length \\(r_{AB}\\) 4) Divide to get \\(\\mathbf u_{AB}\\) 5) Multiply by the force F",
+       "ar": "1) اكتب إحداثيات النقطتين 2) جد متجه الموقع، الراس ناقص الذيل 3) جد طوله 4) قسم حتى يطلع متجه الوحدة 5) اضرب بمقدار القوة",
+       "key": 1,
+       "kind": "steps",
+       "ex": 4
+      }
+     ]
+    }
+   ],
+   "laws": [
+    {
+     "n": "Cartesian vector and magnitude",
+     "ar": "المتجه ومقداره",
+     "t": "\\ou{A}=\\sqrt{\\gv{A_x}^2+\\gv{A_y}^2+\\gv{A_z}^2}",
+     "w": "You have the three components",
+     "wAr": "من تكون المركبات الثلاثة عندك.",
+     "fig": "v3",
+     "ex": 3,
+     "also": [
+      "\\mathbf A=A_x\\mathbf i+A_y\\mathbf j+A_z\\mathbf k"
+     ]
+    },
+    {
+     "n": "Direction cosines",
+     "ar": "زوايا الاتجاه",
+     "t": "\\cos\\an{\\alpha}=\\frac{\\gv{A_x}}{\\gv{A}}",
+     "w": "You want the angles with the axes",
+     "wAr": "من يكون المطلوب زوايا القوة ويا المحاور.",
+     "fig": "dang",
+     "ex": 2,
+     "also": [
+      "\\cos\\beta=\\frac{A_y}{A}",
+      "\\cos\\gamma=\\frac{A_z}{A}",
+      "\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1"
+     ]
+    },
+    {
+     "n": "Two angles",
+     "ar": "زاويتين θ وφ",
+     "t": "\\begin{aligned}\\ou{F_x}&=\\gv{F}\\cos\\an{\\phi}\\cos\\an{\\theta}\\\\\\ou{F_y}&=\\gv{F}\\cos\\an{\\phi}\\sin\\an{\\theta}\\\\\\ou{F_z}&=\\gv{F}\\sin\\an{\\phi}\\end{aligned}",
+     "w": "θ is measured from x in the floor, φ is the rise from the floor",
+     "wAr": "θ على الأرض من محور x، وφ ارتفاع القوة عن الأرض.",
+     "fig": "tph",
+     "ex": 2
+    },
+    {
+     "n": "Force along a line",
+     "ar": "قوة على خط",
+     "t": "\\ou{\\mathbf F}=\\gv{F}\\,\\frac{\\gv{\\mathbf r_{AB}}}{\\gv{r_{AB}}}",
+     "w": "A cable or a cord between two known points",
+     "wAr": "حبل بين نقطتين معروفات.",
+     "fig": "pos",
+     "ex": 4
+    }
+   ],
+   "problems": [
+    {
+     "use": "ميل وزاويتين",
+     "q": "Example 1. Express each force in Cartesian vector form: \\(F_1=90\\ \\text{N}\\) in the x-z plane with slope 3-4-5, \\(F_2=150\\ \\text{N}\\) at \\(60^\\circ\\) above the floor with its projection \\(45^\\circ\\) from y, and \\(F_3=200\\ \\text{N}\\) along z.",
+     "ar": "اكتب كل قوة بـ i وj وk.",
+     "fig": {
+      "title": "The three forces",
+      "height": 240,
+      "shapes": [
+       [
+        "arrow",
+        "M150 140L87.6 187.8"
+       ],
+       [
+        "arrow",
+        "M150 140L295.6 140"
+       ],
+       [
+        "arrow",
+        "M150 140L150 20.4"
+       ],
+       [
+        "note",
+        77.6,
+        197.8,
+        "x"
+       ],
+       [
+        "note",
+        306.6,
+        144,
+        "y"
+       ],
+       [
+        "note",
+        162,
+        27.4,
+        "z"
+       ],
+       [
+        "sum",
+        150,
+        140,
+        112.6,
+        121.9
+       ],
+       [
+        "text",
+        78.6,
+        113.9,
+        "F₁ = 90 N"
+       ],
+       [
+        "sum",
+        150,
+        140,
+        167.7,
+        56.3
+       ],
+       [
+        "text",
+        211.7,
+        52.3,
+        "F₂ = 150 N"
+       ],
+       [
+        "dash",
+        "M150 140L167.7 160.3L167.7 56.3"
+       ],
+       [
+        "sum",
+        150,
+        140,
+        150,
+        54.2
+       ],
+       [
+        "text",
+        98,
+        48.2,
+        "F₃ = 200 N"
+       ],
+       [
+        "note",
+        197.8,
+        153.2,
+        "45°"
+       ],
+       [
+        "note",
+        174.3,
+        124.2,
+        "60°"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\displaystyle \\mathbf F_1=90\\left(\\tfrac45\\mathbf i+\\tfrac35\\mathbf k\\right)=\\{72\\,\\mathbf i+54\\,\\mathbf k\\}\\ \\text N\\)",
+       "ar": "الأفقي 4 على 5 لمحور x، والعمودي 3 على 5 لمحور z. ماكو y."
+      },
+      {
+       "t": "\\(F_{2z}=150\\sin60^\\circ=129.9\\), \\(F'=150\\cos60^\\circ=75\\)",
+       "ar": "الزاوية 60 ارتفاع عن الأرض، فـ sin لفوگ وcos للأفقي."
+      },
+      {
+       "t": "\\(F_{2x}=75\\sin45^\\circ=53.0\\), \\(F_{2y}=75\\cos45^\\circ=53.0\\)",
+       "ar": "الـ 45 مقاسة من y، فـ cos للـ y."
+      },
+      {
+       "t": "\\(\\mathbf F_2=\\{53.0\\,\\mathbf i+53.0\\,\\mathbf j+130\\,\\mathbf k\\}\\ \\text N\\)",
+       "ar": "اجمعهن."
+      },
+      {
+       "t": "\\(\\mathbf F_3=\\{200\\,\\mathbf k\\}\\ \\text N\\)",
+       "ar": "كلها على z."
+      }
+     ],
+     "answer": "\\(\\mathbf F_1=\\{72\\mathbf i+54\\mathbf k\\}\\), \\(\\mathbf F_2=\\{53.0\\mathbf i+53.0\\mathbf j+130\\mathbf k\\}\\), \\(\\mathbf F_3=\\{200\\mathbf k\\}\\ \\text N\\)"
+    },
+    {
+     "use": "زاويتين، ثم زوايا الاتجاه",
+     "q": "Example 2. \\(F=100\\ \\text{lb}\\) rises \\(60^\\circ\\) above the floor. Its projection is \\(45^\\circ\\) from \\(+x\\), toward \\(-y\\). Express F as a Cartesian vector and find its direction angles.",
+     "ar": "حلل مرتين، وانتبه لإشارة y من الرسمة.",
+     "fig": {
+      "title": "F = 100 lb",
+      "height": 230,
+      "shapes": [
+       [
+        "arrow",
+        "M235 140L176.7 184.7"
+       ],
+       [
+        "arrow",
+        "M235 140L326.8 140"
+       ],
+       [
+        "arrow",
+        "M235 140L235 -0.4"
+       ],
+       [
+        "note",
+        166.7,
+        194.7,
+        "x"
+       ],
+       [
+        "note",
+        337.8,
+        144,
+        "y"
+       ],
+       [
+        "note",
+        247,
+        6.6,
+        "z"
+       ],
+       [
+        "line",
+        "M235 140L127 140"
+       ],
+       [
+        "sum",
+        235,
+        140,
+        148.6,
+        51.4
+       ],
+       [
+        "text",
+        138.6,
+        45.4,
+        "F"
+       ],
+       [
+        "dash",
+        "M235 140L148.6 164.8L148.6 51.4"
+       ],
+       [
+        "note",
+        175.8,
+        127.4,
+        "60°"
+       ],
+       [
+        "note",
+        187.1,
+        172.6,
+        "45°"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(F_z=100\\sin60^\\circ=86.6\\ \\text{lb}\\)",
+       "ar": "المركبة لفوگ."
+      },
+      {
+       "t": "\\(F'=100\\cos60^\\circ=50\\ \\text{lb}\\)",
+       "ar": "المسقط على الأرض."
+      },
+      {
+       "t": "\\(F_x=50\\cos45^\\circ=35.4\\), \\(F_y=50\\sin45^\\circ=35.4\\ \\text{lb}\\)",
+       "ar": "حلل المسقط."
+      },
+      {
+       "t": "\\(\\mathbf F=\\{35.4\\,\\mathbf i-35.4\\,\\mathbf j+86.6\\,\\mathbf k\\}\\ \\text{lb}\\)",
+       "ar": "القوة تروح لجهة y السالب، فحط ناقص."
+      },
+      {
+       "t": "\\(F=\\sqrt{35.4^2+35.4^2+86.6^2}=100\\ \\text{lb}\\)",
+       "ar": "تأكيد: رجع المقدار نفسه."
+      },
+      {
+       "t": "\\(\\mathbf u=0.354\\,\\mathbf i-0.354\\,\\mathbf j+0.866\\,\\mathbf k\\)",
+       "ar": "قسم كل مركبة على 100."
+      },
+      {
+       "t": "\\(\\alpha=69.3^\\circ\\), \\(\\beta=111^\\circ\\), \\(\\gamma=30.0^\\circ\\)",
+       "ar": "cos معكوسة لكل رقم. بيتا أكبر من 90 لأن y سالبة."
+      }
+     ],
+     "answer": "\\(\\mathbf F=\\{35.4\\mathbf i-35.4\\mathbf j+86.6\\mathbf k\\}\\ \\text{lb}\\)"
+    },
+    {
+     "use": "محصلة معلومة",
+     "q": "Example 3. Two forces act on a hook. \\(F_1=300\\ \\text N\\) with \\(\\alpha_1=45^\\circ\\), \\(\\beta_1=60^\\circ\\), \\(\\gamma_1=120^\\circ\\). Find the magnitude and direction angles of \\(\\mathbf F_2\\) so that the resultant is \\(800\\ \\text N\\) along \\(+y\\).",
+     "ar": "المحصلة معلومة والقوة الأولى معلومة، فالمجهول F2.",
+     "fig": {
+      "title": "F₁ and the resultant",
+      "height": 230,
+      "shapes": [
+       [
+        "arrow",
+        "M130 115L50.8 175.7"
+       ],
+       [
+        "arrow",
+        "M130 115L328 115"
+       ],
+       [
+        "arrow",
+        "M130 115L130 7"
+       ],
+       [
+        "note",
+        40.8,
+        185.7,
+        "x"
+       ],
+       [
+        "note",
+        339,
+        119,
+        "y"
+       ],
+       [
+        "note",
+        142,
+        14,
+        "z"
+       ],
+       [
+        "arrow",
+        "M130 115L137.2 189"
+       ],
+       [
+        "text",
+        149.2,
+        203,
+        "F₁"
+       ],
+       [
+        "arrow",
+        "M130 115L268.6 71.4"
+       ],
+       [
+        "text",
+        280.6,
+        65.4,
+        "F₂"
+       ],
+       [
+        "sum",
+        130,
+        115,
+        277,
+        115
+       ],
+       [
+        "text",
+        285,
+        139,
+        "F_R = 800 N"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\mathbf F_1=300\\cos45^\\circ\\mathbf i+300\\cos60^\\circ\\mathbf j+300\\cos120^\\circ\\mathbf k\\)",
+       "ar": "المقدار ضرب cos كل زاوية."
+      },
+      {
+       "t": "\\(\\mathbf F_1=\\{212.1\\,\\mathbf i+150\\,\\mathbf j-150\\,\\mathbf k\\}\\ \\text N\\)",
+       "ar": "cos 120 سالبة."
+      },
+      {
+       "t": "\\(\\mathbf F_R=\\{800\\,\\mathbf j\\}\\ \\text N\\)",
+       "ar": "على y الموجب بس."
+      },
+      {
+       "t": "x: \\(0=212.1+F_{2x}\\), y: \\(800=150+F_{2y}\\), z: \\(0=-150+F_{2z}\\)",
+       "ar": "ساوي كل محور وحده: المحصلة تساوي الأولى زائد الثانية."
+      },
+      {
+       "t": "\\(F_{2x}=-212.1\\), \\(F_{2y}=650\\), \\(F_{2z}=150\\ \\text N\\)",
+       "ar": "حل كل معادلة."
+      },
+      {
+       "t": "\\(F_2=\\sqrt{212.1^2+650^2+150^2}=700\\ \\text N\\)",
+       "ar": "المقدار."
+      },
+      {
+       "t": "\\(\\alpha_2=\\cos^{-1}\\dfrac{-212.1}{700}=108^\\circ\\), \\(\\beta_2=21.8^\\circ\\), \\(\\gamma_2=77.6^\\circ\\)",
+       "ar": "كل مركبة على 700، وبعدها cos معكوسة."
+      }
+     ],
+     "answer": "\\(F_2=700\\ \\text N\\), \\(\\alpha_2=108^\\circ\\), \\(\\beta_2=21.8^\\circ\\), \\(\\gamma_2=77.6^\\circ\\)"
+    },
+    {
+     "use": "حبل بين نقطتين",
+     "q": "Position vectors, Example 1. A man pulls a cord with \\(70\\ \\text{lb}\\), from \\(A(0,0,30)\\) to \\(B(12,-8,6)\\) ft. Write the force on A as a Cartesian vector and find its direction.",
+     "ar": "خمس خطوات الحبل.",
+     "fig": {
+      "title": "Cord AB",
+      "height": 240,
+      "shapes": [
+       [
+        "arrow",
+        "M225 160L156.4 212.6"
+       ],
+       [
+        "arrow",
+        "M225 160L303 160"
+       ],
+       [
+        "arrow",
+        "M225 160L225 6.6"
+       ],
+       [
+        "note",
+        146.4,
+        222.6,
+        "x"
+       ],
+       [
+        "note",
+        314,
+        164,
+        "y"
+       ],
+       [
+        "note",
+        237,
+        13.6,
+        "z"
+       ],
+       [
+        "line",
+        "M225 160L162.6 160"
+       ],
+       [
+        "sum",
+        225,
+        30,
+        159.2,
+        157.9
+       ],
+       [
+        "dot",
+        225,
+        30,
+        ""
+       ],
+       [
+        "note",
+        277,
+        32,
+        "A(0, 0, 30)"
+       ],
+       [
+        "note",
+        107.2,
+        165.9,
+        "B(12, −8, 6)"
+       ],
+       [
+        "dash",
+        "M159.2 157.9L159.2 183.9L193.8 183.9"
+       ],
+       [
+        "text",
+        178,
+        94,
+        "F"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\mathbf r_{AB}=(12-0)\\mathbf i+(-8-0)\\mathbf j+(6-30)\\mathbf k\\)",
+       "ar": "الراس B ناقص الذيل A."
+      },
+      {
+       "t": "\\(\\mathbf r_{AB}=\\{12\\,\\mathbf i-8\\,\\mathbf j-24\\,\\mathbf k\\}\\ \\text{ft}\\)",
+       "ar": "الـ k سالبة لأن الحبل نازل."
+      },
+      {
+       "t": "\\(r_{AB}=\\sqrt{12^2+8^2+24^2}=28\\ \\text{ft}\\)",
+       "ar": "طول الحبل."
+      },
+      {
+       "t": "\\(\\mathbf F=70\\left(\\dfrac{12}{28}\\mathbf i-\\dfrac8{28}\\mathbf j-\\dfrac{24}{28}\\mathbf k\\right)\\)",
+       "ar": "المقدار ضرب متجه الوحدة."
+      },
+      {
+       "t": "\\(\\mathbf F=\\{30\\,\\mathbf i-20\\,\\mathbf j-60\\,\\mathbf k\\}\\ \\text{lb}\\)",
+       "ar": ""
+      },
+      {
+       "t": "\\(\\alpha=\\cos^{-1}\\frac{12}{28}=64.6^\\circ\\), \\(\\beta=\\cos^{-1}\\frac{-8}{28}=107^\\circ\\), \\(\\gamma=\\cos^{-1}\\frac{-24}{28}=149^\\circ\\)",
+       "ar": "الزوايا من متجه الوحدة."
+      }
+     ],
+     "answer": "\\(\\mathbf F=\\{30\\mathbf i-20\\mathbf j-60\\mathbf k\\}\\ \\text{lb}\\)"
+    },
+    {
+     "use": "حبلين ومحصلة",
+     "q": "Position vectors, Example 2. Cables pull the hook A with \\(F_{AB}=100\\ \\text N\\) and \\(F_{AC}=120\\ \\text N\\). \\(A(0,0,4)\\), \\(B(4,0,0)\\), \\(C(4,2,0)\\) m. Find the resultant force at A.",
+     "ar": "كل حبل وحده، وبعدها اجمع.",
+     "fig": {
+      "title": "The two cables",
+      "height": 230,
+      "shapes": [
+       [
+        "arrow",
+        "M190 140L109 202.1"
+       ],
+       [
+        "arrow",
+        "M190 140L303.4 140"
+       ],
+       [
+        "arrow",
+        "M190 140L190 5"
+       ],
+       [
+        "note",
+        99,
+        212.1,
+        "x"
+       ],
+       [
+        "note",
+        314.4,
+        144,
+        "y"
+       ],
+       [
+        "note",
+        202,
+        12,
+        "z"
+       ],
+       [
+        "sum",
+        190,
+        32,
+        125.2,
+        189.7
+       ],
+       [
+        "sum",
+        190,
+        32,
+        179.2,
+        189.7
+       ],
+       [
+        "line",
+        "M125.2 189.7L179.2 189.7"
+       ],
+       [
+        "dash",
+        "M179.2 189.7L244 140"
+       ],
+       [
+        "dot",
+        190,
+        32,
+        ""
+       ],
+       [
+        "note",
+        236,
+        32,
+        "A(0, 0, 4)"
+       ],
+       [
+        "note",
+        83.2,
+        191.7,
+        "B(4, 0, 0)"
+       ],
+       [
+        "note",
+        223.2,
+        197.7,
+        "C(4, 2, 0)"
+       ]
+      ]
+     },
+     "steps": [
+      {
+       "t": "\\(\\mathbf r_{AB}=\\{4\\,\\mathbf i-4\\,\\mathbf k\\}\\ \\text m\\), \\(r_{AB}=5.66\\ \\text m\\)",
+       "ar": "B ناقص A."
+      },
+      {
+       "t": "\\(\\mathbf F_{AB}=100\\left(\\dfrac4{5.66}\\mathbf i-\\dfrac4{5.66}\\mathbf k\\right)=\\{70.7\\,\\mathbf i-70.7\\,\\mathbf k\\}\\ \\text N\\)",
+       "ar": "الحبل الأول."
+      },
+      {
+       "t": "\\(\\mathbf r_{AC}=\\{4\\,\\mathbf i+2\\,\\mathbf j-4\\,\\mathbf k\\}\\ \\text m\\), \\(r_{AC}=6\\ \\text m\\)",
+       "ar": "C ناقص A."
+      },
+      {
+       "t": "\\(\\mathbf F_{AC}=120\\left(\\dfrac46\\mathbf i+\\dfrac26\\mathbf j-\\dfrac46\\mathbf k\\right)=\\{80\\,\\mathbf i+40\\,\\mathbf j-80\\,\\mathbf k\\}\\ \\text N\\)",
+       "ar": "الحبل الثاني."
+      },
+      {
+       "t": "\\(\\mathbf F_R=(70.7+80)\\mathbf i+40\\,\\mathbf j-(70.7+80)\\mathbf k\\)",
+       "ar": "اجمع كل محور وحده."
+      }
+     ],
+     "answer": "\\(\\mathbf F_R=\\{151\\mathbf i+40\\mathbf j-151\\mathbf k\\}\\ \\text N\\)"
+    }
+   ],
+   "files": [
+    {
+     "u": "https://drive.google.com/file/d/18vMsnTUvWQoLOTgscpN-XC1D5TSG7mNp/view"
+    }
+   ]
   }
  ],
  "laws": {
@@ -4020,6 +5126,36 @@
       "تعجيل الجاذبية",
       "9.81",
       "32.2"
+     ]
+    ]
+   },
+   {
+    "a": "Two angles θ, φ",
+    "b": "Two points A, B",
+    "rows": [
+     [
+      "Given",
+      "Angles of the force",
+      "Coordinates of the points",
+      "المعطى",
+      "زوايا القوة",
+      "إحداثيات النقطتين"
+     ],
+     [
+      "First step",
+      "Resolve into F_z and F_xy",
+      "Find the position vector",
+      "أول خطوة",
+      "حلل إلى Fz وFxy",
+      "جد متجه الموقع"
+     ],
+     [
+      "Typical problem",
+      "A force drawn on a hook",
+      "A cable or a cord",
+      "مثال",
+      "قوة على كلاب",
+      "حبل أو سلك"
      ]
     ]
    }
@@ -6913,6 +8049,831 @@
       "the real direction"
      ]
     ]
+   },
+   {
+    "id": "rhr",
+    "lecture": "5",
+    "height": 190,
+    "title": "Right-handed axes",
+    "ar": "x يطلع باتجاهك، وy لليمين، وz لفوگ.",
+    "on": [
+     "Right-handed system",
+     "i, j and k"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M180 125L117.6 172.8"
+     ],
+     [
+      "arrow",
+      "M180 125L310 125"
+     ],
+     [
+      "arrow",
+      "M180 125L180 10.6"
+     ],
+     [
+      "note",
+      107.6,
+      182.8,
+      "x"
+     ],
+     [
+      "note",
+      321,
+      129,
+      "y"
+     ],
+     [
+      "note",
+      192,
+      17.6,
+      "z"
+     ],
+     [
+      "sum",
+      180,
+      125,
+      156.6,
+      142.9
+     ],
+     [
+      "sum",
+      180,
+      125,
+      219,
+      125
+     ],
+     [
+      "sum",
+      180,
+      125,
+      180,
+      86
+     ],
+     [
+      "text",
+      140.6,
+      142.9,
+      "i"
+     ],
+     [
+      "text",
+      219,
+      115,
+      "j"
+     ],
+     [
+      "text",
+      196,
+      90,
+      "k"
+     ]
+    ]
+   },
+   {
+    "id": "unit3",
+    "lecture": "5",
+    "height": 140,
+    "title": "Unit vector",
+    "ar": "نفس الاتجاه، بس الطول 1.",
+    "on": [
+     "Unit vector"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M80 104L320 40"
+     ],
+     [
+      "sum",
+      80,
+      104,
+      150,
+      85.3
+     ],
+     [
+      "text",
+      206,
+      58,
+      "A"
+     ],
+     [
+      "text",
+      112,
+      116,
+      "u"
+     ],
+     [
+      "text",
+      122,
+      78,
+      "1"
+     ]
+    ]
+   },
+   {
+    "id": "v3",
+    "lecture": "5",
+    "height": 230,
+    "title": "Components in space",
+    "ar": "القوة قطر الصندوق، والمركبات أضلاعه.",
+    "on": [
+     "Cartesian vector",
+     "Magnitude in 3-D"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M150 135L84.5 185.2"
+     ],
+     [
+      "arrow",
+      "M150 135L300.8 135"
+     ],
+     [
+      "arrow",
+      "M150 135L150 12.8"
+     ],
+     [
+      "note",
+      74.5,
+      195.2,
+      "x"
+     ],
+     [
+      "note",
+      311.8,
+      139,
+      "y"
+     ],
+     [
+      "note",
+      162,
+      19.8,
+      "z"
+     ],
+     [
+      "dash",
+      "M109.4 166.1L213.4 166.1L254 135M213.4 166.1L213.4 77.7L150 46.6M254 135L254 46.6L213.4 77.7M254 46.6L150 46.6L109.4 77.7L213.4 77.7M109.4 166.1L109.4 77.7"
+     ],
+     [
+      "sum",
+      150,
+      135,
+      213.4,
+      77.7
+     ],
+     [
+      "text",
+      227.4,
+      73.7,
+      "A"
+     ],
+     [
+      "text",
+      87.4,
+      166.1,
+      "A_x"
+     ],
+     [
+      "text",
+      260,
+      127,
+      "A_y"
+     ],
+     [
+      "text",
+      130,
+      50.6,
+      "A_z"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "add3",
+    "lecture": "5",
+    "height": 150,
+    "title": "Add axis by axis",
+    "ar": "كل محور ينجمع وحده.",
+    "on": [
+     "Adding vectors in 3-D"
+    ],
+    "shapes": [
+     [
+      "text",
+      40,
+      39,
+      "i"
+     ],
+     [
+      "box",
+      160,
+      34,
+      150,
+      32,
+      "70.7 + 80"
+     ],
+     [
+      "arrow",
+      "M240 34H286"
+     ],
+     [
+      "box",
+      330,
+      34,
+      76,
+      32,
+      "151"
+     ],
+     [
+      "text",
+      40,
+      81,
+      "j"
+     ],
+     [
+      "box",
+      160,
+      76,
+      150,
+      32,
+      "0 + 40"
+     ],
+     [
+      "arrow",
+      "M240 76H286"
+     ],
+     [
+      "box",
+      330,
+      76,
+      76,
+      32,
+      "40"
+     ],
+     [
+      "text",
+      40,
+      123,
+      "k"
+     ],
+     [
+      "box",
+      160,
+      118,
+      150,
+      32,
+      "−70.7 − 80"
+     ],
+     [
+      "arrow",
+      "M240 118H286"
+     ],
+     [
+      "box",
+      330,
+      118,
+      76,
+      32,
+      "−151"
+     ]
+    ]
+   },
+   {
+    "id": "dang",
+    "lecture": "5",
+    "height": 230,
+    "title": "The three direction angles",
+    "ar": "كل زاوية بين القوة ومحورها الموجب.",
+    "on": [
+     "Direction cosines",
+     "Relation between the angles",
+     "From the angles to the vector"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M150 135L84.5 185.2"
+     ],
+     [
+      "arrow",
+      "M150 135L300.8 135"
+     ],
+     [
+      "arrow",
+      "M150 135L150 12.8"
+     ],
+     [
+      "note",
+      74.5,
+      195.2,
+      "x"
+     ],
+     [
+      "note",
+      311.8,
+      139,
+      "y"
+     ],
+     [
+      "note",
+      162,
+      19.8,
+      "z"
+     ],
+     [
+      "sum",
+      150,
+      135,
+      207.2,
+      65.3
+     ],
+     [
+      "text",
+      221.2,
+      61.3,
+      "A"
+     ],
+     [
+      "curve",
+      "M103.2 170.9L108.7 165.1L114.6 159L120.9 152.7L127.5 146.3L134.2 139.7L141.2 133L148.2 126.4L155.2 119.9L162.2 113.5L169 107.3L175.7 101.4L182.1 95.9"
+     ],
+     [
+      "curve",
+      "M199.4 135L198.2 132.6L196.8 130.3L195.1 128L193.1 125.7L190.9 123.5L188.6 121.3L186 119.2L183.2 117.2L180.2 115.3L177 113.5L173.8 111.8L170.4 110.2"
+     ],
+     [
+      "curve",
+      "M150 90.8L151.7 91.6L153.4 92.6L155.1 93.9L156.7 95.3L158.4 96.9L160 98.7L161.5 100.7L163 102.8L164.4 105.1L165.7 107.6L167 110.1L168.2 112.8"
+     ],
+     [
+      "text",
+      151.4,
+      154.5,
+      "α"
+     ],
+     [
+      "text",
+      215.6,
+      125.6,
+      "β"
+     ],
+     [
+      "text",
+      164.5,
+      82,
+      "γ"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "neg3",
+    "lecture": "5",
+    "height": 170,
+    "title": "Angle more than 90°",
+    "ar": "الزاوية 120 من z، فالقوة نازلة والمركبة سالبة.",
+    "on": [
+     "An angle more than 90°"
+    ],
+    "shapes": [
+     [
+      "line",
+      "M90 84H330M200 14V160"
+     ],
+     [
+      "arrow",
+      "M200 84V18"
+     ],
+     [
+      "note",
+      214,
+      22,
+      "z"
+     ],
+     [
+      "sum",
+      200,
+      84,
+      290,
+      136
+     ],
+     [
+      "dash",
+      "M290 136H200"
+     ],
+     [
+      "angle",
+      200,
+      84,
+      30,
+      -30,
+      90,
+      "120°"
+     ],
+     [
+      "text",
+      300,
+      148,
+      "F"
+     ],
+     [
+      "text",
+      168,
+      128,
+      "F_z < 0"
+     ]
+    ]
+   },
+   {
+    "id": "tph",
+    "lecture": "5",
+    "height": 240,
+    "title": "Resolve twice",
+    "ar": "أول مرة: F إلى Fz وFxy. ثاني مرة: Fxy إلى Fx وFy.",
+    "on": [
+     "Two angles θ and φ",
+     "Steps with two angles"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M150 135L81.4 187.6"
+     ],
+     [
+      "arrow",
+      "M150 135L300.8 135"
+     ],
+     [
+      "arrow",
+      "M150 135L150 12.8"
+     ],
+     [
+      "note",
+      71.4,
+      197.6,
+      "x"
+     ],
+     [
+      "note",
+      311.8,
+      139,
+      "y"
+     ],
+     [
+      "note",
+      162,
+      19.8,
+      "z"
+     ],
+     [
+      "arrow",
+      "M150 135L203 75.1"
+     ],
+     [
+      "dash",
+      "M203 75.1L203 166.1"
+     ],
+     [
+      "dash",
+      "M150 44L203 75.1"
+     ],
+     [
+      "sum",
+      150,
+      135,
+      203,
+      166.1
+     ],
+     [
+      "dash",
+      "M109.4 166.1L203 166.1L243.6 135"
+     ],
+     [
+      "text",
+      215,
+      71.1,
+      "F"
+     ],
+     [
+      "text",
+      225,
+      174.1,
+      "F_xy"
+     ],
+     [
+      "text",
+      132,
+      48,
+      "F_z"
+     ],
+     [
+      "text",
+      89.4,
+      166.1,
+      "F_x"
+     ],
+     [
+      "text",
+      249.6,
+      127,
+      "F_y"
+     ],
+     [
+      "text",
+      151.6,
+      159.8,
+      "θ"
+     ],
+     [
+      "text",
+      179.4,
+      131.4,
+      "φ"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "whc",
+    "lecture": "5",
+    "height": 200,
+    "title": "Look at the floor from above",
+    "ar": "الأرض من فوگ. على اليسار θ من x، وعلى اليمين θ من y.",
+    "on": [
+     "Check which axis the angle touches"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M60 50V160"
+     ],
+     [
+      "arrow",
+      "M60 50H180"
+     ],
+     [
+      "note",
+      60,
+      178,
+      "x"
+     ],
+     [
+      "note",
+      190,
+      54,
+      "y"
+     ],
+     [
+      "sum",
+      60,
+      50,
+      140,
+      130
+     ],
+     [
+      "text",
+      152,
+      142,
+      "F_xy"
+     ],
+     [
+      "angle",
+      60,
+      50,
+      36,
+      -90,
+      -45,
+      "θ"
+     ],
+     [
+      "arrow",
+      "M250 50V160"
+     ],
+     [
+      "arrow",
+      "M250 50H370"
+     ],
+     [
+      "note",
+      250,
+      178,
+      "x"
+     ],
+     [
+      "note",
+      380,
+      54,
+      "y"
+     ],
+     [
+      "sum",
+      250,
+      50,
+      330,
+      130
+     ],
+     [
+      "text",
+      342,
+      142,
+      "F_xy"
+     ],
+     [
+      "angle",
+      250,
+      50,
+      36,
+      -45,
+      0,
+      "θ"
+     ],
+     [
+      "note",
+      104,
+      194,
+      "cos with x"
+     ],
+     [
+      "note",
+      296,
+      194,
+      "cos with y"
+     ]
+    ]
+   },
+   {
+    "id": "pos",
+    "lecture": "5",
+    "height": 230,
+    "title": "From A to B",
+    "ar": "الفرق بكل محور: النهاية ناقص البداية.",
+    "on": [
+     "Position vector",
+     "Tip minus tail",
+     "Force along the line"
+    ],
+    "shapes": [
+     [
+      "arrow",
+      "M130 140L52.7 199.2"
+     ],
+     [
+      "arrow",
+      "M130 140L309.2 140"
+     ],
+     [
+      "arrow",
+      "M130 140L130 16.8"
+     ],
+     [
+      "note",
+      42.7,
+      209.2,
+      "x"
+     ],
+     [
+      "note",
+      320.2,
+      144,
+      "y"
+     ],
+     [
+      "note",
+      142,
+      23.8,
+      "z"
+     ],
+     [
+      "sum",
+      108.7,
+      148.3,
+      263.3,
+      50
+     ],
+     [
+      "dot",
+      108.7,
+      148.3,
+      ""
+     ],
+     [
+      "note",
+      74.7,
+      152.3,
+      "A (tail)"
+     ],
+     [
+      "note",
+      289.3,
+      42,
+      "B (tip)"
+     ],
+     [
+      "dash",
+      "M108.7 148.3L145.7 120L263.3 120L263.3 50"
+     ],
+     [
+      "note",
+      123.2,
+      126.1,
+      "x"
+     ],
+     [
+      "note",
+      204.5,
+      136,
+      "y"
+     ],
+     [
+      "note",
+      277.3,
+      90.4,
+      "z"
+     ],
+     [
+      "text",
+      166,
+      89.1,
+      "r_AB"
+     ]
+    ],
+    "dup": 1
+   },
+   {
+    "id": "cab",
+    "lecture": "5",
+    "height": 150,
+    "title": "The five steps",
+    "ar": "من نقطتين إلى قوة.",
+    "on": [
+     "Steps for a cable"
+    ],
+    "shapes": [
+     [
+      "box",
+      44,
+      44,
+      60,
+      36,
+      "A, B"
+     ],
+     [
+      "arrow",
+      "M76 44H98"
+     ],
+     [
+      "box",
+      122,
+      44,
+      44,
+      36,
+      "r"
+     ],
+     [
+      "arrow",
+      "M146 44H164"
+     ],
+     [
+      "box",
+      208,
+      44,
+      84,
+      36,
+      "length r"
+     ],
+     [
+      "arrow",
+      "M252 44H258"
+     ],
+     [
+      "box",
+      300,
+      44,
+      80,
+      36,
+      "u = r / r"
+     ],
+     [
+      "line",
+      "M300 62V84"
+     ],
+     [
+      "arrow",
+      "M300 84V96"
+     ],
+     [
+      "box",
+      300,
+      116,
+      120,
+      36,
+      "F = F × u"
+     ]
+    ]
    }
   ]
  },
@@ -7018,6 +8979,30 @@
      [
       "FPS",
       "Foot, pound, second system"
+     ],
+     [
+      "i, j, k",
+      "Unit vectors on x, y, z"
+     ],
+     [
+      "α, β, γ",
+      "Direction angles from x, y, z"
+     ],
+     [
+      "u",
+      "Unit vector"
+     ],
+     [
+      "r",
+      "Position vector"
+     ],
+     [
+      "ft",
+      "Foot"
+     ],
+     [
+      "lb",
+      "Pound (force)"
      ]
     ]
    }
@@ -7071,6 +9056,31 @@
        "E) an integer"
       ],
       "a": "C) zero"
+     }
+    ]
+   },
+   {
+    "h": "Lecture 5",
+    "items": [
+     {
+      "q": "What are the characteristics of a unit vector?",
+      "a": "Its magnitude is 1, it is dimensionless, and it points in the same direction as the original vector",
+      "ar": "مقداره 1، بدون وحدة، ونفس اتجاه المتجه الأصلي."
+     },
+     {
+      "q": "\\(\\alpha=60^\\circ\\) and \\(\\beta=60^\\circ\\). What do you use to find \\(\\gamma\\)?",
+      "a": "\\(\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1\\)",
+      "ar": "زاويتين تكفي، والثالثة من هذا القانون."
+     },
+     {
+      "q": "In a position vector, what do you subtract from what?",
+      "a": "The tail from the tip",
+      "ar": "الراس ناقص الذيل."
+     },
+     {
+      "q": "Two cables pull a hook. How do you find the resultant?",
+      "a": "Write each force as F times its unit vector, then add i, j and k separately",
+      "ar": "كل حبل وحده، وبعدها اجمع كل محور وحده."
      }
     ]
    }
