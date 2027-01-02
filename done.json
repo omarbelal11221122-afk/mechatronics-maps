@@ -1,0 +1,14 @@
+{
+ "note": "Drive file ids that are already in the maps, or that do not need one. Add every new file here.",
+ "done": {
+  "18NcnLVpPBV25MhlCIU4NmaikwRahhg09": "maths 5 (lecture 8)",
+  "1-JlZzt1NkcT_U5CMo3FO142XCnsrf2br": "maths 6 (lecture 9)",
+  "1oSzjqd828y5juMeVEfyE8cBd2ZzLr-2w": "maths 7 (lecture 10)",
+  "18vMsnTUvWQoLOTgscpN-XC1D5TSG7mNp": "statics 5 (3-D Cartesian vectors)",
+  "1lonk3dZ66k0TJl36hcSIUYErobRpxYtc": "Arabic: no map needed"
+ },
+ "waiting": {
+  "circuits": "Classroom, 28 Dec 2026: المحاضرة ٥, the lecture that was promised, and تكملة محاضرة الامثلة الاضافية. The files are not in Drive yet",
+  "computer": "Classroom, 29 Dec 2026: Lecture 10. The file is not in Drive yet"
+ }
+}
